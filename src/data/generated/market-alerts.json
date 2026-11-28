@@ -1,7 +1,56 @@
 {
-  "scannedAt": "2026-11-27T21:33:33.243Z",
-  "filingsScanned": 69,
+  "scannedAt": "2026-11-28T20:12:41.750Z",
+  "filingsScanned": 130,
   "alerts": [
+    {
+      "ticker": "IESC",
+      "companyName": "IES Holdings, Inc.",
+      "cik": "0001048268",
+      "insiderCount": 6,
+      "insiders": [
+        {
+          "name": "GENDELL JEFFREY L ET AL",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1491514/000104826826000201/0001048268-26-000201-index.htm",
+          "type": "other",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "Simmes Matthew J",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1899288/000104826826000200/0001048268-26-000200-index.htm",
+          "type": "buy",
+          "date": "2026-11-24"
+        },
+        {
+          "name": "McLauchlin Tracy",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1456922/000104826826000197/0001048268-26-000197-index.htm",
+          "type": "other",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "Allen Matthew Michael",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2076933/000104826826000195/0001048268-26-000195-index.htm",
+          "type": "other",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "Newman Mary K",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1858333/000104826826000193/0001048268-26-000193-index.htm",
+          "type": "other",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "Gendell David B.",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1408176/000104826826000191/0001048268-26-000191-index.htm",
+          "type": "buy",
+          "date": "2026-11-24"
+        }
+      ],
+      "tracked": false,
+      "buys": 2,
+      "sells": 0,
+      "other": 4,
+      "direction": "buy"
+    },
     {
       "ticker": "DASH",
       "companyName": "DoorDash, Inc.",
