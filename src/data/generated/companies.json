@@ -2,8 +2,8 @@
   "AAPL": {
     "name": "Apple Inc.",
     "sector": "Technology",
-    "price": 347.56,
-    "priceAsOf": "2026-11-24"
+    "price": 356.26,
+    "priceAsOf": "2026-11-27"
   },
   "MSFT": {
     "name": "Microsoft Corp.",
@@ -68,8 +68,8 @@
   "DIS": {
     "name": "Walt Disney Co.",
     "sector": "Media",
-    "price": 123.16,
-    "priceAsOf": "2026-11-18"
+    "price": 125.88,
+    "priceAsOf": "2026-11-27"
   },
   "DJT": {
     "name": "Trump Media & Technology Group Corp.",
@@ -140,8 +140,8 @@
   "SNDK": {
     "name": "Sandisk Corp.",
     "sector": "Semiconductors",
-    "price": 98.01,
-    "priceAsOf": "2026-11-23"
+    "price": 85.1842,
+    "priceAsOf": "2026-11-27"
   },
   "BABA": {
     "name": "Alibaba Group Holding Ltd",
@@ -170,8 +170,8 @@
   "QCOM": {
     "name": "Qualcomm Inc.",
     "sector": "Semiconductors",
-    "price": 163.19,
-    "priceAsOf": "2026-11-23"
+    "price": 173.5,
+    "priceAsOf": "2026-11-27"
   },
   "CSCO": {
     "name": "Cisco Systems, Inc.",
@@ -230,8 +230,8 @@
   "CRWD": {
     "name": "CrowdStrike Holdings, Inc.",
     "sector": "Technology",
-    "price": 214.68,
-    "priceAsOf": "2026-11-24"
+    "price": 216.55,
+    "priceAsOf": "2026-11-27"
   },
   "TRMP": {
     "name": "TRMP",
