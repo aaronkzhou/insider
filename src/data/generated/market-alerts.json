@@ -1,159 +1,109 @@
 {
-  "scannedAt": "2026-12-01T01:51:23.991Z",
-  "filingsScanned": 178,
+  "scannedAt": "2026-12-02T11:49:46.331Z",
+  "filingsScanned": 152,
   "alerts": [
     {
-      "ticker": "ANF",
-      "companyName": "ABERCROMBIE & FITCH CO /DE/",
-      "cik": "0001018840",
-      "insiderCount": 7,
+      "ticker": "VAL-WT",
+      "companyName": "Valaris Ltd",
+      "cik": "0000314808",
+      "insiderCount": 11,
       "insiders": [
         {
-          "name": "ANDERSON KERRII B",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1227159/000122520826009225/0001225208-26-009225-index.htm",
+          "name": "Johansen Kristian",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1980204/000119312526483998/0001193125-26-483998-index.htm",
           "type": "other",
-          "date": "2026-11-27"
+          "date": "2026-12-01"
         },
         {
-          "name": "TRAVIS NIGEL",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1187789/000122520826009224/0001225208-26-009224-index.htm",
+          "name": "LEYKUM ELIZABETH",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1560698/000119312526483995/0001193125-26-483995-index.htm",
+          "type": "other",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "Hughes Catherine",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1953809/000119312526483993/0001193125-26-483993-index.htm",
+          "type": "sell",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "Goldschmid Joseph",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1858857/000119312526483991/0001193125-26-483991-index.htm",
+          "type": "other",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "FAGERSTAL DICK",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1255723/000119312526483990/0001193125-26-483990-index.htm",
+          "type": "other",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "Barron Melissa",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2012353/000119312526483986/0001193125-26-483986-index.htm",
           "type": "sell",
           "date": "2026-11-27"
         },
         {
-          "name": "Nunez Arturo",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1923467/000122520826009223/0001225208-26-009223-index.htm",
+          "name": "Luca Gilles",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1626810/000119312526483985/0001193125-26-483985-index.htm",
           "type": "sell",
           "date": "2026-11-27"
         },
         {
-          "name": "Lipesky Scott D.",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1718601/000122520826009222/0001225208-26-009222-index.htm",
+          "name": "Vukadin Davor",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1929394/000119312526483983/0001193125-26-483983-index.htm",
+          "type": "sell",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "Lyne Matthew",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1946778/000119312526483981/0001193125-26-483981-index.htm",
           "type": "sell",
           "date": "2026-11-27"
         },
         {
-          "name": "Frericks Joseph",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2045415/000122520826009221/0001225208-26-009221-index.htm",
+          "name": "Weber Christopher T",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1577553/000119312526483980/0001193125-26-483980-index.htm",
           "type": "sell",
-          "date": "2026-11-27"
+          "date": "2026-11-30"
         },
         {
-          "name": "Desai Samir",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1871578/000122520826009220/0001225208-26-009220-index.htm",
-          "type": "sell",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "Ball Robert J.",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2045705/000122520826009219/0001225208-26-009219-index.htm",
+          "name": "Dibowitz Anton",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1869594/000119312526483979/0001193125-26-483979-index.htm",
           "type": "sell",
           "date": "2026-11-27"
         }
       ],
       "tracked": false,
       "buys": 0,
-      "sells": 6,
-      "other": 1,
+      "sells": 7,
+      "other": 4,
       "direction": "sell"
     },
     {
-      "ticker": "FLGT",
-      "companyName": "Fulgent Genetics, Inc.",
-      "cik": "0001674930",
-      "insiderCount": 4,
-      "insiders": [
-        {
-          "name": "Xie Jian",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1819718/000119312526482501/0001193125-26-482501-index.htm",
-          "type": "sell",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "Gao Hanlin",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1684532/000119312526482499/0001193125-26-482499-index.htm",
-          "type": "sell",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "Kim Paul",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1674930/000119312526482498/0001193125-26-482498-index.htm",
-          "type": "other",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "Hsieh Ming",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1674930/000119312526482496/0001193125-26-482496-index.htm",
-          "type": "other",
-          "date": "2026-11-26"
-        }
-      ],
-      "tracked": false,
-      "buys": 0,
-      "sells": 2,
-      "other": 2,
-      "direction": "sell"
-    },
-    {
-      "ticker": "U",
-      "companyName": "Unity Software Inc.",
-      "cik": "0001810806",
-      "insiderCount": 4,
-      "insiders": [
-        {
-          "name": "Blum Alexander",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2042056/000204205626000012/0002042056-26-000012-index.htm",
-          "type": "sell",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "Bromberg Matthew S",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1810806/000168097926000014/0001680979-26-000014-index.htm",
-          "type": "sell",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "Yahes Jarrod",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1810806/000179663526000012/0001796635-26-000012-index.htm",
-          "type": "sell",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "Boyden Rebecca Berenice",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2093167/000209316726000011/0002093167-26-000011-index.htm",
-          "type": "sell",
-          "date": "2026-11-25"
-        }
-      ],
-      "tracked": false,
-      "buys": 0,
-      "sells": 4,
-      "other": 0,
-      "direction": "sell"
-    },
-    {
-      "ticker": "EVER",
-      "companyName": "EverQuote, Inc.",
-      "cik": "0001640428",
+      "ticker": "CBLL",
+      "companyName": "Ceribell, Inc.",
+      "cik": "0001861107",
       "insiderCount": 3,
       "insiders": [
         {
-          "name": "Brainard David",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1840881/000119312526482209/0001193125-26-482209-index.htm",
-          "type": "sell",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "Sanborn Joseph",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1983016/000119312526482207/0001193125-26-482207-index.htm",
+          "name": "Woo Raymond",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2036112/000119312526484033/0001193125-26-484033-index.htm",
           "type": "sell",
           "date": "2026-11-27"
         },
         {
-          "name": "Ayotte Jon",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1983015/000119312526482206/0001193125-26-482206-index.htm",
+          "name": "Blumberg Scott",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2035786/000119312526484031/0001193125-26-484031-index.htm",
           "type": "sell",
-          "date": "2026-11-25"
+          "date": "2026-11-27"
+        },
+        {
+          "name": "Chao Xingjuan",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2035784/000119312526484028/0001193125-26-484028-index.htm",
+          "type": "sell",
+          "date": "2026-11-27"
         }
       ],
       "tracked": false,
@@ -161,6 +111,37 @@
       "sells": 3,
       "other": 0,
       "direction": "sell"
+    },
+    {
+      "ticker": "CWBC",
+      "companyName": "Community West Bancshares",
+      "cik": "0001127371",
+      "insiderCount": 3,
+      "insiders": [
+        {
+          "name": "CAGLE DAWN M",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1893153/000162828026076572/0001628280-26-076572-index.htm",
+          "type": "buy",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "LIVINGSTON SHANNON R",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1966223/000162828026076571/0001628280-26-076571-index.htm",
+          "type": "buy",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "BARTLEIN ROBERT",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1127371/000162828026076549/0001628280-26-076549-index.htm",
+          "type": "buy",
+          "date": "2026-12-01"
+        }
+      ],
+      "tracked": false,
+      "buys": 3,
+      "sells": 0,
+      "other": 0,
+      "direction": "buy"
     }
   ]
 }
