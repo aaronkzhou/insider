@@ -32,14 +32,14 @@
   "GOOGL": {
     "name": "Alphabet Inc.",
     "sector": "Technology",
-    "price": 300,
-    "priceAsOf": "2026-11-12"
+    "price": 291.67,
+    "priceAsOf": "2026-12-01"
   },
   "META": {
     "name": "Meta Platforms, Inc.",
     "sector": "Technology",
-    "price": 600,
-    "priceAsOf": "2026-11-23"
+    "price": 630.99,
+    "priceAsOf": "2026-11-30"
   },
   "NFLX": {
     "name": "Netflix Inc.",
@@ -68,8 +68,8 @@
   "DIS": {
     "name": "Walt Disney Co.",
     "sector": "Media",
-    "price": 125.88,
-    "priceAsOf": "2026-11-27"
+    "price": 131.505,
+    "priceAsOf": "2026-12-01"
   },
   "DJT": {
     "name": "Trump Media & Technology Group Corp.",
@@ -194,8 +194,8 @@
   "MRVL": {
     "name": "Marvell Technology, Inc.",
     "sector": "Semiconductors",
-    "price": 146.54,
-    "priceAsOf": "2026-11-16"
+    "price": 150.44,
+    "priceAsOf": "2026-12-01"
   },
   "TXN": {
     "name": "Texas Instruments Inc.",
@@ -218,20 +218,20 @@
   "V": {
     "name": "Visa Inc.",
     "sector": "Financials",
-    "price": 409,
-    "priceAsOf": "2026-11-24"
+    "price": 428.5,
+    "priceAsOf": "2026-12-01"
   },
   "PYPL": {
     "name": "PayPal Holdings, Inc.",
     "sector": "Financials",
-    "price": 57.9719,
-    "priceAsOf": "2026-11-18"
+    "price": 59.11,
+    "priceAsOf": "2026-12-01"
   },
   "CRWD": {
     "name": "CrowdStrike Holdings, Inc.",
     "sector": "Technology",
-    "price": 216.55,
-    "priceAsOf": "2026-11-27"
+    "price": 236.78,
+    "priceAsOf": "2026-12-01"
   },
   "TRMP": {
     "name": "TRMP",
