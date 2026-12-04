@@ -2,8 +2,8 @@
   "AAPL": {
     "name": "Apple Inc.",
     "sector": "Technology",
-    "price": 356.26,
-    "priceAsOf": "2026-11-27"
+    "price": 350.93,
+    "priceAsOf": "2026-12-01"
   },
   "MSFT": {
     "name": "Microsoft Corp.",
@@ -26,8 +26,8 @@
   "AMZN": {
     "name": "Amazon.com Inc.",
     "sector": "E-Commerce",
-    "price": 252.23,
-    "priceAsOf": "2026-11-24"
+    "price": 254.52,
+    "priceAsOf": "2026-12-01"
   },
   "GOOGL": {
     "name": "Alphabet Inc.",
@@ -98,8 +98,8 @@
   "PLTR": {
     "name": "Palantir Technologies Inc.",
     "sector": "Technology",
-    "price": 158.1,
-    "priceAsOf": "2026-11-24"
+    "price": 175.0168,
+    "priceAsOf": "2026-12-01"
   },
   "AMD": {
     "name": "Advanced Micro Devices Inc.",
@@ -188,8 +188,8 @@
   "SNOW": {
     "name": "Snowflake Inc.",
     "sector": "Technology",
-    "price": 296.303,
-    "priceAsOf": "2026-11-19"
+    "price": 298,
+    "priceAsOf": "2026-12-02"
   },
   "MRVL": {
     "name": "Marvell Technology, Inc.",

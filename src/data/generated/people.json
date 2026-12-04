@@ -1,16 +1,5 @@
 [
   {
-    "id": "khan-sabih-8476",
-    "cik": "2078476",
-    "name": "Khan Sabih",
-    "title": "COO",
-    "company": "AAPL",
-    "roles": {
-      "AAPL": "COO"
-    },
-    "initials": "KS"
-  },
-  {
     "id": "newstead-jennifer-0525",
     "cik": "1780525",
     "name": "Newstead Jennifer",
@@ -20,6 +9,17 @@
       "AAPL": "SVP, GC and Government Affairs"
     },
     "initials": "NJ"
+  },
+  {
+    "id": "khan-sabih-8476",
+    "cik": "2078476",
+    "name": "Khan Sabih",
+    "title": "COO",
+    "company": "AAPL",
+    "roles": {
+      "AAPL": "COO"
+    },
+    "initials": "KS"
   },
   {
     "id": "levinson-arthur-d-4128",
@@ -1332,6 +1332,17 @@
     "initials": "DR"
   },
   {
+    "id": "herrington-douglas-j-6006",
+    "cik": "1936006",
+    "name": "Herrington Douglas J",
+    "title": "CEO Worldwide Amazon Stores",
+    "company": "AMZN",
+    "roles": {
+      "AMZN": "CEO Worldwide Amazon Stores"
+    },
+    "initials": "HD"
+  },
+  {
     "id": "jassy-andrew-r-4545",
     "cik": "1374545",
     "name": "Jassy Andrew R",
@@ -1352,17 +1363,6 @@
       "AMZN": "CEO Amazon Web Services"
     },
     "initials": "GM"
-  },
-  {
-    "id": "herrington-douglas-j-6006",
-    "cik": "1936006",
-    "name": "Herrington Douglas J",
-    "title": "CEO Worldwide Amazon Stores",
-    "company": "AMZN",
-    "roles": {
-      "AMZN": "CEO Worldwide Amazon Stores"
-    },
-    "initials": "HD"
   },
   {
     "id": "zapolsky-david-7979",
@@ -1938,6 +1938,28 @@
     "initials": "WJ"
   },
   {
+    "id": "stat-lauren-elaina-friedman-0244",
+    "cik": "1840244",
+    "name": "Stat Lauren Elaina Friedman",
+    "title": "Director",
+    "company": "PLTR",
+    "roles": {
+      "PLTR": "Director"
+    },
+    "initials": "SL"
+  },
+  {
+    "id": "sankar-shyam-4159",
+    "cik": "1824159",
+    "name": "Sankar Shyam",
+    "title": "See Remarks",
+    "company": "PLTR",
+    "roles": {
+      "PLTR": "See Remarks"
+    },
+    "initials": "SS"
+  },
+  {
     "id": "thiel-peter-1060",
     "cik": "1211060",
     "name": "THIEL PETER",
@@ -2065,17 +2087,6 @@
     "initials": "TR"
   },
   {
-    "id": "sankar-shyam-4159",
-    "cik": "1824159",
-    "name": "Sankar Shyam",
-    "title": "See Remarks",
-    "company": "PLTR",
-    "roles": {
-      "PLTR": "See Remarks"
-    },
-    "initials": "SS"
-  },
-  {
     "id": "karp-alexander-c-3951",
     "cik": "1823951",
     "name": "Karp Alexander C.",
@@ -2118,17 +2129,6 @@
       "PLTR": "Director"
     },
     "initials": "MA"
-  },
-  {
-    "id": "stat-lauren-elaina-friedman-0244",
-    "cik": "1840244",
-    "name": "Stat Lauren Elaina Friedman",
-    "title": "Director",
-    "company": "PLTR",
-    "roles": {
-      "PLTR": "Director"
-    },
-    "initials": "SL"
   },
   {
     "id": "woersching-eric-h-0526",
@@ -2934,6 +2934,17 @@
     "initials": "LC"
   },
   {
+    "id": "kleinerman-christian-9088",
+    "cik": "1979088",
+    "name": "Kleinerman Christian",
+    "title": "EVP, Product Management",
+    "company": "SNOW",
+    "roles": {
+      "SNOW": "EVP, Product Management"
+    },
+    "initials": "KC"
+  },
+  {
     "id": "dageville-benoit-1737",
     "cik": "1821737",
     "name": "Dageville Benoit",
@@ -2965,17 +2976,6 @@
       "SNOW": "Director"
     },
     "initials": "SM"
-  },
-  {
-    "id": "kleinerman-christian-9088",
-    "cik": "1979088",
-    "name": "Kleinerman Christian",
-    "title": "EVP, Product Management",
-    "company": "SNOW",
-    "roles": {
-      "SNOW": "EVP, Product Management"
-    },
-    "initials": "KC"
   },
   {
     "id": "beaulier-jonathan-mead-7025",
