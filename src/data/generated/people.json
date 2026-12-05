@@ -143,17 +143,6 @@
     "initials": "KC"
   },
   {
-    "id": "neal-stephen-c-8670",
-    "cik": "1768670",
-    "name": "Neal Stephen C",
-    "title": "Director",
-    "company": "NVDA",
-    "roles": {
-      "NVDA": "Director"
-    },
-    "initials": "NS"
-  },
-  {
     "id": "taneja-vaibhav-1340",
     "cik": "1771340",
     "name": "Taneja Vaibhav",
@@ -3418,17 +3407,6 @@
     "initials": "BL"
   },
   {
-    "id": "mcinerney-ryan-8261",
-    "cik": "1578261",
-    "name": "MCINERNEY RYAN",
-    "title": "Chief Executive Officer",
-    "company": "V",
-    "roles": {
-      "V": "Chief Executive Officer"
-    },
-    "initials": "MR"
-  },
-  {
     "id": "fabara-paul-d-6987",
     "cik": "1646987",
     "name": "Fabara Paul D",
@@ -3449,6 +3427,17 @@
       "V": "PRESIDENT, TECHNOLOGY"
     },
     "initials": "TR"
+  },
+  {
+    "id": "mcinerney-ryan-8261",
+    "cik": "1578261",
+    "name": "MCINERNEY RYAN",
+    "title": "Chief Executive Officer",
+    "company": "V",
+    "roles": {
+      "V": "Chief Executive Officer"
+    },
+    "initials": "MR"
   },
   {
     "id": "rottenberg-julie-b-7192",
@@ -3495,37 +3484,15 @@
     "initials": "SC"
   },
   {
-    "id": "bedi-ratinder-paul-singh-6875",
-    "cik": "2166875",
-    "name": "Bedi Ratinder Paul Singh",
-    "title": "Interim Global Chief Risk Ofcr",
-    "company": "PYPL",
-    "roles": {
-      "PYPL": "Interim Global Chief Risk Ofcr"
-    },
-    "initials": "BR"
-  },
-  {
     "id": "kereere-suzan-6086",
     "cik": "1896086",
     "name": "Kereere Suzan",
-    "title": "President, Global Markets",
+    "title": "Pres., Payment Serv. & Crypto",
     "company": "PYPL",
     "roles": {
-      "PYPL": "President, Global Markets"
+      "PYPL": "Pres., Payment Serv. & Crypto"
     },
     "initials": "KS"
-  },
-  {
-    "id": "keller-frank-6416",
-    "cik": "2006416",
-    "name": "Keller Frank",
-    "title": "Pres., Checkout Sol. & PayPal",
-    "company": "PYPL",
-    "roles": {
-      "PYPL": "Pres., Checkout Sol. & PayPal"
-    },
-    "initials": "KF"
   },
   {
     "id": "natali-chris-5272",
@@ -3539,6 +3506,28 @@
     "initials": "NC"
   },
   {
+    "id": "keller-frank-6416",
+    "cik": "2006416",
+    "name": "Keller Frank",
+    "title": "Pres., Checkout Sol. & PayPal",
+    "company": "PYPL",
+    "roles": {
+      "PYPL": "Pres., Checkout Sol. & PayPal"
+    },
+    "initials": "KF"
+  },
+  {
+    "id": "bedi-ratinder-paul-singh-6875",
+    "cik": "2166875",
+    "name": "Bedi Ratinder Paul Singh",
+    "title": "Interim Global Chief Risk Ofcr",
+    "company": "PYPL",
+    "roles": {
+      "PYPL": "Interim Global Chief Risk Ofcr"
+    },
+    "initials": "BR"
+  },
+  {
     "id": "miller-jamie-s-0697",
     "cik": "1290697",
     "name": "Miller Jamie S",
@@ -3550,17 +3539,6 @@
     "initials": "MJ"
   },
   {
-    "id": "gandhi-sameer-k-1326",
-    "cik": "1201326",
-    "name": "GANDHI SAMEER K",
-    "title": "Director",
-    "company": "CRWD",
-    "roles": {
-      "CRWD": "Director"
-    },
-    "initials": "GS"
-  },
-  {
     "id": "kurtz-george-8564",
     "cik": "1778564",
     "name": "Kurtz George",
@@ -3570,6 +3548,17 @@
       "CRWD": "PRESIDENT AND CEO"
     },
     "initials": "KG"
+  },
+  {
+    "id": "gandhi-sameer-k-1326",
+    "cik": "1201326",
+    "name": "GANDHI SAMEER K",
+    "title": "Director",
+    "company": "CRWD",
+    "roles": {
+      "CRWD": "Director"
+    },
+    "initials": "GS"
   },
   {
     "id": "podbere-burt-w-8610",
@@ -3694,17 +3683,6 @@
         "sharesOwnedAfter": 25946,
         "accession": "0001474506-25-000024",
         "filingUrl": "https://www.sec.gov/Archives/edgar/data/2016181/000147450625000024/0001474506-25-000024-index.htm"
-      },
-      {
-        "ticker": "DJT",
-        "code": "G",
-        "eventType": "gift",
-        "shares": 114750000,
-        "price": null,
-        "date": "2024-12-17",
-        "sharesOwnedAfter": 114750000,
-        "accession": "0001474506-24-000290",
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/2016181/000147450624000290/0001474506-24-000290-index.htm"
       },
       {
         "ticker": "PSQH",

@@ -218,20 +218,20 @@
   "V": {
     "name": "Visa Inc.",
     "sector": "Financials",
-    "price": 428.5,
-    "priceAsOf": "2026-12-01"
+    "price": 426.87,
+    "priceAsOf": "2026-12-03"
   },
   "PYPL": {
     "name": "PayPal Holdings, Inc.",
     "sector": "Financials",
-    "price": 59.11,
-    "priceAsOf": "2026-12-01"
+    "price": 57.636,
+    "priceAsOf": "2026-12-03"
   },
   "CRWD": {
     "name": "CrowdStrike Holdings, Inc.",
     "sector": "Technology",
-    "price": 236.78,
-    "priceAsOf": "2026-12-01"
+    "price": 277.06,
+    "priceAsOf": "2026-12-03"
   },
   "TRMP": {
     "name": "TRMP",
