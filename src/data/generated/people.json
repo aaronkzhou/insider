@@ -1641,28 +1641,6 @@
     "initials": "AC"
   },
   {
-    "id": "denman-kenneth-d-4779",
-    "cik": "1254779",
-    "name": "DENMAN KENNETH D",
-    "title": "Director",
-    "company": "COST",
-    "roles": {
-      "COST": "Director"
-    },
-    "initials": "DK"
-  },
-  {
-    "id": "decker-susan-l-4655",
-    "cik": "1234655",
-    "name": "DECKER SUSAN L",
-    "title": "Director",
-    "company": "COST",
-    "roles": {
-      "COST": "Director"
-    },
-    "initials": "DS"
-  },
-  {
     "id": "west-tony-6201",
     "cik": "1626201",
     "name": "West Tony",

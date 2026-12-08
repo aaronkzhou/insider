@@ -1,233 +1,221 @@
 {
-  "scannedAt": "2026-12-06T20:26:45.080Z",
-  "filingsScanned": 210,
+  "scannedAt": "2026-12-08T02:40:33.563Z",
+  "filingsScanned": 193,
   "alerts": [
     {
-      "ticker": "SLS",
-      "companyName": "SELLAS Life Sciences Group, Inc.",
-      "cik": "0001390478",
-      "insiderCount": 6,
+      "ticker": "BATRB",
+      "companyName": "Atlanta Braves Holdings, Inc.",
+      "cik": "0001958140",
+      "insiderCount": 9,
       "insiders": [
         {
-          "name": "SCHEINBERG DAVID A",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926134902/0001104659-26-134902-index.htm",
+          "name": "Heller Gregory John",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2036380/000203638026000004/0002036380-26-000004-index.htm",
           "type": "sell",
-          "date": "2026-12-03"
+          "date": "2026-12-07"
         },
         {
-          "name": "VAN NOSTRAND ROBERT L",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926134901/0001104659-26-134901-index.htm",
+          "name": "Robinson Jill L.",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2036189/000203618926000010/0002036189-26-000010-index.htm",
           "type": "sell",
-          "date": "2026-12-03"
+          "date": "2026-12-07"
         },
         {
-          "name": "Varian John",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1416176/000110465926134900/0001104659-26-134900-index.htm",
+          "name": "Schiller Derek Gordon",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1958140/000182538326000004/0001825383-26-000004-index.htm",
           "type": "sell",
-          "date": "2026-12-03"
+          "date": "2026-12-07"
         },
         {
-          "name": "Stergiou Angelos M.",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1724253/000110465926134899/0001104659-26-134899-index.htm",
+          "name": "MCGUIRK TERENCE F",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1958140/000123263126000002/0001232631-26-000002-index.htm",
           "type": "sell",
-          "date": "2026-12-02"
+          "date": "2026-12-07"
         },
         {
-          "name": "Burns John Thomas",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1568734/000110465926134898/0001104659-26-134898-index.htm",
+          "name": "Rhodes DeRetta C.",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2035944/000203594426000002/0002035944-26-000002-index.htm",
           "type": "sell",
-          "date": "2026-12-02"
+          "date": "2026-12-07"
         },
         {
-          "name": "CICIC DRAGAN",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1565795/000110465926134897/0001104659-26-134897-index.htm",
+          "name": "Plant Michael P.",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2036190/000203619026000006/0002036190-26-000006-index.htm",
           "type": "sell",
-          "date": "2026-12-02"
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Lucas Wonya Y",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1958140/000171497526000002/0001714975-26-000002-index.htm",
+          "type": "other",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "DEEVY BRIAN",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1958140/000144236026000002/0001442360-26-000002-index.htm",
+          "type": "other",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "MURPHY DIANA M",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1958140/000120537826000014/0001205378-26-000014-index.htm",
+          "type": "other",
+          "date": "2026-12-04"
         }
       ],
       "tracked": false,
       "buys": 0,
       "sells": 6,
+      "other": 3,
+      "direction": "sell"
+    },
+    {
+      "ticker": "LASR",
+      "companyName": "NLIGHT, INC.",
+      "cik": "0001124796",
+      "insiderCount": 3,
+      "insiders": [
+        {
+          "name": "Nias James",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1914730/000162828026077790/0001628280-26-077790-index.htm",
+          "type": "sell",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Corso Joseph John",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1914846/000162828026077789/0001628280-26-077789-index.htm",
+          "type": "sell",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Keeney Scott H",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1738235/000162828026077787/0001628280-26-077787-index.htm",
+          "type": "sell",
+          "date": "2026-12-03"
+        }
+      ],
+      "tracked": false,
+      "buys": 0,
+      "sells": 3,
       "other": 0,
       "direction": "sell"
     },
     {
-      "ticker": "VCYT",
-      "companyName": "VERACYTE, INC.",
-      "cik": "0001384101",
-      "insiderCount": 6,
+      "ticker": "ANET",
+      "companyName": "Arista Networks, Inc.",
+      "cik": "0001596532",
+      "insiderCount": 3,
       "insiders": [
         {
-          "name": "Wygant Jonathan",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1584145/000158414526000013/0001584145-26-000013-index.htm",
-          "type": "other",
-          "date": "2026-12-02"
-        },
-        {
-          "name": "Chambers Rebecca",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1823563/000182356326000018/0001823563-26-000018-index.htm",
+          "name": "Ullal Jayshree",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1605809/000159653226000323/0001596532-26-000323-index.htm",
           "type": "sell",
-          "date": "2026-12-04"
+          "date": "2026-12-03"
         },
         {
-          "name": "Leite John",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1991536/000199153626000015/0001991536-26-000015-index.htm",
-          "type": "other",
-          "date": "2026-12-02"
-        },
-        {
-          "name": "Stapley Marc",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1539796/000153979626000021/0001539796-26-000021-index.htm",
-          "type": "other",
-          "date": "2026-12-02"
-        },
-        {
-          "name": "McGuire Annie",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1914620/000191462026000015/0001914620-26-000015-index.htm",
-          "type": "other",
-          "date": "2026-12-02"
-        },
-        {
-          "name": "Febbo Phillip G.",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1649245/000164924526000011/0001649245-26-000011-index.htm",
+          "name": "Scheinman Daniel",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1605698/000159653226000322/0001596532-26-000322-index.htm",
           "type": "sell",
-          "date": "2026-12-04"
+          "date": "2026-12-03"
+        },
+        {
+          "name": "BECHTOLSHEIM ANDREAS",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000321/0001596532-26-000321-index.htm",
+          "type": "sell",
+          "date": "2026-12-03"
+        }
+      ],
+      "tracked": false,
+      "buys": 0,
+      "sells": 3,
+      "other": 0,
+      "direction": "sell"
+    },
+    {
+      "ticker": "GNLX",
+      "companyName": "GENELUX Corp",
+      "cik": "0001231457",
+      "insiderCount": 3,
+      "insiders": [
+        {
+          "name": "Yu Yong",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1937482/000149315226055715/0001493152-26-055715-index.htm",
+          "type": "sell",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Cappello Joseph",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1939198/000149315226055714/0001493152-26-055714-index.htm",
+          "type": "sell",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Zindrick Thomas",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1937573/000149315226055713/0001493152-26-055713-index.htm",
+          "type": "sell",
+          "date": "2026-12-03"
+        }
+      ],
+      "tracked": false,
+      "buys": 0,
+      "sells": 3,
+      "other": 0,
+      "direction": "sell"
+    },
+    {
+      "ticker": "PGNY",
+      "companyName": "Progyny, Inc.",
+      "cik": "0001551306",
+      "insiderCount": 3,
+      "insiders": [
+        {
+          "name": "Anevski Peter",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1576147/000155130626000197/0001551306-26-000197-index.htm",
+          "type": "sell",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Swartz Allison",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1956339/000155130626000195/0001551306-26-000195-index.htm",
+          "type": "sell",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Livingston Mark S.",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1824161/000155130626000193/0001551306-26-000193-index.htm",
+          "type": "other",
+          "date": "2026-12-03"
         }
       ],
       "tracked": false,
       "buys": 0,
       "sells": 2,
-      "other": 4,
-      "direction": "sell"
-    },
-    {
-      "ticker": "RDVT",
-      "companyName": "Red Violet, Inc.",
-      "cik": "0001720116",
-      "insiderCount": 4,
-      "insiders": [
-        {
-          "name": "DELL JEFFREY ALAN",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1720116/000119312526488722/0001193125-26-488722-index.htm",
-          "type": "sell",
-          "date": "2026-12-04"
-        },
-        {
-          "name": "MacLachlan Daniel",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1720116/000119312526488721/0001193125-26-488721-index.htm",
-          "type": "sell",
-          "date": "2026-12-04"
-        },
-        {
-          "name": "Dubner Derek",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1720116/000119312526488719/0001193125-26-488719-index.htm",
-          "type": "sell",
-          "date": "2026-12-04"
-        },
-        {
-          "name": "Reilly James Patrick",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1720116/000119312526488717/0001193125-26-488717-index.htm",
-          "type": "sell",
-          "date": "2026-12-04"
-        }
-      ],
-      "tracked": false,
-      "buys": 0,
-      "sells": 4,
-      "other": 0,
-      "direction": "sell"
-    },
-    {
-      "ticker": "CLSKW",
-      "companyName": "CLEANSPARK, INC.",
-      "cik": "0000827876",
-      "insiderCount": 4,
-      "insiders": [
-        {
-          "name": "Monnig Taylor",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2022141/000119312526488683/0001193125-26-488683-index.htm",
-          "type": "sell",
-          "date": "2026-12-04"
-        },
-        {
-          "name": "Garrison Scott Eugene",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2022147/000119312526488682/0001193125-26-488682-index.htm",
-          "type": "sell",
-          "date": "2026-12-04"
-        },
-        {
-          "name": "Vecchiarelli Gary Anthony",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1568128/000119312526488680/0001193125-26-488680-index.htm",
-          "type": "sell",
-          "date": "2026-12-04"
-        },
-        {
-          "name": "Schultz S. Matthew",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1625587/000119312526488678/0001193125-26-488678-index.htm",
-          "type": "other",
-          "date": "2026-12-03"
-        }
-      ],
-      "tracked": false,
-      "buys": 0,
-      "sells": 3,
       "other": 1,
       "direction": "sell"
     },
     {
-      "ticker": "SAIL",
-      "companyName": "SailPoint, Inc.",
-      "cik": "0002030781",
+      "ticker": "LMND",
+      "companyName": "Lemonade, Inc.",
+      "cik": "0001691421",
       "insiderCount": 3,
       "insiders": [
         {
-          "name": "CAROLAN BRIAN",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2030781/000127971426000033/0001279714-26-000033-index.htm",
+          "name": "Peters John Sheldon",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1816299/000181629926000026/0001816299-26-000026-index.htm",
           "type": "sell",
           "date": "2026-12-03"
         },
         {
-          "name": "HAGAN JAMES MALCOLM",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2030781/000187717026000008/0001877170-26-000008-index.htm",
+          "name": "Prosor Maya",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2011118/000201111826000013/0002011118-26-000013-index.htm",
           "type": "sell",
           "date": "2026-12-03"
         },
         {
-          "name": "Mills Matt",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2030781/000178688326000035/0001786883-26-000035-index.htm",
+          "name": "BIXBY TIMOTHY E",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1691421/000123214226000013/0001232142-26-000013-index.htm",
           "type": "sell",
           "date": "2026-12-03"
-        }
-      ],
-      "tracked": false,
-      "buys": 0,
-      "sells": 3,
-      "other": 0,
-      "direction": "sell"
-    },
-    {
-      "ticker": "ALEC",
-      "companyName": "Alector, Inc.",
-      "cik": "0001653087",
-      "insiderCount": 3,
-      "insiders": [
-        {
-          "name": "Rosenthal Arnon",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1757770/000119312526488556/0001193125-26-488556-index.htm",
-          "type": "sell",
-          "date": "2026-12-02"
-        },
-        {
-          "name": "Wong-Sarad Grace",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2074667/000119312526488555/0001193125-26-488555-index.htm",
-          "type": "sell",
-          "date": "2026-12-02"
-        },
-        {
-          "name": "Berkley Neil Lindsay",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2075298/000119312526488554/0001193125-26-488554-index.htm",
-          "type": "sell",
-          "date": "2026-12-02"
         }
       ],
       "tracked": false,
