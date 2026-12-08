@@ -1872,17 +1872,6 @@
     "initials": "CC"
   },
   {
-    "id": "nelson-julie-4394",
-    "cik": "1914394",
-    "name": "Nelson Julie",
-    "title": "Chief Operating Officer",
-    "company": "APPH",
-    "roles": {
-      "APPH": "Chief Operating Officer"
-    },
-    "initials": "NJ"
-  },
-  {
     "id": "lee-david-j-5182",
     "cik": "1605182",
     "name": "Lee David J.",
@@ -2901,6 +2890,28 @@
     "initials": "LC"
   },
   {
+    "id": "garrett-mark-6215",
+    "cik": "1246215",
+    "name": "GARRETT MARK",
+    "title": "Director",
+    "company": "SNOW",
+    "roles": {
+      "SNOW": "Director"
+    },
+    "initials": "GM"
+  },
+  {
+    "id": "speiser-michael-l-3644",
+    "cik": "1433644",
+    "name": "Speiser Michael L",
+    "title": "Director",
+    "company": "SNOW",
+    "roles": {
+      "SNOW": "Director"
+    },
+    "initials": "SM"
+  },
+  {
     "id": "kleinerman-christian-9088",
     "cik": "1979088",
     "name": "Kleinerman Christian",
@@ -2934,17 +2945,6 @@
     "initials": "SF"
   },
   {
-    "id": "speiser-michael-l-3644",
-    "cik": "1433644",
-    "name": "Speiser Michael L",
-    "title": "Director",
-    "company": "SNOW",
-    "roles": {
-      "SNOW": "Director"
-    },
-    "initials": "SM"
-  },
-  {
     "id": "beaulier-jonathan-mead-7025",
     "cik": "2127025",
     "name": "Beaulier Jonathan Mead",
@@ -2976,17 +2976,6 @@
       "SNOW": "SVP, Engineering"
     },
     "initials": "RV"
-  },
-  {
-    "id": "garrett-mark-6215",
-    "cik": "1246215",
-    "name": "GARRETT MARK",
-    "title": "Director",
-    "company": "SNOW",
-    "roles": {
-      "SNOW": "Director"
-    },
-    "initials": "GM"
   },
   {
     "id": "koopmans-chris-6204",

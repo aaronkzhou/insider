@@ -68,8 +68,8 @@
   "DIS": {
     "name": "Walt Disney Co.",
     "sector": "Media",
-    "price": 131.505,
-    "priceAsOf": "2026-12-01"
+    "price": 132.3,
+    "priceAsOf": "2026-12-07"
   },
   "DJT": {
     "name": "Trump Media & Technology Group Corp.",
@@ -188,8 +188,8 @@
   "SNOW": {
     "name": "Snowflake Inc.",
     "sector": "Technology",
-    "price": 298,
-    "priceAsOf": "2026-12-02"
+    "price": 300,
+    "priceAsOf": "2026-12-07"
   },
   "MRVL": {
     "name": "Marvell Technology, Inc.",
