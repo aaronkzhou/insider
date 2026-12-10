@@ -110,6 +110,17 @@
     "initials": "HA"
   },
   {
+    "id": "dabiri-john-8224",
+    "cik": "1818224",
+    "name": "Dabiri John",
+    "title": "Director",
+    "company": "NVDA",
+    "roles": {
+      "NVDA": "Director"
+    },
+    "initials": "DJ"
+  },
+  {
     "id": "teter-timothy-s-6841",
     "cik": "1696841",
     "name": "Teter Timothy S.",
@@ -1872,6 +1883,17 @@
     "initials": "CC"
   },
   {
+    "id": "nelson-julie-4394",
+    "cik": "1914394",
+    "name": "Nelson Julie",
+    "title": "Chief Operating Officer",
+    "company": "APPH",
+    "roles": {
+      "APPH": "Chief Operating Officer"
+    },
+    "initials": "NJ"
+  },
+  {
     "id": "lee-david-j-5182",
     "cik": "1605182",
     "name": "Lee David J.",
@@ -2648,6 +2670,17 @@
     "initials": "HJ"
   },
   {
+    "id": "harris-parker-4774",
+    "cik": "1294774",
+    "name": "Harris Parker",
+    "title": "Co-Founder",
+    "company": "CRM",
+    "roles": {
+      "CRM": "Co-Founder"
+    },
+    "initials": "HP"
+  },
+  {
     "id": "kirk-david-blair-7892",
     "cik": "2077892",
     "name": "Kirk David Blair",
@@ -3264,17 +3297,6 @@
     "initials": "KH"
   },
   {
-    "id": "patten-jarrod-m-9191",
-    "cik": "1309191",
-    "name": "Patten Jarrod M",
-    "title": "Director",
-    "company": "MSTR",
-    "roles": {
-      "MSTR": "Director"
-    },
-    "initials": "PJ"
-  },
-  {
     "id": "chow-thomas-c-4012",
     "cik": "1834012",
     "name": "Chow Thomas C.",
@@ -3284,6 +3306,17 @@
       "MSTR": "EVP & General Counsel"
     },
     "initials": "CT"
+  },
+  {
+    "id": "patten-jarrod-m-9191",
+    "cik": "1309191",
+    "name": "Patten Jarrod M",
+    "title": "Director",
+    "company": "MSTR",
+    "roles": {
+      "MSTR": "Director"
+    },
+    "initials": "PJ"
   },
   {
     "id": "le-phong-1669",
