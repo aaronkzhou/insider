@@ -1,157 +1,53 @@
 {
-  "scannedAt": "2026-12-10T03:07:03.375Z",
-  "filingsScanned": 214,
+  "scannedAt": "2026-12-11T05:59:19.694Z",
+  "filingsScanned": 196,
   "alerts": [
     {
-      "ticker": "ROK",
-      "companyName": "ROCKWELL AUTOMATION, INC",
-      "cik": "0001024478",
-      "insiderCount": 13,
+      "ticker": "ESTC",
+      "companyName": "Elastic N.V.",
+      "cik": "0001707753",
+      "insiderCount": 6,
       "insiders": [
         {
-          "name": "Reynolds Jordan Canfield",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2158511/000102447826000085/0001024478-26-000085-index.htm",
-          "type": "other",
-          "date": "2026-12-08"
-        },
-        {
-          "name": "Buttermore Robert L.",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1963701/000196370126000013/0001963701-26-000013-index.htm",
-          "type": "other",
-          "date": "2026-12-08"
-        },
-        {
-          "name": "House Rebecca W",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1693217/000102447826000084/0001024478-26-000084-index.htm",
+          "name": "Banon Shay",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1753445/000112329226001649/0001123292-26-001649-index.htm",
           "type": "sell",
-          "date": "2026-12-07"
+          "date": "2026-12-09"
         },
         {
-          "name": "Riesterer Terry L.",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1794668/000102447826000083/0001024478-26-000083-index.htm",
-          "type": "other",
-          "date": "2026-12-08"
-        },
-        {
-          "name": "MILLER JOHN M",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1305128/000102447826000082/0001024478-26-000082-index.htm",
+          "name": "Dodds Mark Eugene",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2003569/000112329226001648/0001123292-26-001648-index.htm",
           "type": "sell",
-          "date": "2026-12-07"
+          "date": "2026-12-09"
         },
         {
-          "name": "Moret Blake D.",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1515154/000102447826000081/0001024478-26-000081-index.htm",
-          "type": "other",
+          "name": "Herzog Carolyn",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1927549/000112329226001647/0001123292-26-001647-index.htm",
+          "type": "sell",
           "date": "2026-12-08"
         },
         {
-          "name": "Rothe Christian E",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1523212/000102447826000080/0001024478-26-000080-index.htm",
-          "type": "other",
-          "date": "2026-12-08"
+          "name": "Welihinda Navam",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1894706/000112329226001646/0001123292-26-001646-index.htm",
+          "type": "sell",
+          "date": "2026-12-09"
         },
         {
-          "name": "Woods Isaac",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1825762/000102447826000079/0001024478-26-000079-index.htm",
-          "type": "other",
-          "date": "2026-12-08"
+          "name": "Kulkarni Ashutosh",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1829070/000112329226001645/0001123292-26-001645-index.htm",
+          "type": "sell",
+          "date": "2026-12-09"
         },
         {
-          "name": "Bulho Matheus De A G Viera",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2016350/000102447826000078/0001024478-26-000078-index.htm",
-          "type": "other",
-          "date": "2026-12-08"
-        },
-        {
-          "name": "Nardecchia Christopher",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1720483/000102447826000077/0001024478-26-000077-index.htm",
-          "type": "other",
-          "date": "2026-12-08"
-        },
-        {
-          "name": "Perducat Cyril",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1862211/000102447826000076/0001024478-26-000076-index.htm",
-          "type": "other",
-          "date": "2026-12-08"
-        },
-        {
-          "name": "Fordenwalt Matthew W.",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1979295/000102447826000075/0001024478-26-000075-index.htm",
-          "type": "other",
-          "date": "2026-12-08"
-        },
-        {
-          "name": "Myers Tessa M.",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1769006/000102447826000074/0001024478-26-000074-index.htm",
-          "type": "other",
-          "date": "2026-12-08"
+          "name": "Bone Jane E",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1707753/000112329226001644/0001123292-26-001644-index.htm",
+          "type": "sell",
+          "date": "2026-12-09"
         }
       ],
       "tracked": false,
       "buys": 0,
-      "sells": 2,
-      "other": 11,
-      "direction": "sell"
-    },
-    {
-      "ticker": "CTRN",
-      "companyName": "Citi Trends Inc",
-      "cik": "0001318484",
-      "insiderCount": 3,
-      "insiders": [
-        {
-          "name": "Heath David A",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2027104/000110465926136044/0001104659-26-136044-index.htm",
-          "type": "buy",
-          "date": "2026-12-04"
-        },
-        {
-          "name": "Faw Benjamin Taylor",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2105018/000110465926136043/0001104659-26-136043-index.htm",
-          "type": "buy",
-          "date": "2026-12-04"
-        },
-        {
-          "name": "Witherspoon Kamau Omari",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1903520/000110465926136009/0001104659-26-136009-index.htm",
-          "type": "other",
-          "date": null
-        }
-      ],
-      "tracked": false,
-      "buys": 2,
-      "sells": 0,
-      "other": 1,
-      "direction": "buy"
-    },
-    {
-      "ticker": "MGX",
-      "companyName": "Metagenomi Therapeutics, Inc.",
-      "cik": "0001785279",
-      "insiderCount": 3,
-      "insiders": [
-        {
-          "name": "Irish Jian",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1995697/000119312526492366/0001193125-26-492366-index.htm",
-          "type": "sell",
-          "date": "2026-12-07"
-        },
-        {
-          "name": "Wapnick Pamela",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1995657/000119312526492351/0001193125-26-492351-index.htm",
-          "type": "sell",
-          "date": "2026-12-07"
-        },
-        {
-          "name": "Wein Matthew",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2009713/000119312526492347/0001193125-26-492347-index.htm",
-          "type": "sell",
-          "date": "2026-12-07"
-        }
-      ],
-      "tracked": false,
-      "buys": 0,
-      "sells": 3,
+      "sells": 6,
       "other": 0,
       "direction": "sell"
     }

@@ -2,8 +2,8 @@
   "AAPL": {
     "name": "Apple Inc.",
     "sector": "Technology",
-    "price": 350.93,
-    "priceAsOf": "2026-12-01"
+    "price": 350.37,
+    "priceAsOf": "2026-12-08"
   },
   "MSFT": {
     "name": "Microsoft Corp.",
@@ -188,8 +188,8 @@
   "SNOW": {
     "name": "Snowflake Inc.",
     "sector": "Technology",
-    "price": 300,
-    "priceAsOf": "2026-12-07"
+    "price": 293.56,
+    "priceAsOf": "2026-12-09"
   },
   "MRVL": {
     "name": "Marvell Technology, Inc.",
@@ -230,8 +230,8 @@
   "CRWD": {
     "name": "CrowdStrike Holdings, Inc.",
     "sector": "Technology",
-    "price": 267.36,
-    "priceAsOf": "2026-12-07"
+    "price": 252.86,
+    "priceAsOf": "2026-12-09"
   },
   "TRMP": {
     "name": "TRMP",

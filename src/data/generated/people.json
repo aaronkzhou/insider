@@ -2923,6 +2923,28 @@
     "initials": "LC"
   },
   {
+    "id": "kleinerman-christian-9088",
+    "cik": "1979088",
+    "name": "Kleinerman Christian",
+    "title": "EVP, Product Management",
+    "company": "SNOW",
+    "roles": {
+      "SNOW": "EVP, Product Management"
+    },
+    "initials": "KC"
+  },
+  {
+    "id": "briggs-teresa-7659",
+    "cik": "1767659",
+    "name": "Briggs Teresa",
+    "title": "Director",
+    "company": "SNOW",
+    "roles": {
+      "SNOW": "Director"
+    },
+    "initials": "BT"
+  },
+  {
     "id": "garrett-mark-6215",
     "cik": "1246215",
     "name": "GARRETT MARK",
@@ -2943,17 +2965,6 @@
       "SNOW": "Director"
     },
     "initials": "SM"
-  },
-  {
-    "id": "kleinerman-christian-9088",
-    "cik": "1979088",
-    "name": "Kleinerman Christian",
-    "title": "EVP, Product Management",
-    "company": "SNOW",
-    "roles": {
-      "SNOW": "EVP, Product Management"
-    },
-    "initials": "KC"
   },
   {
     "id": "dageville-benoit-1737",
