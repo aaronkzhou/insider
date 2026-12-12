@@ -110,6 +110,17 @@
     "initials": "HA"
   },
   {
+    "id": "kress-colette-8670",
+    "cik": "1588670",
+    "name": "Kress Colette",
+    "title": "EVP & Chief Financial Officer",
+    "company": "NVDA",
+    "roles": {
+      "NVDA": "EVP & Chief Financial Officer"
+    },
+    "initials": "KC"
+  },
+  {
     "id": "dabiri-john-8224",
     "cik": "1818224",
     "name": "Dabiri John",
@@ -141,17 +152,6 @@
       "NVDA": "Director"
     },
     "initials": "SM"
-  },
-  {
-    "id": "kress-colette-8670",
-    "cik": "1588670",
-    "name": "Kress Colette",
-    "title": "EVP & Chief Financial Officer",
-    "company": "NVDA",
-    "roles": {
-      "NVDA": "EVP & Chief Financial Officer"
-    },
-    "initials": "KC"
   },
   {
     "id": "taneja-vaibhav-1340",
@@ -3570,17 +3570,6 @@
       "CRWD": "Director"
     },
     "initials": "GS"
-  },
-  {
-    "id": "podbere-burt-w-8610",
-    "cik": "1778610",
-    "name": "Podbere Burt W.",
-    "title": "CHIEF FINANCIAL OFFICER",
-    "company": "CRWD",
-    "roles": {
-      "CRWD": "CHIEF FINANCIAL OFFICER"
-    },
-    "initials": "PB"
   },
   {
     "id": "donald-trump-jr-6181",

@@ -14,8 +14,8 @@
   "NVDA": {
     "name": "NVIDIA Corp.",
     "sector": "Semiconductors",
-    "price": 129.72,
-    "priceAsOf": "2026-12-07"
+    "price": 132.2792,
+    "priceAsOf": "2026-12-10"
   },
   "TSLA": {
     "name": "Tesla, Inc.",
@@ -230,8 +230,8 @@
   "CRWD": {
     "name": "CrowdStrike Holdings, Inc.",
     "sector": "Technology",
-    "price": 252.86,
-    "priceAsOf": "2026-12-09"
+    "price": 248.38,
+    "priceAsOf": "2026-12-10"
   },
   "TRMP": {
     "name": "TRMP",
