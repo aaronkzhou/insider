@@ -1,133 +1,66 @@
 {
-  "scannedAt": "2026-12-14T03:54:50.484Z",
-  "filingsScanned": 225,
+  "scannedAt": "2026-12-15T10:17:05.747Z",
+  "filingsScanned": 210,
   "alerts": [
     {
-      "ticker": "ABEV",
-      "companyName": "AMBEV S.A.",
-      "cik": "0001565025",
+      "ticker": "SITM",
+      "companyName": "SITIME Corp",
+      "cik": "0001451809",
       "insiderCount": 9,
       "insiders": [
         {
-          "name": "Seligman Milton",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2120705/000119312526495028/0001193125-26-495028-index.htm",
+          "name": "Takata Akira",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1791855/000179185526000008/0001791855-26-000008-index.htm",
           "type": "sell",
-          "date": "2026-11-18"
+          "date": "2026-12-14"
         },
         {
-          "name": "Pires Dias Luciana",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2115515/000119312526495027/0001193125-26-495027-index.htm",
-          "type": "other",
-          "date": null
-        },
-        {
-          "name": "Machado de Matos Lia",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2009771/000119312526495025/0001193125-26-495025-index.htm",
-          "type": "other",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "Colletti Barbosa Fabio",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2115151/000119312526495024/0001193125-26-495024-index.htm",
-          "type": "other",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "Carlos De Marchi Victorio",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2115170/000119312526495022/0001193125-26-495022-index.htm",
-          "type": "other",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "Malik Parente Guilherme",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2115640/000119312526495021/0001193125-26-495021-index.htm",
-          "type": "other",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "Derbli de Carvalho Joao Coelho Rua",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2116109/000119312526495020/0001193125-26-495020-index.htm",
+          "name": "Bonnot Lionel",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1688236/000168823626000021/0001688236-26-000021-index.htm",
           "type": "sell",
-          "date": "2026-12-08"
+          "date": "2026-12-14"
         },
         {
-          "name": "Maffessoni Fernando",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2149082/000119312526495019/0001193125-26-495019-index.htm",
-          "type": "sell",
-          "date": "2026-11-09"
-        },
-        {
-          "name": "Gemael Hoefel Fernanda",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2115561/000119312526495018/0001193125-26-495018-index.htm",
+          "name": "VASHIST RAJESH",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1451809/000133907626000028/0001339076-26-000028-index.htm",
           "type": "other",
-          "date": null
-        }
-      ],
-      "tracked": false,
-      "buys": 0,
-      "sells": 3,
-      "other": 6,
-      "direction": "sell"
-    },
-    {
-      "ticker": "HPE-PC",
-      "companyName": "Hewlett Packard Enterprise Co",
-      "cik": "0001645590",
-      "insiderCount": 9,
-      "insiders": [
+          "date": "2026-12-10"
+        },
         {
-          "name": "SCHULTZ JOHN F",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1645590/000154893326000008/0001548933-26-000008-index.htm",
+          "name": "Kreindl Torsten",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1792769/000179276926000017/0001792769-26-000017-index.htm",
+          "type": "sell",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Pangrazio Vincent P",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1514114/000151411426000019/0001514114-26-000019-index.htm",
           "type": "other",
-          "date": "2026-12-09"
+          "date": "2026-12-10"
         },
         {
-          "name": "Neri Antonio F",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1648401/000164840126000019/0001648401-26-000019-index.htm",
+          "name": "Sevalia Piyush B",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1790756/000179075626000025/0001790756-26-000025-index.htm",
+          "type": "sell",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Assaderaghi Fariborz",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1834679/000183467926000023/0001834679-26-000023-index.htm",
+          "type": "sell",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Ahamad Samsheer",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2014208/000201420826000014/0002014208-26-000014-index.htm",
           "type": "other",
-          "date": "2026-12-09"
+          "date": "2026-12-10"
         },
         {
-          "name": "RUSSO FIDELMA",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1700118/000170011826000013/0001700118-26-000013-index.htm",
-          "type": "sell",
-          "date": "2026-12-09"
-        },
-        {
-          "name": "MYERS MARIE",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1656326/000165632626000010/0001656326-26-000010-index.htm",
+          "name": "Howe Elizabeth A.",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1999852/000199985226000007/0001999852-26-000007-index.htm",
           "type": "other",
-          "date": "2026-12-09"
-        },
-        {
-          "name": "MacDonald Neil B",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1812556/000181255626000012/0001812556-26-000012-index.htm",
-          "type": "sell",
-          "date": "2026-12-09"
-        },
-        {
-          "name": "Karros Kirt P",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1645590/000158488326000014/0001584883-26-000014-index.htm",
-          "type": "sell",
-          "date": "2026-12-09"
-        },
-        {
-          "name": "Dillow Stacy L",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1788574/000178857426000008/0001788574-26-000008-index.htm",
-          "type": "other",
-          "date": "2026-12-09"
-        },
-        {
-          "name": "Culloty Maeve C",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2060058/000206005826000008/0002060058-26-000008-index.htm",
-          "type": "sell",
-          "date": "2026-12-09"
-        },
-        {
-          "name": "Cox Jeremy",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1655286/000165528626000008/0001655286-26-000008-index.htm",
-          "type": "sell",
-          "date": "2026-12-09"
+          "date": "2026-12-10"
         }
       ],
       "tracked": false,
@@ -137,71 +70,34 @@
       "direction": "sell"
     },
     {
-      "ticker": "INSW",
-      "companyName": "International Seaways, Inc.",
-      "cik": "0001679049",
-      "insiderCount": 4,
-      "insiders": [
-        {
-          "name": "Solon Derek G.",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1699442/000167904926000183/0001679049-26-000183-index.htm",
-          "type": "sell",
-          "date": "2026-12-10"
-        },
-        {
-          "name": "Nugent William F.",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1699272/000167904926000181/0001679049-26-000181-index.htm",
-          "type": "sell",
-          "date": "2026-12-10"
-        },
-        {
-          "name": "Pribor Jeffrey",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679049/000167904926000179/0001679049-26-000179-index.htm",
-          "type": "sell",
-          "date": "2026-12-10"
-        },
-        {
-          "name": "Oshodi Adewale",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679049/000167904926000177/0001679049-26-000177-index.htm",
-          "type": "other",
-          "date": "2026-12-10"
-        }
-      ],
-      "tracked": false,
-      "buys": 0,
-      "sells": 3,
-      "other": 1,
-      "direction": "sell"
-    },
-    {
-      "ticker": "BKSY",
-      "companyName": "BlackSky Technology Inc.",
-      "cik": "0001753539",
+      "ticker": "BXCAP",
+      "companyName": "BOX INC",
+      "cik": "0001372612",
       "insiderCount": 3,
       "insiders": [
         {
-          "name": "Lin Christiana L",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1753539/000140095426000017/0001400954-26-000017-index.htm",
+          "name": "Yuhjtman Omer",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2160872/000119312526496377/0001193125-26-496377-index.htm",
+          "type": "other",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Smith Dylan C",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1606410/000119312526496372/0001193125-26-496372-index.htm",
           "type": "sell",
           "date": "2026-12-10"
         },
         {
-          "name": "O'Toole Brian E",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000174/0001753539-26-000174-index.htm",
-          "type": "sell",
-          "date": "2026-12-10"
-        },
-        {
-          "name": "Dubois Henry Edward",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1753539/000134998326000019/0001349983-26-000019-index.htm",
+          "name": "Levie Aaron",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1606525/000119312526496367/0001193125-26-496367-index.htm",
           "type": "sell",
           "date": "2026-12-10"
         }
       ],
       "tracked": false,
       "buys": 0,
-      "sells": 3,
-      "other": 0,
+      "sells": 2,
+      "other": 1,
       "direction": "sell"
     }
   ]

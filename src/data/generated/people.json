@@ -2813,28 +2813,6 @@
     "initials": "AC"
   },
   {
-    "id": "subaiya-thimaya-k-5287",
-    "cik": "2015287",
-    "name": "Subaiya Thimaya K.",
-    "title": "EVP, Operations",
-    "company": "CSCO",
-    "roles": {
-      "CSCO": "EVP, Operations"
-    },
-    "initials": "ST"
-  },
-  {
-    "id": "robbins-charles-9655",
-    "cik": "1559655",
-    "name": "Robbins Charles",
-    "title": "Chair and CEO",
-    "company": "CSCO",
-    "roles": {
-      "CSCO": "Chair and CEO"
-    },
-    "initials": "RC"
-  },
-  {
     "id": "tuszik-oliver-6411",
     "cik": "2066411",
     "name": "Tuszik Oliver",
@@ -2846,15 +2824,15 @@
     "initials": "TO"
   },
   {
-    "id": "stahlkopf-deborah-l-3299",
-    "cik": "1873299",
-    "name": "Stahlkopf Deborah L",
-    "title": "EVP and Chief Legal Officer",
+    "id": "subaiya-thimaya-k-5287",
+    "cik": "2015287",
+    "name": "Subaiya Thimaya K.",
+    "title": "EVP, Operations",
     "company": "CSCO",
     "roles": {
-      "CSCO": "EVP and Chief Legal Officer"
+      "CSCO": "EVP, Operations"
     },
-    "initials": "SD"
+    "initials": "ST"
   },
   {
     "id": "patterson-mark-0779",
@@ -2877,6 +2855,28 @@
       "CSCO": "President and CPO"
     },
     "initials": "PJ"
+  },
+  {
+    "id": "robbins-charles-9655",
+    "cik": "1559655",
+    "name": "Robbins Charles",
+    "title": "Chair and CEO",
+    "company": "CSCO",
+    "roles": {
+      "CSCO": "Chair and CEO"
+    },
+    "initials": "RC"
+  },
+  {
+    "id": "stahlkopf-deborah-l-3299",
+    "cik": "1873299",
+    "name": "Stahlkopf Deborah L",
+    "title": "EVP and Chief Legal Officer",
+    "company": "CSCO",
+    "roles": {
+      "CSCO": "EVP and Chief Legal Officer"
+    },
+    "initials": "SD"
   },
   {
     "id": "fink-nichlas-a-5737",
@@ -2921,6 +2921,17 @@
       "SMCI": "President and CEO"
     },
     "initials": "LC"
+  },
+  {
+    "id": "ramaswamy-sridhar-5472",
+    "cik": "1715472",
+    "name": "Ramaswamy Sridhar",
+    "title": "Chief Executive Officer",
+    "company": "SNOW",
+    "roles": {
+      "SNOW": "Chief Executive Officer"
+    },
+    "initials": "RS"
   },
   {
     "id": "kleinerman-christian-9088",
@@ -3009,17 +3020,6 @@
       "SNOW": "Chief Accounting Officer"
     },
     "initials": "HE"
-  },
-  {
-    "id": "raghunathan-vivek-8740",
-    "cik": "2038740",
-    "name": "Raghunathan Vivek",
-    "title": "SVP, Engineering",
-    "company": "SNOW",
-    "roles": {
-      "SNOW": "SVP, Engineering"
-    },
-    "initials": "RV"
   },
   {
     "id": "koopmans-chris-6204",
@@ -4820,6 +4820,21 @@
     "initials": "NP",
     "congressional": true,
     "congressionalTrades": [
+      {
+        "owner": "Self",
+        "asset": "SP 1635 Chestnut Street",
+        "ticker": null,
+        "assetType": "OT",
+        "type": "buy",
+        "date": "2026-11-16",
+        "amountLow": 1000001,
+        "amountHigh": 5000000,
+        "description": "Purchase of residential investment condominium.",
+        "shares": null,
+        "personId": "nancy-pelosi-congress",
+        "docId": 20037991,
+        "filingUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf"
+      },
       {
         "owner": "Spouse",
         "asset": "Warner Bros. Discovery, Inc. - Series A Common Stock",

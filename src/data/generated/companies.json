@@ -176,8 +176,8 @@
   "CSCO": {
     "name": "Cisco Systems, Inc.",
     "sector": "Technology",
-    "price": 98.76,
-    "priceAsOf": "2026-11-19"
+    "price": 119,
+    "priceAsOf": "2026-12-14"
   },
   "SMCI": {
     "name": "Super Micro Computer, Inc.",
@@ -188,8 +188,8 @@
   "SNOW": {
     "name": "Snowflake Inc.",
     "sector": "Technology",
-    "price": 293.56,
-    "priceAsOf": "2026-12-09"
+    "price": 272.56,
+    "priceAsOf": "2026-12-11"
   },
   "MRVL": {
     "name": "Marvell Technology, Inc.",
