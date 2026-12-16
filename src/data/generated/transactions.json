@@ -6630,22 +6630,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026051905/0001628280-26-051905-index.htm"
   },
   {
-    "id": "0001628280-26-048556-1686",
-    "personId": "bharathi-sandeep-5808",
-    "ticker": "MRVL",
-    "type": "sell",
-    "shares": 9013,
-    "price": 199.24,
-    "priceLow": 199.24,
-    "priceHigh": 199.24,
-    "tranches": 1,
-    "date": "2026-07-16",
-    "sharesOwnedAfter": 57139,
-    "accession": "0001628280-26-048556",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026048556/0001628280-26-048556-index.htm"
-  },
-  {
-    "id": "0001646850-26-000006-1687",
+    "id": "0001646850-26-000006-1686",
     "personId": "hobby-jean-m-6850",
     "ticker": "TXN",
     "type": "sell",
@@ -6660,7 +6645,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000164685026000006/0001646850-26-000006-index.htm"
   },
   {
-    "id": "0000097476-26-000178-1688",
+    "id": "0000097476-26-000178-1687",
     "personId": "kirk-ronald-6342",
     "ticker": "TXN",
     "type": "sell",
@@ -6675,7 +6660,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000178/0000097476-26-000178-index.htm"
   },
   {
-    "id": "0000097476-26-000176-1689",
+    "id": "0000097476-26-000176-1688",
     "personId": "clark-janet-f-6484",
     "ticker": "TXN",
     "type": "sell",
@@ -6690,7 +6675,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000176/0000097476-26-000176-index.htm"
   },
   {
-    "id": "0000097476-26-000174-1691",
+    "id": "0000097476-26-000174-1690",
     "personId": "patsley-pamela-h-2591",
     "ticker": "TXN",
     "type": "sell",
@@ -6705,7 +6690,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000174/0000097476-26-000174-index.htm"
   },
   {
-    "id": "0000097476-26-000172-1692",
+    "id": "0000097476-26-000172-1691",
     "personId": "sanchez-robert-e-6931",
     "ticker": "TXN",
     "type": "sell",
@@ -6720,7 +6705,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000172/0000097476-26-000172-index.htm"
   },
   {
-    "id": "0000097476-26-000156-1694",
+    "id": "0000097476-26-000156-1693",
     "personId": "abraham-tsedeniya-7064",
     "ticker": "TXN",
     "type": "sell",
@@ -6735,7 +6720,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000156/0000097476-26-000156-index.htm"
   },
   {
-    "id": "0001319699-26-000004-1696",
+    "id": "0001319699-26-000004-1695",
     "personId": "craighead-martin-s-9699",
     "ticker": "TXN",
     "type": "sell",
@@ -6750,7 +6735,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000131969926000004/0001319699-26-000004-index.htm"
   },
   {
-    "id": "0000097476-26-000141-1698",
+    "id": "0000097476-26-000141-1697",
     "personId": "bahai-ahmad-8135",
     "ticker": "TXN",
     "type": "sell",
@@ -6765,7 +6750,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000141/0000097476-26-000141-index.htm"
   },
   {
-    "id": "0000097476-26-000140-1699",
+    "id": "0000097476-26-000140-1698",
     "personId": "lizardi-rafael-r-1660",
     "ticker": "TXN",
     "type": "sell",
@@ -6780,7 +6765,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000140/0000097476-26-000140-index.htm"
   },
   {
-    "id": "0000097476-26-000137-1702",
+    "id": "0000097476-26-000137-1701",
     "personId": "cox-carrie-smith-0753",
     "ticker": "TXN",
     "type": "sell",
@@ -6795,7 +6780,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000137/0000097476-26-000137-index.htm"
   },
   {
-    "id": "0000097476-26-000135-1704",
+    "id": "0000097476-26-000135-1703",
     "personId": "leonard-shanon-j-0456",
     "ticker": "TXN",
     "type": "sell",
@@ -6810,7 +6795,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000135/0000097476-26-000135-index.htm"
   },
   {
-    "id": "0000097476-26-000131-1705",
+    "id": "0000097476-26-000131-1704",
     "personId": "ilan-haviv-5466",
     "ticker": "TXN",
     "type": "sell",
@@ -6825,7 +6810,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000131/0000097476-26-000131-index.htm"
   },
   {
-    "id": "0000097476-26-000129-1706",
+    "id": "0000097476-26-000129-1705",
     "personId": "knecht-julie-c-9349",
     "ticker": "TXN",
     "type": "sell",
@@ -6840,7 +6825,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000129/0000097476-26-000129-index.htm"
   },
   {
-    "id": "0000097476-26-000127-1708",
+    "id": "0000097476-26-000127-1707",
     "personId": "gary-mark-1977",
     "ticker": "TXN",
     "type": "sell",
@@ -6855,7 +6840,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000127/0000097476-26-000127-index.htm"
   },
   {
-    "id": "0000097476-26-000126-1709",
+    "id": "0000097476-26-000126-1708",
     "personId": "roberts-mark-t-9255",
     "ticker": "TXN",
     "type": "sell",
@@ -6870,7 +6855,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000126/0000097476-26-000126-index.htm"
   },
   {
-    "id": "0000097476-26-000123-1711",
+    "id": "0000097476-26-000123-1710",
     "personId": "yunus-mohammad-8366",
     "ticker": "TXN",
     "type": "sell",
@@ -6885,7 +6870,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000123/0000097476-26-000123-index.htm"
   },
   {
-    "id": "0000097476-26-000120-1714",
+    "id": "0000097476-26-000120-1713",
     "personId": "kane-katharine-2065",
     "ticker": "TXN",
     "type": "sell",
@@ -6900,7 +6885,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000120/0000097476-26-000120-index.htm"
   },
   {
-    "id": "0000097476-26-000119-1716",
+    "id": "0000097476-26-000119-1715",
     "personId": "bahai-ahmad-8135",
     "ticker": "TXN",
     "type": "sell",
@@ -6915,7 +6900,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000119/0000097476-26-000119-index.htm"
   },
   {
-    "id": "0000097476-26-000115-1717",
+    "id": "0000097476-26-000115-1716",
     "personId": "leonard-shanon-j-0456",
     "ticker": "TXN",
     "type": "sell",
@@ -6930,7 +6915,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000115/0000097476-26-000115-index.htm"
   },
   {
-    "id": "0000097476-26-000114-1718",
+    "id": "0000097476-26-000114-1717",
     "personId": "bluedorn-todd-m-5277",
     "ticker": "TXN",
     "type": "sell",
@@ -6945,7 +6930,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000114/0000097476-26-000114-index.htm"
   },
   {
-    "id": "0000097476-26-000113-1719",
+    "id": "0000097476-26-000113-1718",
     "personId": "ron-amichai-8389",
     "ticker": "TXN",
     "type": "sell",
@@ -6960,7 +6945,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000113/0000097476-26-000113-index.htm"
   },
   {
-    "id": "0000097476-26-000112-1720",
+    "id": "0000097476-26-000112-1719",
     "personId": "blinn-mark-a-9149",
     "ticker": "TXN",
     "type": "sell",
@@ -6975,7 +6960,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000112/0000097476-26-000112-index.htm"
   },
   {
-    "id": "0000097476-26-000111-1723",
+    "id": "0000097476-26-000111-1722",
     "personId": "lizardi-rafael-r-1660",
     "ticker": "TXN",
     "type": "sell",
@@ -6990,7 +6975,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000111/0000097476-26-000111-index.htm"
   },
   {
-    "id": "0000097476-26-000110-1726",
+    "id": "0000097476-26-000110-1725",
     "personId": "patsley-pamela-h-2591",
     "ticker": "TXN",
     "type": "sell",
@@ -7005,7 +6990,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000110/0000097476-26-000110-index.htm"
   },
   {
-    "id": "0000097476-26-000109-1727",
+    "id": "0000097476-26-000109-1726",
     "personId": "witzsche-christine-3939",
     "ticker": "TXN",
     "type": "sell",
@@ -7020,7 +7005,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000109/0000097476-26-000109-index.htm"
   },
   {
-    "id": "0000097476-26-000073-1728",
+    "id": "0000097476-26-000073-1727",
     "personId": "kozanian-hagop-h-6766",
     "ticker": "TXN",
     "type": "sell",
@@ -7035,7 +7020,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000073/0000097476-26-000073-index.htm"
   },
   {
-    "id": "0000097476-26-000071-1729",
+    "id": "0000097476-26-000071-1728",
     "personId": "bahai-ahmad-8135",
     "ticker": "TXN",
     "type": "sell",
@@ -7050,7 +7035,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000071/0000097476-26-000071-index.htm"
   },
   {
-    "id": "0000097476-26-000070-1730",
+    "id": "0000097476-26-000070-1729",
     "personId": "gary-mark-1977",
     "ticker": "TXN",
     "type": "sell",
@@ -7065,7 +7050,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000070/0000097476-26-000070-index.htm"
   },
   {
-    "id": "0000097476-26-000070-1731",
+    "id": "0000097476-26-000070-1730",
     "personId": "gary-mark-1977",
     "ticker": "TXN",
     "type": "sell",
@@ -7080,7 +7065,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000070/0000097476-26-000070-index.htm"
   },
   {
-    "id": "0000097476-26-000069-1732",
+    "id": "0000097476-26-000069-1731",
     "personId": "lizardi-rafael-r-1660",
     "ticker": "TXN",
     "type": "sell",
@@ -7095,7 +7080,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000069/0000097476-26-000069-index.htm"
   },
   {
-    "id": "0000097476-26-000069-1734",
+    "id": "0000097476-26-000069-1733",
     "personId": "lizardi-rafael-r-1660",
     "ticker": "TXN",
     "type": "sell",
@@ -7110,7 +7095,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000069/0000097476-26-000069-index.htm"
   },
   {
-    "id": "0001193125-26-497483-1735",
+    "id": "0001193125-26-497483-1734",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7125,7 +7110,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526497483/0001193125-26-497483-index.htm"
   },
   {
-    "id": "0001193125-26-492054-1736",
+    "id": "0001193125-26-492054-1735",
     "personId": "chow-thomas-c-4012",
     "ticker": "MSTR",
     "type": "sell",
@@ -7140,7 +7125,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526492054/0001193125-26-492054-index.htm"
   },
   {
-    "id": "0001193125-26-451813-1738",
+    "id": "0001193125-26-451813-1737",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7155,7 +7140,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526451813/0001193125-26-451813-index.htm"
   },
   {
-    "id": "0001193125-26-447181-1743",
+    "id": "0001193125-26-447181-1742",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7170,7 +7155,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526447181/0001193125-26-447181-index.htm"
   },
   {
-    "id": "0001193125-26-420388-1744",
+    "id": "0001193125-26-420388-1743",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7185,7 +7170,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526420388/0001193125-26-420388-index.htm"
   },
   {
-    "id": "0001193125-26-420388-1746",
+    "id": "0001193125-26-420388-1745",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7200,7 +7185,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526420388/0001193125-26-420388-index.htm"
   },
   {
-    "id": "0001193125-26-399364-1749",
+    "id": "0001193125-26-399364-1748",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7215,7 +7200,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526399364/0001193125-26-399364-index.htm"
   },
   {
-    "id": "0001193125-26-398168-1750",
+    "id": "0001193125-26-398168-1749",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7230,7 +7215,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526398168/0001193125-26-398168-index.htm"
   },
   {
-    "id": "0001193125-26-385183-1753",
+    "id": "0001193125-26-385183-1752",
     "personId": "chow-thomas-c-4012",
     "ticker": "MSTR",
     "type": "sell",
@@ -7245,7 +7230,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526385183/0001193125-26-385183-index.htm"
   },
   {
-    "id": "0001193125-26-376987-1754",
+    "id": "0001193125-26-376987-1753",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7260,7 +7245,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526376987/0001193125-26-376987-index.htm"
   },
   {
-    "id": "0001193125-26-368879-1756",
+    "id": "0001193125-26-368879-1755",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7275,7 +7260,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526368879/0001193125-26-368879-index.htm"
   },
   {
-    "id": "0001193125-26-368879-1757",
+    "id": "0001193125-26-368879-1756",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7290,7 +7275,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526368879/0001193125-26-368879-index.htm"
   },
   {
-    "id": "0001193125-26-342315-1760",
+    "id": "0001193125-26-342315-1759",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7305,7 +7290,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526342315/0001193125-26-342315-index.htm"
   },
   {
-    "id": "0001193125-26-321074-1763",
+    "id": "0001193125-26-321074-1762",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7320,7 +7305,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526321074/0001193125-26-321074-index.htm"
   },
   {
-    "id": "0001193125-26-321074-1764",
+    "id": "0001193125-26-321074-1763",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7335,7 +7320,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526321074/0001193125-26-321074-index.htm"
   },
   {
-    "id": "0001193125-26-314630-1765",
+    "id": "0001193125-26-314630-1764",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7350,7 +7335,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526314630/0001193125-26-314630-index.htm"
   },
   {
-    "id": "0001309191-26-000031-1766",
+    "id": "0001309191-26-000031-1765",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7365,7 +7350,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000130919126000031/0001309191-26-000031-index.htm"
   },
   {
-    "id": "0001651669-26-000010-1767",
+    "id": "0001651669-26-000010-1766",
     "personId": "le-phong-1669",
     "ticker": "MSTR",
     "type": "buy",
@@ -7380,7 +7365,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000165166926000010/0001651669-26-000010-index.htm"
   },
   {
-    "id": "0001309191-26-000029-1768",
+    "id": "0001309191-26-000029-1767",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7395,7 +7380,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000130919126000029/0001309191-26-000029-index.htm"
   },
   {
-    "id": "0001309191-26-000027-1769",
+    "id": "0001309191-26-000027-1768",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7410,7 +7395,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000130919126000027/0001309191-26-000027-index.htm"
   },
   {
-    "id": "0001834012-26-000002-1770",
+    "id": "0001834012-26-000002-1769",
     "personId": "chow-thomas-c-4012",
     "ticker": "MSTR",
     "type": "buy",
@@ -7425,7 +7410,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000183401226000002/0001834012-26-000002-index.htm"
   },
   {
-    "id": "0001651669-26-000007-1772",
+    "id": "0001651669-26-000007-1771",
     "personId": "le-phong-1669",
     "ticker": "MSTR",
     "type": "sell",
@@ -7440,7 +7425,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000165166926000007/0001651669-26-000007-index.htm"
   },
   {
-    "id": "0001825170-26-000008-1775",
+    "id": "0001825170-26-000008-1774",
     "personId": "kang-andrew-5170",
     "ticker": "MSTR",
     "type": "sell",
@@ -7455,7 +7440,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000182517026000008/0001825170-26-000008-index.htm"
   },
   {
-    "id": "0001444548-26-000002-1778",
+    "id": "0001444548-26-000002-1777",
     "personId": "montgomery-jeanine-4548",
     "ticker": "MSTR",
     "type": "sell",
@@ -7470,7 +7455,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000144454826000002/0001444548-26-000002-index.htm"
   },
   {
-    "id": "0001651669-26-000005-1781",
+    "id": "0001651669-26-000005-1780",
     "personId": "le-phong-1669",
     "ticker": "MSTR",
     "type": "sell",
@@ -7485,7 +7470,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000165166926000005/0001651669-26-000005-index.htm"
   },
   {
-    "id": "0001825170-26-000006-1793",
+    "id": "0001825170-26-000006-1792",
     "personId": "kang-andrew-5170",
     "ticker": "MSTR",
     "type": "sell",
@@ -7500,7 +7485,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000182517026000006/0001825170-26-000006-index.htm"
   },
   {
-    "id": "0001309191-26-000022-1805",
+    "id": "0001309191-26-000022-1804",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7515,7 +7500,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000130919126000022/0001309191-26-000022-index.htm"
   },
   {
-    "id": "0001309191-26-000022-1810",
+    "id": "0001309191-26-000022-1809",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7530,7 +7515,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000130919126000022/0001309191-26-000022-index.htm"
   },
   {
-    "id": "0001309191-26-000020-1816",
+    "id": "0001309191-26-000020-1815",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7545,7 +7530,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000130919126000020/0001309191-26-000020-index.htm"
   },
   {
-    "id": "0001651669-26-000003-1817",
+    "id": "0001651669-26-000003-1816",
     "personId": "le-phong-1669",
     "ticker": "MSTR",
     "type": "buy",
@@ -7560,7 +7545,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000165166926000003/0001651669-26-000003-index.htm"
   },
   {
-    "id": "0001309191-26-000018-1819",
+    "id": "0001309191-26-000018-1818",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7575,7 +7560,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000130919126000018/0001309191-26-000018-index.htm"
   },
   {
-    "id": "0001309191-26-000018-1822",
+    "id": "0001309191-26-000018-1821",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7590,7 +7575,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000130919126000018/0001309191-26-000018-index.htm"
   },
   {
-    "id": "0001851432-26-000004-1824",
+    "id": "0001851432-26-000004-1823",
     "personId": "jones-jennifer-n-1432",
     "ticker": "COIN",
     "type": "sell",
@@ -7605,7 +7590,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000185143226000004/0001851432-26-000004-index.htm"
   },
   {
-    "id": "0001160077-26-000010-1825",
+    "id": "0001160077-26-000010-1824",
     "personId": "andreessen-marc-l-0077",
     "ticker": "COIN",
     "type": "sell",
@@ -7620,7 +7605,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000116007726000010/0001160077-26-000010-index.htm"
   },
   {
-    "id": "0001160077-26-000010-1826",
+    "id": "0001160077-26-000010-1825",
     "personId": "andreessen-marc-l-0077",
     "ticker": "COIN",
     "type": "sell",
@@ -7635,7 +7620,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000116007726000010/0001160077-26-000010-index.htm"
   },
   {
-    "id": "0001679788-26-000109-1827",
+    "id": "0001679788-26-000109-1826",
     "personId": "haas-alesia-j-8711",
     "ticker": "COIN",
     "type": "sell",
@@ -7650,7 +7635,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000109/0001679788-26-000109-index.htm"
   },
   {
-    "id": "0001679788-26-000108-1831",
+    "id": "0001679788-26-000108-1830",
     "personId": "andreessen-marc-l-0077",
     "ticker": "COIN",
     "type": "sell",
@@ -7665,7 +7650,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000108/0001679788-26-000108-index.htm"
   },
   {
-    "id": "0001679788-26-000107-1832",
+    "id": "0001679788-26-000107-1831",
     "personId": "andreessen-marc-l-0077",
     "ticker": "COIN",
     "type": "sell",
@@ -7680,7 +7665,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000107/0001679788-26-000107-index.htm"
   },
   {
-    "id": "0001679788-26-000106-1833",
+    "id": "0001679788-26-000106-1832",
     "personId": "wilson-frederick-r-7688",
     "ticker": "COIN",
     "type": "sell",
@@ -7695,7 +7680,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000106/0001679788-26-000106-index.htm"
   },
   {
-    "id": "0001679788-26-000099-1840",
+    "id": "0001679788-26-000099-1839",
     "personId": "jones-jennifer-n-1432",
     "ticker": "COIN",
     "type": "sell",
@@ -7710,7 +7695,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000099/0001679788-26-000099-index.htm"
   },
   {
-    "id": "0001679788-26-000090-1841",
+    "id": "0001679788-26-000090-1840",
     "personId": "wilson-frederick-r-7688",
     "ticker": "COIN",
     "type": "sell",
@@ -7725,7 +7710,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000090/0001679788-26-000090-index.htm"
   },
   {
-    "id": "0001227688-26-000008-1856",
+    "id": "0001227688-26-000008-1855",
     "personId": "wilson-frederick-r-7688",
     "ticker": "COIN",
     "type": "sell",
@@ -7740,7 +7725,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000122768826000008/0001227688-26-000008-index.htm"
   },
   {
-    "id": "0001679788-26-000064-1870",
+    "id": "0001679788-26-000064-1869",
     "personId": "jones-jennifer-n-1432",
     "ticker": "COIN",
     "type": "sell",
@@ -7755,7 +7740,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000064/0001679788-26-000064-index.htm"
   },
   {
-    "id": "0001679788-26-000063-1871",
+    "id": "0001679788-26-000063-1870",
     "personId": "wilson-frederick-r-7688",
     "ticker": "COIN",
     "type": "sell",
@@ -7770,7 +7755,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000063/0001679788-26-000063-index.htm"
   },
   {
-    "id": "0001679788-26-000062-1881",
+    "id": "0001679788-26-000062-1880",
     "personId": "grewal-paul-1414",
     "ticker": "COIN",
     "type": "sell",
@@ -7785,7 +7770,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000062/0001679788-26-000062-index.htm"
   },
   {
-    "id": "0001679788-26-000061-1887",
+    "id": "0001679788-26-000061-1886",
     "personId": "brock-lawrence-j-3975",
     "ticker": "COIN",
     "type": "sell",
@@ -7800,7 +7785,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000061/0001679788-26-000061-index.htm"
   },
   {
-    "id": "0001403161-26-000170-1896",
+    "id": "0001403161-26-000170-1895",
     "personId": "fabara-paul-d-6987",
     "ticker": "V",
     "type": "sell",
@@ -7815,7 +7800,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000170/0001403161-26-000170-index.htm"
   },
   {
-    "id": "0001403161-26-000169-1897",
+    "id": "0001403161-26-000169-1896",
     "personId": "taneja-rajat-2601",
     "ticker": "V",
     "type": "sell",
@@ -7830,7 +7815,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000169/0001403161-26-000169-index.htm"
   },
   {
-    "id": "0001403161-26-000163-1900",
+    "id": "0001403161-26-000163-1899",
     "personId": "mcinerney-ryan-8261",
     "ticker": "V",
     "type": "sell",
@@ -7845,7 +7830,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000163/0001403161-26-000163-index.htm"
   },
   {
-    "id": "0001403161-26-000162-1901",
+    "id": "0001403161-26-000162-1900",
     "personId": "fabara-paul-d-6987",
     "ticker": "V",
     "type": "sell",
@@ -7860,7 +7845,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000162/0001403161-26-000162-index.htm"
   },
   {
-    "id": "0001403161-26-000160-1902",
+    "id": "0001403161-26-000160-1901",
     "personId": "taneja-rajat-2601",
     "ticker": "V",
     "type": "sell",
@@ -7875,7 +7860,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000160/0001403161-26-000160-index.htm"
   },
   {
-    "id": "0001403161-26-000156-1903",
+    "id": "0001403161-26-000156-1902",
     "personId": "fabara-paul-d-6987",
     "ticker": "V",
     "type": "sell",
@@ -7890,7 +7875,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000156/0001403161-26-000156-index.htm"
   },
   {
-    "id": "0001403161-26-000152-1904",
+    "id": "0001403161-26-000152-1903",
     "personId": "taneja-rajat-2601",
     "ticker": "V",
     "type": "sell",
@@ -7905,7 +7890,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000152/0001403161-26-000152-index.htm"
   },
   {
-    "id": "0001403161-26-000140-1905",
+    "id": "0001403161-26-000140-1904",
     "personId": "fabara-paul-d-6987",
     "ticker": "V",
     "type": "sell",
@@ -7920,7 +7905,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000140/0001403161-26-000140-index.htm"
   },
   {
-    "id": "0001403161-26-000138-1906",
+    "id": "0001403161-26-000138-1905",
     "personId": "rottenberg-julie-b-7192",
     "ticker": "V",
     "type": "sell",
@@ -7935,7 +7920,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000138/0001403161-26-000138-index.htm"
   },
   {
-    "id": "0001403161-26-000136-1907",
+    "id": "0001403161-26-000136-1906",
     "personId": "taneja-rajat-2601",
     "ticker": "V",
     "type": "sell",
@@ -7950,7 +7935,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000136/0001403161-26-000136-index.htm"
   },
   {
-    "id": "0001403161-26-000130-1910",
+    "id": "0001403161-26-000130-1909",
     "personId": "taneja-rajat-2601",
     "ticker": "V",
     "type": "sell",
@@ -7965,7 +7950,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000130/0001403161-26-000130-index.htm"
   },
   {
-    "id": "0001403161-26-000129-1911",
+    "id": "0001403161-26-000129-1910",
     "personId": "mcinerney-ryan-8261",
     "ticker": "V",
     "type": "sell",
@@ -7980,7 +7965,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000129/0001403161-26-000129-index.htm"
   },
   {
-    "id": "0001403161-26-000128-1912",
+    "id": "0001403161-26-000128-1911",
     "personId": "carney-lloyd-4424",
     "ticker": "V",
     "type": "sell",
@@ -7995,7 +7980,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000128/0001403161-26-000128-index.htm"
   },
   {
-    "id": "0001403161-26-000123-1913",
+    "id": "0001403161-26-000123-1912",
     "personId": "mcinerney-ryan-8261",
     "ticker": "V",
     "type": "sell",
@@ -8010,7 +7995,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000123/0001403161-26-000123-index.htm"
   },
   {
-    "id": "0001403161-26-000118-1914",
+    "id": "0001403161-26-000118-1913",
     "personId": "rottenberg-julie-b-7192",
     "ticker": "V",
     "type": "sell",
@@ -8025,7 +8010,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000118/0001403161-26-000118-index.htm"
   },
   {
-    "id": "0001403161-26-000117-1915",
+    "id": "0001403161-26-000117-1914",
     "personId": "mcinerney-ryan-8261",
     "ticker": "V",
     "type": "sell",
@@ -8040,7 +8025,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000117/0001403161-26-000117-index.htm"
   },
   {
-    "id": "0001403161-26-000115-1916",
+    "id": "0001403161-26-000115-1915",
     "personId": "rottenberg-julie-b-7192",
     "ticker": "V",
     "type": "sell",
@@ -8055,7 +8040,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000115/0001403161-26-000115-index.htm"
   },
   {
-    "id": "0001403161-26-000113-1917",
+    "id": "0001403161-26-000113-1916",
     "personId": "taneja-rajat-2601",
     "ticker": "V",
     "type": "sell",
@@ -8070,7 +8055,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000113/0001403161-26-000113-index.htm"
   },
   {
-    "id": "0001403161-26-000112-1918",
+    "id": "0001403161-26-000112-1917",
     "personId": "mcinerney-ryan-8261",
     "ticker": "V",
     "type": "sell",
@@ -8085,7 +8070,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000112/0001403161-26-000112-index.htm"
   },
   {
-    "id": "0001403161-26-000107-1919",
+    "id": "0001403161-26-000107-1918",
     "personId": "mahon-tullier-kelly-1104",
     "ticker": "V",
     "type": "sell",
@@ -8100,7 +8085,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000107/0001403161-26-000107-index.htm"
   },
   {
-    "id": "0001403161-26-000090-1921",
+    "id": "0001403161-26-000090-1920",
     "personId": "rottenberg-julie-b-7192",
     "ticker": "V",
     "type": "sell",
@@ -8115,7 +8100,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000090/0001403161-26-000090-index.htm"
   },
   {
-    "id": "0001403161-26-000089-1922",
+    "id": "0001403161-26-000089-1921",
     "personId": "mcinerney-ryan-8261",
     "ticker": "V",
     "type": "sell",
@@ -8130,7 +8115,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000089/0001403161-26-000089-index.htm"
   },
   {
-    "id": "0001403161-26-000088-1924",
+    "id": "0001403161-26-000088-1923",
     "personId": "mcinerney-ryan-8261",
     "ticker": "V",
     "type": "sell",
@@ -8145,7 +8130,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000088/0001403161-26-000088-index.htm"
   },
   {
-    "id": "0001403161-26-000083-1925",
+    "id": "0001403161-26-000083-1924",
     "personId": "suh-chris-5015",
     "ticker": "V",
     "type": "sell",
@@ -8160,7 +8145,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000083/0001403161-26-000083-index.htm"
   },
   {
-    "id": "0001403161-26-000081-1926",
+    "id": "0001403161-26-000081-1925",
     "personId": "mcinerney-ryan-8261",
     "ticker": "V",
     "type": "sell",
@@ -8175,7 +8160,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000081/0001403161-26-000081-index.htm"
   },
   {
-    "id": "0001193125-26-488406-1927",
+    "id": "0001193125-26-488406-1926",
     "personId": "kereere-suzan-6086",
     "ticker": "PYPL",
     "type": "sell",
@@ -8190,7 +8175,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000119312526488406/0001193125-26-488406-index.htm"
   },
   {
-    "id": "0001193125-26-488404-1928",
+    "id": "0001193125-26-488404-1927",
     "personId": "natali-chris-5272",
     "ticker": "PYPL",
     "type": "sell",
@@ -8205,7 +8190,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000119312526488404/0001193125-26-488404-index.htm"
   },
   {
-    "id": "0001193125-26-488403-1929",
+    "id": "0001193125-26-488403-1928",
     "personId": "keller-frank-6416",
     "ticker": "PYPL",
     "type": "sell",
@@ -8220,7 +8205,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000119312526488403/0001193125-26-488403-index.htm"
   },
   {
-    "id": "0001193125-26-485513-1930",
+    "id": "0001193125-26-485513-1929",
     "personId": "bedi-ratinder-paul-singh-6875",
     "ticker": "PYPL",
     "type": "sell",
@@ -8235,7 +8220,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000119312526485513/0001193125-26-485513-index.htm"
   },
   {
-    "id": "0001896086-26-000022-1931",
+    "id": "0001896086-26-000022-1930",
     "personId": "kereere-suzan-6086",
     "ticker": "PYPL",
     "type": "sell",
@@ -8250,7 +8235,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000189608626000022/0001896086-26-000022-index.htm"
   },
   {
-    "id": "0002006416-26-000021-1932",
+    "id": "0002006416-26-000021-1931",
     "personId": "keller-frank-6416",
     "ticker": "PYPL",
     "type": "sell",
@@ -8265,7 +8250,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000200641626000021/0002006416-26-000021-index.htm"
   },
   {
-    "id": "0001905272-26-000016-1933",
+    "id": "0001905272-26-000016-1932",
     "personId": "natali-chris-5272",
     "ticker": "PYPL",
     "type": "sell",
@@ -8280,7 +8265,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000190527226000016/0001905272-26-000016-index.htm"
   },
   {
-    "id": "0001896086-26-000016-1934",
+    "id": "0001896086-26-000016-1933",
     "personId": "kereere-suzan-6086",
     "ticker": "PYPL",
     "type": "sell",
@@ -8295,7 +8280,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000189608626000016/0001896086-26-000016-index.htm"
   },
   {
-    "id": "0002006416-26-000017-1937",
+    "id": "0002006416-26-000017-1936",
     "personId": "keller-frank-6416",
     "ticker": "PYPL",
     "type": "sell",
@@ -8310,7 +8295,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000200641626000017/0002006416-26-000017-index.htm"
   },
   {
-    "id": "0001896086-26-000012-1940",
+    "id": "0001896086-26-000012-1939",
     "personId": "kereere-suzan-6086",
     "ticker": "PYPL",
     "type": "sell",
@@ -8325,7 +8310,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000189608626000012/0001896086-26-000012-index.htm"
   },
   {
-    "id": "0001905272-26-000012-1942",
+    "id": "0001905272-26-000012-1941",
     "personId": "natali-chris-5272",
     "ticker": "PYPL",
     "type": "sell",
@@ -8340,7 +8325,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000190527226000012/0001905272-26-000012-index.htm"
   },
   {
-    "id": "0002006416-26-000013-1943",
+    "id": "0002006416-26-000013-1942",
     "personId": "keller-frank-6416",
     "ticker": "PYPL",
     "type": "sell",
@@ -8355,7 +8340,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000200641626000013/0002006416-26-000013-index.htm"
   },
   {
-    "id": "0001193125-26-273170-1944",
+    "id": "0001193125-26-273170-1943",
     "personId": "miller-jamie-s-0697",
     "ticker": "PYPL",
     "type": "buy",
@@ -8370,7 +8355,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000119312526273170/0001193125-26-273170-index.htm"
   },
   {
-    "id": "0001905272-26-000008-1945",
+    "id": "0001905272-26-000008-1944",
     "personId": "natali-chris-5272",
     "ticker": "PYPL",
     "type": "sell",
@@ -8385,7 +8370,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000190527226000008/0001905272-26-000008-index.htm"
   },
   {
-    "id": "0001896086-26-000008-1946",
+    "id": "0001896086-26-000008-1945",
     "personId": "kereere-suzan-6086",
     "ticker": "PYPL",
     "type": "sell",
@@ -8400,7 +8385,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000189608626000008/0001896086-26-000008-index.htm"
   },
   {
-    "id": "0002006416-26-000009-1947",
+    "id": "0002006416-26-000009-1946",
     "personId": "keller-frank-6416",
     "ticker": "PYPL",
     "type": "sell",
@@ -8415,7 +8400,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000200641626000009/0002006416-26-000009-index.htm"
   },
   {
-    "id": "0001778564-26-000232-1948",
+    "id": "0001778564-26-000232-1947",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8430,7 +8415,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000232/0001778564-26-000232-index.htm"
   },
   {
-    "id": "0001778564-26-000232-1957",
+    "id": "0001778564-26-000232-1956",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8445,7 +8430,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000232/0001778564-26-000232-index.htm"
   },
   {
-    "id": "0001778564-26-000229-1969",
+    "id": "0001778564-26-000229-1968",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8460,7 +8445,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000229/0001778564-26-000229-index.htm"
   },
   {
-    "id": "0001778564-26-000227-1982",
+    "id": "0001778564-26-000227-1981",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8475,7 +8460,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000227/0001778564-26-000227-index.htm"
   },
   {
-    "id": "0001778564-26-000227-1994",
+    "id": "0001778564-26-000227-1993",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8490,7 +8475,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000227/0001778564-26-000227-index.htm"
   },
   {
-    "id": "0001778564-26-000225-2001",
+    "id": "0001778564-26-000225-2000",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8505,7 +8490,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000225/0001778564-26-000225-index.htm"
   },
   {
-    "id": "0001778564-26-000225-2011",
+    "id": "0001778564-26-000225-2010",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8520,7 +8505,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000225/0001778564-26-000225-index.htm"
   },
   {
-    "id": "0001778564-26-000223-2026",
+    "id": "0001778564-26-000223-2025",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8535,7 +8520,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000223/0001778564-26-000223-index.htm"
   },
   {
-    "id": "0001778564-26-000222-2027",
+    "id": "0001778564-26-000222-2026",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8550,7 +8535,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000222/0001778564-26-000222-index.htm"
   },
   {
-    "id": "0001201326-26-000031-2056",
+    "id": "0001201326-26-000031-2055",
     "personId": "gandhi-sameer-k-1326",
     "ticker": "CRWD",
     "type": "sell",
@@ -8565,7 +8550,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000120132626000031/0001201326-26-000031-index.htm"
   },
   {
-    "id": "0001778564-26-000219-2063",
+    "id": "0001778564-26-000219-2062",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8580,7 +8565,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000219/0001778564-26-000219-index.htm"
   },
   {
-    "id": "0001778564-26-000219-2074",
+    "id": "0001778564-26-000219-2073",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8595,7 +8580,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000219/0001778564-26-000219-index.htm"
   },
   {
-    "id": "0001778564-26-000217-2080",
+    "id": "0001778564-26-000217-2079",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8610,7 +8595,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000217/0001778564-26-000217-index.htm"
   },
   {
-    "id": "0001778564-26-000217-2095",
+    "id": "0001778564-26-000217-2094",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8625,7 +8610,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000217/0001778564-26-000217-index.htm"
   },
   {
-    "id": "0001778564-26-000215-2104",
+    "id": "0001778564-26-000215-2103",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8640,7 +8625,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000215/0001778564-26-000215-index.htm"
   },
   {
-    "id": "0001778564-26-000215-2116",
+    "id": "0001778564-26-000215-2115",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8655,7 +8640,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000215/0001778564-26-000215-index.htm"
   },
   {
-    "id": "0001778564-26-000213-2123",
+    "id": "0001778564-26-000213-2122",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8670,7 +8655,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000213/0001778564-26-000213-index.htm"
   },
   {
-    "id": "0001778564-26-000213-2137",
+    "id": "0001778564-26-000213-2136",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8685,7 +8670,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000213/0001778564-26-000213-index.htm"
   },
   {
-    "id": "0000950103-26-017861-2146",
+    "id": "0000950103-26-017861-2145",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8700,7 +8685,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000095010326017861/0000950103-26-017861-index.htm"
   },
   {
-    "id": "0000950103-26-017861-2155",
+    "id": "0000950103-26-017861-2154",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8715,7 +8700,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000095010326017861/0000950103-26-017861-index.htm"
   },
   {
-    "id": "0001778564-26-000211-2174",
+    "id": "0001778564-26-000211-2173",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8730,7 +8715,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000211/0001778564-26-000211-index.htm"
   },
   {
-    "id": "0001778564-26-000211-2186",
+    "id": "0001778564-26-000211-2185",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8745,7 +8730,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000211/0001778564-26-000211-index.htm"
   },
   {
-    "id": "0001778564-26-000209-2191",
+    "id": "0001778564-26-000209-2190",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8760,7 +8745,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000209/0001778564-26-000209-index.htm"
   },
   {
-    "id": "0001778564-26-000208-2193",
+    "id": "0001778564-26-000208-2192",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8775,7 +8760,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000208/0001778564-26-000208-index.htm"
   },
   {
-    "id": "0001778564-26-000208-2203",
+    "id": "0001778564-26-000208-2202",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8790,7 +8775,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000208/0001778564-26-000208-index.htm"
   },
   {
-    "id": "0001778564-26-000205-2223",
+    "id": "0001778564-26-000205-2222",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8805,7 +8790,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000205/0001778564-26-000205-index.htm"
   },
   {
-    "id": "0001778564-26-000205-2234",
+    "id": "0001778564-26-000205-2233",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8820,7 +8805,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000205/0001778564-26-000205-index.htm"
   },
   {
-    "id": "0000950103-26-017094-2245",
+    "id": "0000950103-26-017094-2244",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8835,7 +8820,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000095010326017094/0000950103-26-017094-index.htm"
   },
   {
-    "id": "0000950103-26-017094-2257",
+    "id": "0000950103-26-017094-2256",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8850,7 +8835,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000095010326017094/0000950103-26-017094-index.htm"
   },
   {
-    "id": "0001778564-26-000203-2267",
+    "id": "0001778564-26-000203-2266",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
