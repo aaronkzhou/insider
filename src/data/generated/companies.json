@@ -104,8 +104,8 @@
   "AMD": {
     "name": "Advanced Micro Devices Inc.",
     "sector": "Semiconductors",
-    "price": 511,
-    "priceAsOf": "2026-11-17"
+    "price": 422.79,
+    "priceAsOf": "2026-12-11"
   },
   "AVGO": {
     "name": "Broadcom Inc.",
@@ -158,8 +158,8 @@
   "CRM": {
     "name": "Salesforce, Inc.",
     "sector": "Technology",
-    "price": 186.0036,
-    "priceAsOf": "2026-12-08"
+    "price": 166.27,
+    "priceAsOf": "2026-12-14"
   },
   "ADBE": {
     "name": "Adobe Inc.",
@@ -206,8 +206,8 @@
   "MSTR": {
     "name": "Strategy Inc.",
     "sector": "Technology",
-    "price": 63.566,
-    "priceAsOf": "2026-12-08"
+    "price": 61.355,
+    "priceAsOf": "2026-12-11"
   },
   "COIN": {
     "name": "Coinbase Global, Inc.",
@@ -230,8 +230,8 @@
   "CRWD": {
     "name": "CrowdStrike Holdings, Inc.",
     "sector": "Technology",
-    "price": 248.38,
-    "priceAsOf": "2026-12-10"
+    "price": 240.55,
+    "priceAsOf": "2026-12-14"
   },
   "TRMP": {
     "name": "TRMP",

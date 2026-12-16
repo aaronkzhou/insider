@@ -2120,6 +2120,17 @@
     "initials": "WE"
   },
   {
+    "id": "grasby-paul-darren-8248",
+    "cik": "1768248",
+    "name": "GRASBY PAUL DARREN",
+    "title": "EVP & CSO",
+    "company": "AMD",
+    "roles": {
+      "AMD": "EVP & CSO"
+    },
+    "initials": "GP"
+  },
+  {
     "id": "hahn-ava-7376",
     "cik": "1267376",
     "name": "Hahn Ava",
@@ -2184,17 +2195,6 @@
       "AMD": "Chief Technology Officer & EVP"
     },
     "initials": "PM"
-  },
-  {
-    "id": "grasby-paul-darren-8248",
-    "cik": "1768248",
-    "name": "GRASBY PAUL DARREN",
-    "title": "EVP & CSO",
-    "company": "AMD",
-    "roles": {
-      "AMD": "EVP & CSO"
-    },
-    "initials": "GP"
   },
   {
     "id": "samueli-henry-1633",
@@ -2668,6 +2668,17 @@
       "ORCL": "Vice Chairman"
     },
     "initials": "HJ"
+  },
+  {
+    "id": "niles-sabastian-8207",
+    "cik": "1988207",
+    "name": "Niles Sabastian",
+    "title": "President and CLO",
+    "company": "CRM",
+    "roles": {
+      "CRM": "President and CLO"
+    },
+    "initials": "NS"
   },
   {
     "id": "harris-parker-4774",
@@ -3308,17 +3319,6 @@
     "initials": "KH"
   },
   {
-    "id": "chow-thomas-c-4012",
-    "cik": "1834012",
-    "name": "Chow Thomas C.",
-    "title": "EVP & General Counsel",
-    "company": "MSTR",
-    "roles": {
-      "MSTR": "EVP & General Counsel"
-    },
-    "initials": "CT"
-  },
-  {
     "id": "patten-jarrod-m-9191",
     "cik": "1309191",
     "name": "Patten Jarrod M",
@@ -3328,6 +3328,17 @@
       "MSTR": "Director"
     },
     "initials": "PJ"
+  },
+  {
+    "id": "chow-thomas-c-4012",
+    "cik": "1834012",
+    "name": "Chow Thomas C.",
+    "title": "EVP & General Counsel",
+    "company": "MSTR",
+    "roles": {
+      "MSTR": "EVP & General Counsel"
+    },
+    "initials": "CT"
   },
   {
     "id": "le-phong-1669",
