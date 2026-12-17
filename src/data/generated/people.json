@@ -110,6 +110,17 @@
     "initials": "HA"
   },
   {
+    "id": "teter-timothy-s-6841",
+    "cik": "1696841",
+    "name": "Teter Timothy S.",
+    "title": "EVP, General Counsel and Sec",
+    "company": "NVDA",
+    "roles": {
+      "NVDA": "EVP, General Counsel and Sec"
+    },
+    "initials": "TT"
+  },
+  {
     "id": "kress-colette-8670",
     "cik": "1588670",
     "name": "Kress Colette",
@@ -132,17 +143,6 @@
     "initials": "DJ"
   },
   {
-    "id": "teter-timothy-s-6841",
-    "cik": "1696841",
-    "name": "Teter Timothy S.",
-    "title": "EVP, General Counsel and Sec",
-    "company": "NVDA",
-    "roles": {
-      "NVDA": "EVP, General Counsel and Sec"
-    },
-    "initials": "TT"
-  },
-  {
     "id": "stevens-mark-a-9039",
     "cik": "1199039",
     "name": "STEVENS MARK A",
@@ -152,6 +152,17 @@
       "NVDA": "Director"
     },
     "initials": "SM"
+  },
+  {
+    "id": "zhu-xiaotong-2928",
+    "cik": "1972928",
+    "name": "Zhu Xiaotong",
+    "title": "SVP",
+    "company": "TSLA",
+    "roles": {
+      "TSLA": "SVP"
+    },
+    "initials": "ZX"
   },
   {
     "id": "taneja-vaibhav-1340",
@@ -1299,17 +1310,6 @@
     ]
   },
   {
-    "id": "zhu-xiaotong-2928",
-    "cik": "1972928",
-    "name": "Zhu Xiaotong",
-    "title": "SVP, APAC and",
-    "company": "TSLA",
-    "roles": {
-      "TSLA": "SVP, APAC and"
-    },
-    "initials": "ZX"
-  },
-  {
     "id": "ehrenpreis-ira-matthew-2598",
     "cik": "1412598",
     "name": "Ehrenpreis Ira Matthew",
@@ -2283,17 +2283,6 @@
       "AVGO": "CFO & Chief Accounting Officer"
     },
     "initials": "SK"
-  },
-  {
-    "id": "tan-hock-e-1588",
-    "cik": "1211588",
-    "name": "TAN HOCK E",
-    "title": "President and CEO",
-    "company": "AVGO",
-    "roles": {
-      "AVGO": "President and CEO"
-    },
-    "initials": "TH"
   },
   {
     "id": "tan-lip-bu-8463",
@@ -3769,7 +3758,6 @@
     "roles": {
       "DJT": "Chairman, Pres. and CEO",
       "TRMP": "Director",
-      "DJTE.PK": "Chairman of the Board & CEO",
       "RIV": "10% Owner"
     },
     "initials": "DJ",
@@ -3787,13 +3775,6 @@
         "asOfDate": "2006-05-10",
         "sourceEvent": "option exercise",
         "filingUrl": "https://www.sec.gov/Archives/edgar/data/947033/000089914006000728/0000899140-06-000728-index.htm"
-      },
-      {
-        "ticker": "DJTE.PK",
-        "shares": 12173,
-        "asOfDate": "2005-05-19",
-        "sourceEvent": "other",
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/947033/000089914005000489/0000899140-05-000489-index.htm"
       }
     ],
     "otherEvents": [
@@ -3829,17 +3810,6 @@
         "sharesOwnedAfter": 1220145,
         "accession": "0000899140-06-000728",
         "filingUrl": "https://www.sec.gov/Archives/edgar/data/947033/000089914006000728/0000899140-06-000728-index.htm"
-      },
-      {
-        "ticker": "DJTE.PK",
-        "code": "J",
-        "eventType": "other",
-        "shares": 2212,
-        "price": null,
-        "date": "2005-05-19",
-        "sharesOwnedAfter": 12173,
-        "accession": "0000899140-05-000489",
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/947033/000089914005000489/0000899140-05-000489-index.htm"
       }
     ],
     "optionPositions": [
@@ -3894,84 +3864,6 @@
         "date": "2006-05-10",
         "accession": "0000899140-06-000728",
         "filingUrl": "https://www.sec.gov/Archives/edgar/data/947033/000089914006000728/0000899140-06-000728-index.htm"
-      },
-      {
-        "ticker": "DJTE.PK",
-        "securityTitle": "Class A Limited Partnership Intersts (right to acquire)",
-        "code": "J",
-        "eventType": "other",
-        "underlyingShares": 4821880,
-        "exercisePrice": 0,
-        "expirationDate": null,
-        "sharesOwnedAfter": 4821880,
-        "date": "2005-05-20",
-        "accession": "0000899140-05-000489",
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/947033/000089914005000489/0000899140-05-000489-index.htm"
-      },
-      {
-        "ticker": "DJTE.PK",
-        "securityTitle": "Class A Limited Partnership Interests (right to acquire)",
-        "code": "J",
-        "eventType": "other",
-        "underlyingShares": 1407,
-        "exercisePrice": 0,
-        "expirationDate": null,
-        "sharesOwnedAfter": 1407,
-        "date": "2005-05-20",
-        "accession": "0000899140-05-000489",
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/947033/000089914005000489/0000899140-05-000489-index.htm"
-      },
-      {
-        "ticker": "DJTE.PK",
-        "securityTitle": "Class B Limited Partnership Interests (right to acquire)",
-        "code": "J",
-        "eventType": "other",
-        "underlyingShares": 4554197,
-        "exercisePrice": 0,
-        "expirationDate": null,
-        "sharesOwnedAfter": 4554197,
-        "date": "2005-05-20",
-        "accession": "0000899140-05-000489",
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/947033/000089914005000489/0000899140-05-000489-index.htm"
-      },
-      {
-        "ticker": "DJTE.PK",
-        "securityTitle": "Common Stock Warrant (right to buy)",
-        "code": "J",
-        "eventType": "other",
-        "underlyingShares": 1217933,
-        "exercisePrice": 14.6,
-        "expirationDate": "2006-05-20",
-        "sharesOwnedAfter": 1217933,
-        "date": "2005-05-20",
-        "accession": "0000899140-05-000489",
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/947033/000089914005000489/0000899140-05-000489-index.htm"
-      },
-      {
-        "ticker": "DJTE.PK",
-        "securityTitle": "Common Stock Warrant (right to buy)",
-        "code": "J",
-        "eventType": "other",
-        "underlyingShares": 1446706,
-        "exercisePrice": 21.9,
-        "expirationDate": "2015-05-20",
-        "sharesOwnedAfter": 1446706,
-        "date": "2005-05-20",
-        "accession": "0000899140-05-000489",
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/947033/000089914005000489/0000899140-05-000489-index.htm"
-      },
-      {
-        "ticker": "DJTE.PK",
-        "securityTitle": "Limited Partnership Interest (right to acquire)",
-        "code": "J",
-        "eventType": "other",
-        "underlyingShares": 2211250,
-        "exercisePrice": null,
-        "expirationDate": null,
-        "sharesOwnedAfter": 0,
-        "date": "2005-05-19",
-        "accession": "0000899140-05-000489",
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/947033/000089914005000489/0000899140-05-000489-index.htm"
       },
       {
         "ticker": "RIV",

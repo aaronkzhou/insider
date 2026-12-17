@@ -14,14 +14,14 @@
   "NVDA": {
     "name": "NVIDIA Corp.",
     "sector": "Semiconductors",
-    "price": 132.2792,
-    "priceAsOf": "2026-12-10"
+    "price": 129.1612,
+    "priceAsOf": "2026-12-14"
   },
   "TSLA": {
     "name": "Tesla, Inc.",
     "sector": "Automotive",
-    "price": 364.722,
-    "priceAsOf": "2026-12-07"
+    "price": 366.149,
+    "priceAsOf": "2026-12-14"
   },
   "AMZN": {
     "name": "Amazon.com Inc.",
@@ -38,8 +38,8 @@
   "META": {
     "name": "Meta Platforms, Inc.",
     "sector": "Technology",
-    "price": 638.48,
-    "priceAsOf": "2026-12-07"
+    "price": 686.82,
+    "priceAsOf": "2026-12-14"
   },
   "NFLX": {
     "name": "Netflix Inc.",
@@ -110,8 +110,8 @@
   "AVGO": {
     "name": "Broadcom Inc.",
     "sector": "Semiconductors",
-    "price": 361.79,
-    "priceAsOf": "2026-09-23"
+    "price": 365.17,
+    "priceAsOf": "2026-12-14"
   },
   "INTC": {
     "name": "Intel Corp.",
@@ -188,8 +188,8 @@
   "SNOW": {
     "name": "Snowflake Inc.",
     "sector": "Technology",
-    "price": 272.56,
-    "priceAsOf": "2026-12-11"
+    "price": 285.462,
+    "priceAsOf": "2026-12-14"
   },
   "MRVL": {
     "name": "Marvell Technology, Inc.",
@@ -235,12 +235,6 @@
   },
   "TRMP": {
     "name": "TRMP",
-    "sector": null,
-    "price": null,
-    "priceAsOf": null
-  },
-  "DJTE.PK": {
-    "name": "DJTE.PK",
     "sector": null,
     "price": null,
     "priceAsOf": null
