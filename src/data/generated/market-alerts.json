@@ -1,5 +1,276 @@
 {
-  "scannedAt": "2026-12-18T18:13:09.979Z",
-  "filingsScanned": 41,
-  "alerts": []
+  "scannedAt": "2026-12-19T17:00:07.791Z",
+  "filingsScanned": 212,
+  "alerts": [
+    {
+      "ticker": "RVMDW",
+      "companyName": "Revolution Medicines, Inc.",
+      "cik": "0001628171",
+      "insiderCount": 7,
+      "insiders": [
+        {
+          "name": "Anders Jack",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1800668/000119312526503517/0001193125-26-503517-index.htm",
+          "type": "sell",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "GOLDSMITH MARK A",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526503516/0001193125-26-503516-index.htm",
+          "type": "sell",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Sandler Alan B.",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1835966/000119312526503515/0001193125-26-503515-index.htm",
+          "type": "sell",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Horn Margaret A",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526503514/0001193125-26-503514-index.htm",
+          "type": "sell",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Cislini Jeff",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1969082/000119312526503513/0001193125-26-503513-index.htm",
+          "type": "sell",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Mancini Anthony",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2124509/000119312526503512/0001193125-26-503512-index.htm",
+          "type": "sell",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Kelsey Stephen Michael",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526503511/0001193125-26-503511-index.htm",
+          "type": "sell",
+          "date": "2026-12-16"
+        }
+      ],
+      "tracked": false,
+      "buys": 0,
+      "sells": 7,
+      "other": 0,
+      "direction": "sell"
+    },
+    {
+      "ticker": "AIIOW",
+      "companyName": "ROBO.AI INC.",
+      "cik": "0001932737",
+      "insiderCount": 7,
+      "insiders": [
+        {
+          "name": "He Jin",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2164538/000121390026131034/0001213900-26-131034-index.htm",
+          "type": "other",
+          "date": "2026-04-01"
+        },
+        {
+          "name": "Wang Hao",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2164537/000121390026131033/0001213900-26-131033-index.htm",
+          "type": "other",
+          "date": "2026-10-01"
+        },
+        {
+          "name": "Chung Elizabeth Ching Yee",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2165331/000121390026131032/0001213900-26-131032-index.htm",
+          "type": "other",
+          "date": "2026-04-01"
+        },
+        {
+          "name": "WU NAN",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2126107/000121390026131031/0001213900-26-131031-index.htm",
+          "type": "sell",
+          "date": "2026-07-27"
+        },
+        {
+          "name": "XIE CHAOYIN",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2126168/000121390026131030/0001213900-26-131030-index.htm",
+          "type": "other",
+          "date": "2026-06-08"
+        },
+        {
+          "name": "Zhai Benjamin",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2129895/000121390026131029/0001213900-26-131029-index.htm",
+          "type": "other",
+          "date": "2026-06-08"
+        },
+        {
+          "name": "WONG ADRIAN CHUN TING",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2126160/000121390026131028/0001213900-26-131028-index.htm",
+          "type": "sell",
+          "date": "2026-08-26"
+        }
+      ],
+      "tracked": false,
+      "buys": 0,
+      "sells": 2,
+      "other": 5,
+      "direction": "sell"
+    },
+    {
+      "ticker": "RCUS",
+      "companyName": "Arcus Biosciences, Inc.",
+      "cik": "0001724521",
+      "insiderCount": 6,
+      "insiders": [
+        {
+          "name": "ROSEN TERRY J",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1724521/000118247326000013/0001182473-26-000013-index.htm",
+          "type": "sell",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Tang Carolyn C.",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1836662/000183666226000012/0001836662-26-000012-index.htm",
+          "type": "sell",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Jaen Juan C.",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1724521/000142299626000014/0001422996-26-000014-index.htm",
+          "type": "sell",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Goeltz II Robert C.",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1724521/000165388126000011/0001653881-26-000011-index.htm",
+          "type": "sell",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Azoy Alexander",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1771961/000177196126000016/0001771961-26-000016-index.htm",
+          "type": "sell",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Markus Richard",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2056093/000205609326000008/0002056093-26-000008-index.htm",
+          "type": "sell",
+          "date": "2026-12-16"
+        }
+      ],
+      "tracked": false,
+      "buys": 0,
+      "sells": 6,
+      "other": 0,
+      "direction": "sell"
+    },
+    {
+      "ticker": "COGT",
+      "companyName": "Cogent Biosciences, Inc.",
+      "cik": "0001622229",
+      "insiderCount": 6,
+      "insiders": [
+        {
+          "name": "Kearns Evan",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1745285/000119312526503520/0001193125-26-503520-index.htm",
+          "type": "sell",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Robbins Andrew R",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526503510/0001193125-26-503510-index.htm",
+          "type": "other",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Green John L.",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1709773/000119312526503506/0001193125-26-503506-index.htm",
+          "type": "sell",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Pinnow Cole",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2024135/000119312526503501/0001193125-26-503501-index.htm",
+          "type": "other",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Robinson John Edward",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1856514/000119312526503497/0001193125-26-503497-index.htm",
+          "type": "other",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Sachs Jessica",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1782545/000119312526503496/0001193125-26-503496-index.htm",
+          "type": "sell",
+          "date": "2026-12-18"
+        }
+      ],
+      "tracked": false,
+      "buys": 0,
+      "sells": 3,
+      "other": 3,
+      "direction": "sell"
+    },
+    {
+      "ticker": "CMCT",
+      "companyName": "Creative Media & Community Trust Corp",
+      "cik": "0000908311",
+      "insiderCount": 3,
+      "insiders": [
+        {
+          "name": "Shemesh Avraham",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1601805/000160180526000005/0001601805-26-000005-index.htm",
+          "type": "buy",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Kuba Shaul",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1601806/000160180626000005/0001601806-26-000005-index.htm",
+          "type": "buy",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "RESSLER RICHARD S",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/908311/000090429026000008/0000904290-26-000008-index.htm",
+          "type": "buy",
+          "date": "2026-12-16"
+        }
+      ],
+      "tracked": false,
+      "buys": 3,
+      "sells": 0,
+      "other": 0,
+      "direction": "buy"
+    },
+    {
+      "ticker": "CZR",
+      "companyName": "Caesars Entertainment, Inc.",
+      "cik": "0001590895",
+      "insiderCount": 3,
+      "insiders": [
+        {
+          "name": "Reeg Thomas",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1590895/000141595926000012/0001415959-26-000012-index.htm",
+          "type": "sell",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Carano Gary L.",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1618255/000161825526000009/0001618255-26-000009-index.htm",
+          "type": "sell",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Carano Anthony L.",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1619264/000161926426000011/0001619264-26-000011-index.htm",
+          "type": "sell",
+          "date": "2026-12-17"
+        }
+      ],
+      "tracked": false,
+      "buys": 0,
+      "sells": 3,
+      "other": 0,
+      "direction": "sell"
+    }
+  ]
 }

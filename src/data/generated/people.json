@@ -2056,12 +2056,12 @@
       {
         "ticker": null,
         "companyName": "PEMCO AVIATION GROUP INC",
-        "shares": 280998,
-        "percentOfClass": 7.42,
-        "asOfDate": "2003-02-14",
+        "shares": 0,
+        "percentOfClass": 0,
+        "asOfDate": "2004-01-05",
         "filingType": "Schedule 13G/A",
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1211060/000089843203000259/thiel_13ga.txt",
-        "note": "Increased from 199,500 shares (5.3%) as of 2002-12-20 — a real, disclosed change."
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1211060/000089843204000002/schedule-13ga.txt",
+        "note": "Reduced from 280,998 shares (7.42%) as of 2003-02-14 — a real, disclosed change."
       },
       {
         "ticker": "PGRU",
