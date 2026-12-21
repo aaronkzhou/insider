@@ -170,8 +170,8 @@
   "QCOM": {
     "name": "Qualcomm Inc.",
     "sector": "Semiconductors",
-    "price": 152.0701,
-    "priceAsOf": "2026-12-16"
+    "price": 170.4681,
+    "priceAsOf": "2026-12-18"
   },
   "CSCO": {
     "name": "Cisco Systems, Inc.",
@@ -194,8 +194,8 @@
   "MRVL": {
     "name": "Marvell Technology, Inc.",
     "sector": "Semiconductors",
-    "price": 152.1,
-    "priceAsOf": "2026-12-15"
+    "price": 173.655,
+    "priceAsOf": "2026-12-18"
   },
   "TXN": {
     "name": "Texas Instruments Inc.",

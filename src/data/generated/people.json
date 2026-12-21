@@ -2753,9 +2753,21 @@
     "title": "EVP & CFO",
     "company": "ADBE",
     "roles": {
-      "ADBE": "EVP & CFO"
+      "ADBE": "EVP & CFO",
+      "MRVL": "Chief Financial Officer"
     },
     "initials": "DD"
+  },
+  {
+    "id": "palkhiwala-akash-j-6420",
+    "cik": "1786420",
+    "name": "Palkhiwala Akash J.",
+    "title": "EVP, CFO & COO",
+    "company": "QCOM",
+    "roles": {
+      "QCOM": "EVP, CFO & COO"
+    },
+    "initials": "PA"
   },
   {
     "id": "chaplin-ann-c-8491",
@@ -2791,17 +2803,6 @@
     "initials": "GP"
   },
   {
-    "id": "palkhiwala-akash-j-6420",
-    "cik": "1786420",
-    "name": "Palkhiwala Akash J.",
-    "title": "EVP, CFO & COO",
-    "company": "QCOM",
-    "roles": {
-      "QCOM": "EVP, CFO & COO"
-    },
-    "initials": "PA"
-  },
-  {
     "id": "ace-heather-s-0762",
     "cik": "1610762",
     "name": "ACE HEATHER S",
@@ -2822,17 +2823,6 @@
       "QCOM": "Director"
     },
     "initials": "AS"
-  },
-  {
-    "id": "amon-cristiano-r-9665",
-    "cik": "1559665",
-    "name": "AMON CRISTIANO R",
-    "title": "President & CEO",
-    "company": "QCOM",
-    "roles": {
-      "QCOM": "President & CEO"
-    },
-    "initials": "AC"
   },
   {
     "id": "tuszik-oliver-6411",
