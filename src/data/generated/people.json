@@ -224,10 +224,10 @@
     "staticHoldings": [
       {
         "ticker": "SPCX",
-        "shares": 2478170710,
-        "asOfDate": "2026-06-15",
-        "sourceEvent": "conversion",
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000162828026044069/0001628280-26-044069-index.htm"
+        "shares": 839494440,
+        "asOfDate": "2026-12-18",
+        "sourceEvent": "gift; held indirectly (By EM 2024 GRAT-A)",
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926139807/0001104659-26-139807-index.htm"
       },
       {
         "ticker": "TSLA",
@@ -252,6 +252,17 @@
       }
     ],
     "otherEvents": [
+      {
+        "ticker": "SPCX",
+        "code": "G",
+        "eventType": "gift",
+        "shares": 10000000,
+        "price": null,
+        "date": "2026-12-18",
+        "sharesOwnedAfter": 832091670,
+        "accession": "0001104659-26-139807",
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926139807/0001104659-26-139807-index.htm"
+      },
       {
         "ticker": "TSLA",
         "code": "M",
@@ -790,17 +801,6 @@
         "sharesOwnedAfter": 20681396,
         "accession": "0001408356-15-000018",
         "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000140835615000018/0001408356-15-000018-index.htm"
-      },
-      {
-        "ticker": "SCTY",
-        "code": "G",
-        "eventType": "gift",
-        "shares": 363000,
-        "price": null,
-        "date": "2014-11-25",
-        "sharesOwnedAfter": 20681248,
-        "accession": "0001408356-14-000069",
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000140835614000069/0001408356-14-000069-index.htm"
       },
       {
         "ticker": "SCTY",
@@ -1927,6 +1927,17 @@
     "initials": "WJ"
   },
   {
+    "id": "glazer-david-a-3940",
+    "cik": "1823940",
+    "name": "Glazer David A.",
+    "title": "See Remarks",
+    "company": "PLTR",
+    "roles": {
+      "PLTR": "See Remarks"
+    },
+    "initials": "GD"
+  },
+  {
     "id": "moore-alexander-d-3952",
     "cik": "1823952",
     "name": "Moore Alexander D.",
@@ -2096,17 +2107,6 @@
       "PLTR": "See Remarks"
     },
     "initials": "KA"
-  },
-  {
-    "id": "glazer-david-a-3940",
-    "cik": "1823940",
-    "name": "Glazer David A.",
-    "title": "See Remarks",
-    "company": "PLTR",
-    "roles": {
-      "PLTR": "See Remarks"
-    },
-    "initials": "GD"
   },
   {
     "id": "buckley-jeffrey-5189",
@@ -3549,6 +3549,17 @@
       "PYPL": "Chief Fin & Op Officer"
     },
     "initials": "MJ"
+  },
+  {
+    "id": "oleary-denis-3512",
+    "cik": "1253512",
+    "name": "OLEARY DENIS",
+    "title": "Director",
+    "company": "CRWD",
+    "roles": {
+      "CRWD": "Director"
+    },
+    "initials": "OD"
   },
   {
     "id": "kurtz-george-8564",

@@ -98,8 +98,8 @@
   "PLTR": {
     "name": "Palantir Technologies Inc.",
     "sector": "Technology",
-    "price": 182.13,
-    "priceAsOf": "2026-12-15"
+    "price": 187.12,
+    "priceAsOf": "2026-12-17"
   },
   "AMD": {
     "name": "Advanced Micro Devices Inc.",
@@ -230,8 +230,8 @@
   "CRWD": {
     "name": "CrowdStrike Holdings, Inc.",
     "sector": "Technology",
-    "price": 237.01,
-    "priceAsOf": "2026-12-16"
+    "price": 259.04,
+    "priceAsOf": "2026-12-21"
   },
   "TRMP": {
     "name": "TRMP",
