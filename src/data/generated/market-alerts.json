@@ -1,37 +1,43 @@
 {
-  "scannedAt": "2026-12-22T19:29:06.895Z",
-  "filingsScanned": 37,
+  "scannedAt": "2026-12-23T19:19:00.621Z",
+  "filingsScanned": 34,
   "alerts": [
     {
-      "ticker": "SOPH",
-      "companyName": "SOPHiA GENETICS SA",
-      "cik": "0001840706",
-      "insiderCount": 3,
+      "ticker": "BRNX",
+      "companyName": "BRENX LTD.",
+      "cik": "0001901215",
+      "insiderCount": 4,
       "insiders": [
         {
-          "name": "CARDOZA GEORGE",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1840706/000184070626000392/0001840706-26-000392-index.htm",
-          "type": "sell",
-          "date": "2026-12-21"
+          "name": "Zimmerman Ofir",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2113833/000121390026132293/0001213900-26-132293-index.htm",
+          "type": "buy",
+          "date": "2026-12-23"
         },
         {
-          "name": "Muken Ross",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2005463/000184070626000391/0001840706-26-000391-index.htm",
-          "type": "sell",
-          "date": "2026-12-21"
+          "name": "Brenmiller Nir",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2097892/000121390026132291/0001213900-26-132291-index.htm",
+          "type": "buy",
+          "date": "2026-12-23"
         },
         {
-          "name": "Truesdell John",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2163082/000184070626000390/0001840706-26-000390-index.htm",
-          "type": "sell",
-          "date": "2026-12-22"
+          "name": "Brenmiller Doron",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2097861/000121390026132290/0001213900-26-132290-index.htm",
+          "type": "buy",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Sasson Avi",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2117759/000121390026132289/0001213900-26-132289-index.htm",
+          "type": "buy",
+          "date": "2026-12-23"
         }
       ],
       "tracked": false,
-      "buys": 0,
-      "sells": 3,
+      "buys": 4,
+      "sells": 0,
       "other": 0,
-      "direction": "sell"
+      "direction": "buy"
     }
   ]
 }

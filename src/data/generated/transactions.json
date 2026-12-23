@@ -6555,22 +6555,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026060112/0001628280-26-060112-index.htm"
   },
   {
-    "id": "0001628280-26-057525-1731",
-    "personId": "murphy-matthew-j-1430",
-    "ticker": "MRVL",
-    "type": "sell",
-    "shares": 7500,
-    "price": 236.08,
-    "priceLow": 236.08,
-    "priceHigh": 236.08,
-    "tranches": 1,
-    "date": "2026-08-17",
-    "sharesOwnedAfter": 783186,
-    "accession": "0001628280-26-057525",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026057525/0001628280-26-057525-index.htm"
-  },
-  {
-    "id": "0001646850-26-000006-1732",
+    "id": "0001646850-26-000006-1731",
     "personId": "hobby-jean-m-6850",
     "ticker": "TXN",
     "type": "sell",
@@ -6585,7 +6570,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000164685026000006/0001646850-26-000006-index.htm"
   },
   {
-    "id": "0000097476-26-000178-1733",
+    "id": "0000097476-26-000178-1732",
     "personId": "kirk-ronald-6342",
     "ticker": "TXN",
     "type": "sell",
@@ -6600,7 +6585,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000178/0000097476-26-000178-index.htm"
   },
   {
-    "id": "0000097476-26-000176-1734",
+    "id": "0000097476-26-000176-1733",
     "personId": "clark-janet-f-6484",
     "ticker": "TXN",
     "type": "sell",
@@ -6615,7 +6600,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000176/0000097476-26-000176-index.htm"
   },
   {
-    "id": "0000097476-26-000174-1736",
+    "id": "0000097476-26-000174-1735",
     "personId": "patsley-pamela-h-2591",
     "ticker": "TXN",
     "type": "sell",
@@ -6630,7 +6615,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000174/0000097476-26-000174-index.htm"
   },
   {
-    "id": "0000097476-26-000172-1737",
+    "id": "0000097476-26-000172-1736",
     "personId": "sanchez-robert-e-6931",
     "ticker": "TXN",
     "type": "sell",
@@ -6645,7 +6630,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000172/0000097476-26-000172-index.htm"
   },
   {
-    "id": "0000097476-26-000156-1739",
+    "id": "0000097476-26-000156-1738",
     "personId": "abraham-tsedeniya-7064",
     "ticker": "TXN",
     "type": "sell",
@@ -6660,7 +6645,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000156/0000097476-26-000156-index.htm"
   },
   {
-    "id": "0001319699-26-000004-1741",
+    "id": "0001319699-26-000004-1740",
     "personId": "craighead-martin-s-9699",
     "ticker": "TXN",
     "type": "sell",
@@ -6675,7 +6660,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000131969926000004/0001319699-26-000004-index.htm"
   },
   {
-    "id": "0000097476-26-000141-1743",
+    "id": "0000097476-26-000141-1742",
     "personId": "bahai-ahmad-8135",
     "ticker": "TXN",
     "type": "sell",
@@ -6690,7 +6675,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000141/0000097476-26-000141-index.htm"
   },
   {
-    "id": "0000097476-26-000140-1744",
+    "id": "0000097476-26-000140-1743",
     "personId": "lizardi-rafael-r-1660",
     "ticker": "TXN",
     "type": "sell",
@@ -6705,7 +6690,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000140/0000097476-26-000140-index.htm"
   },
   {
-    "id": "0000097476-26-000137-1747",
+    "id": "0000097476-26-000137-1746",
     "personId": "cox-carrie-smith-0753",
     "ticker": "TXN",
     "type": "sell",
@@ -6720,7 +6705,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000137/0000097476-26-000137-index.htm"
   },
   {
-    "id": "0000097476-26-000135-1749",
+    "id": "0000097476-26-000135-1748",
     "personId": "leonard-shanon-j-0456",
     "ticker": "TXN",
     "type": "sell",
@@ -6735,7 +6720,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000135/0000097476-26-000135-index.htm"
   },
   {
-    "id": "0000097476-26-000131-1750",
+    "id": "0000097476-26-000131-1749",
     "personId": "ilan-haviv-5466",
     "ticker": "TXN",
     "type": "sell",
@@ -6750,7 +6735,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000131/0000097476-26-000131-index.htm"
   },
   {
-    "id": "0000097476-26-000129-1751",
+    "id": "0000097476-26-000129-1750",
     "personId": "knecht-julie-c-9349",
     "ticker": "TXN",
     "type": "sell",
@@ -6765,7 +6750,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000129/0000097476-26-000129-index.htm"
   },
   {
-    "id": "0000097476-26-000127-1753",
+    "id": "0000097476-26-000127-1752",
     "personId": "gary-mark-1977",
     "ticker": "TXN",
     "type": "sell",
@@ -6780,7 +6765,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000127/0000097476-26-000127-index.htm"
   },
   {
-    "id": "0000097476-26-000126-1754",
+    "id": "0000097476-26-000126-1753",
     "personId": "roberts-mark-t-9255",
     "ticker": "TXN",
     "type": "sell",
@@ -6795,7 +6780,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000126/0000097476-26-000126-index.htm"
   },
   {
-    "id": "0000097476-26-000123-1756",
+    "id": "0000097476-26-000123-1755",
     "personId": "yunus-mohammad-8366",
     "ticker": "TXN",
     "type": "sell",
@@ -6810,7 +6795,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000123/0000097476-26-000123-index.htm"
   },
   {
-    "id": "0000097476-26-000120-1759",
+    "id": "0000097476-26-000120-1758",
     "personId": "kane-katharine-2065",
     "ticker": "TXN",
     "type": "sell",
@@ -6825,7 +6810,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000120/0000097476-26-000120-index.htm"
   },
   {
-    "id": "0000097476-26-000119-1761",
+    "id": "0000097476-26-000119-1760",
     "personId": "bahai-ahmad-8135",
     "ticker": "TXN",
     "type": "sell",
@@ -6840,7 +6825,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000119/0000097476-26-000119-index.htm"
   },
   {
-    "id": "0000097476-26-000115-1762",
+    "id": "0000097476-26-000115-1761",
     "personId": "leonard-shanon-j-0456",
     "ticker": "TXN",
     "type": "sell",
@@ -6855,7 +6840,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000115/0000097476-26-000115-index.htm"
   },
   {
-    "id": "0000097476-26-000114-1763",
+    "id": "0000097476-26-000114-1762",
     "personId": "bluedorn-todd-m-5277",
     "ticker": "TXN",
     "type": "sell",
@@ -6870,7 +6855,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000114/0000097476-26-000114-index.htm"
   },
   {
-    "id": "0000097476-26-000113-1764",
+    "id": "0000097476-26-000113-1763",
     "personId": "ron-amichai-8389",
     "ticker": "TXN",
     "type": "sell",
@@ -6885,7 +6870,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000113/0000097476-26-000113-index.htm"
   },
   {
-    "id": "0000097476-26-000112-1765",
+    "id": "0000097476-26-000112-1764",
     "personId": "blinn-mark-a-9149",
     "ticker": "TXN",
     "type": "sell",
@@ -6900,7 +6885,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000112/0000097476-26-000112-index.htm"
   },
   {
-    "id": "0000097476-26-000111-1768",
+    "id": "0000097476-26-000111-1767",
     "personId": "lizardi-rafael-r-1660",
     "ticker": "TXN",
     "type": "sell",
@@ -6915,7 +6900,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000111/0000097476-26-000111-index.htm"
   },
   {
-    "id": "0000097476-26-000110-1771",
+    "id": "0000097476-26-000110-1770",
     "personId": "patsley-pamela-h-2591",
     "ticker": "TXN",
     "type": "sell",
@@ -6930,7 +6915,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000110/0000097476-26-000110-index.htm"
   },
   {
-    "id": "0000097476-26-000109-1772",
+    "id": "0000097476-26-000109-1771",
     "personId": "witzsche-christine-3939",
     "ticker": "TXN",
     "type": "sell",
@@ -6945,7 +6930,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000109/0000097476-26-000109-index.htm"
   },
   {
-    "id": "0000097476-26-000073-1773",
+    "id": "0000097476-26-000073-1772",
     "personId": "kozanian-hagop-h-6766",
     "ticker": "TXN",
     "type": "sell",
@@ -6960,7 +6945,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000073/0000097476-26-000073-index.htm"
   },
   {
-    "id": "0000097476-26-000071-1774",
+    "id": "0000097476-26-000071-1773",
     "personId": "bahai-ahmad-8135",
     "ticker": "TXN",
     "type": "sell",
@@ -6975,7 +6960,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000071/0000097476-26-000071-index.htm"
   },
   {
-    "id": "0001193125-26-501532-1775",
+    "id": "0001193125-26-501532-1774",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -6990,7 +6975,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526501532/0001193125-26-501532-index.htm"
   },
   {
-    "id": "0001193125-26-501532-1776",
+    "id": "0001193125-26-501532-1775",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7005,7 +6990,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526501532/0001193125-26-501532-index.htm"
   },
   {
-    "id": "0001193125-26-497483-1778",
+    "id": "0001193125-26-497483-1777",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7020,7 +7005,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526497483/0001193125-26-497483-index.htm"
   },
   {
-    "id": "0001193125-26-492054-1779",
+    "id": "0001193125-26-492054-1778",
     "personId": "chow-thomas-c-4012",
     "ticker": "MSTR",
     "type": "sell",
@@ -7035,7 +7020,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526492054/0001193125-26-492054-index.htm"
   },
   {
-    "id": "0001193125-26-451813-1781",
+    "id": "0001193125-26-451813-1780",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7050,7 +7035,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526451813/0001193125-26-451813-index.htm"
   },
   {
-    "id": "0001193125-26-447181-1786",
+    "id": "0001193125-26-447181-1785",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7065,7 +7050,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526447181/0001193125-26-447181-index.htm"
   },
   {
-    "id": "0001193125-26-420388-1787",
+    "id": "0001193125-26-420388-1786",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7080,7 +7065,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526420388/0001193125-26-420388-index.htm"
   },
   {
-    "id": "0001193125-26-420388-1789",
+    "id": "0001193125-26-420388-1788",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7095,7 +7080,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526420388/0001193125-26-420388-index.htm"
   },
   {
-    "id": "0001193125-26-399364-1792",
+    "id": "0001193125-26-399364-1791",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7110,7 +7095,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526399364/0001193125-26-399364-index.htm"
   },
   {
-    "id": "0001193125-26-398168-1793",
+    "id": "0001193125-26-398168-1792",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7125,7 +7110,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526398168/0001193125-26-398168-index.htm"
   },
   {
-    "id": "0001193125-26-385183-1796",
+    "id": "0001193125-26-385183-1795",
     "personId": "chow-thomas-c-4012",
     "ticker": "MSTR",
     "type": "sell",
@@ -7140,7 +7125,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526385183/0001193125-26-385183-index.htm"
   },
   {
-    "id": "0001193125-26-376987-1797",
+    "id": "0001193125-26-376987-1796",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7155,7 +7140,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526376987/0001193125-26-376987-index.htm"
   },
   {
-    "id": "0001193125-26-368879-1799",
+    "id": "0001193125-26-368879-1798",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7170,7 +7155,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526368879/0001193125-26-368879-index.htm"
   },
   {
-    "id": "0001193125-26-368879-1800",
+    "id": "0001193125-26-368879-1799",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7185,7 +7170,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526368879/0001193125-26-368879-index.htm"
   },
   {
-    "id": "0001193125-26-342315-1803",
+    "id": "0001193125-26-342315-1802",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7200,7 +7185,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526342315/0001193125-26-342315-index.htm"
   },
   {
-    "id": "0001193125-26-321074-1806",
+    "id": "0001193125-26-321074-1805",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7215,7 +7200,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526321074/0001193125-26-321074-index.htm"
   },
   {
-    "id": "0001193125-26-321074-1807",
+    "id": "0001193125-26-321074-1806",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7230,7 +7215,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526321074/0001193125-26-321074-index.htm"
   },
   {
-    "id": "0001193125-26-314630-1808",
+    "id": "0001193125-26-314630-1807",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7245,7 +7230,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526314630/0001193125-26-314630-index.htm"
   },
   {
-    "id": "0001309191-26-000031-1809",
+    "id": "0001309191-26-000031-1808",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7260,7 +7245,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000130919126000031/0001309191-26-000031-index.htm"
   },
   {
-    "id": "0001651669-26-000010-1810",
+    "id": "0001651669-26-000010-1809",
     "personId": "le-phong-1669",
     "ticker": "MSTR",
     "type": "buy",
@@ -7275,7 +7260,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000165166926000010/0001651669-26-000010-index.htm"
   },
   {
-    "id": "0001309191-26-000029-1811",
+    "id": "0001309191-26-000029-1810",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7290,7 +7275,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000130919126000029/0001309191-26-000029-index.htm"
   },
   {
-    "id": "0001309191-26-000027-1812",
+    "id": "0001309191-26-000027-1811",
     "personId": "patten-jarrod-m-9191",
     "ticker": "MSTR",
     "type": "sell",
@@ -7305,7 +7290,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000130919126000027/0001309191-26-000027-index.htm"
   },
   {
-    "id": "0001834012-26-000002-1813",
+    "id": "0001834012-26-000002-1812",
     "personId": "chow-thomas-c-4012",
     "ticker": "MSTR",
     "type": "buy",
@@ -7320,7 +7305,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000183401226000002/0001834012-26-000002-index.htm"
   },
   {
-    "id": "0001651669-26-000007-1815",
+    "id": "0001651669-26-000007-1814",
     "personId": "le-phong-1669",
     "ticker": "MSTR",
     "type": "sell",
@@ -7335,7 +7320,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000165166926000007/0001651669-26-000007-index.htm"
   },
   {
-    "id": "0001825170-26-000008-1818",
+    "id": "0001825170-26-000008-1817",
     "personId": "kang-andrew-5170",
     "ticker": "MSTR",
     "type": "sell",
@@ -7350,7 +7335,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000182517026000008/0001825170-26-000008-index.htm"
   },
   {
-    "id": "0001444548-26-000002-1821",
+    "id": "0001444548-26-000002-1820",
     "personId": "montgomery-jeanine-4548",
     "ticker": "MSTR",
     "type": "sell",
@@ -7365,7 +7350,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000144454826000002/0001444548-26-000002-index.htm"
   },
   {
-    "id": "0001651669-26-000005-1824",
+    "id": "0001651669-26-000005-1823",
     "personId": "le-phong-1669",
     "ticker": "MSTR",
     "type": "sell",
@@ -7380,7 +7365,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000165166926000005/0001651669-26-000005-index.htm"
   },
   {
-    "id": "0001825170-26-000006-1836",
+    "id": "0001825170-26-000006-1835",
     "personId": "kang-andrew-5170",
     "ticker": "MSTR",
     "type": "sell",
@@ -7395,67 +7380,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000182517026000006/0001825170-26-000006-index.htm"
   },
   {
-    "id": "0001309191-26-000022-1848",
-    "personId": "patten-jarrod-m-9191",
-    "ticker": "MSTR",
-    "type": "sell",
-    "shares": 7250,
-    "price": 147.74,
-    "priceLow": 145.563,
-    "priceHigh": 152,
-    "tranches": 5,
-    "date": "2026-05-28",
-    "sharesOwnedAfter": 28000,
-    "accession": "0001309191-26-000022",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000130919126000022/0001309191-26-000022-index.htm"
-  },
-  {
-    "id": "0001309191-26-000022-1853",
-    "personId": "patten-jarrod-m-9191",
-    "ticker": "MSTR",
-    "type": "sell",
-    "shares": 15050,
-    "price": 154.94,
-    "priceLow": 150.855,
-    "priceHigh": 161.748,
-    "tranches": 6,
-    "date": "2026-05-29",
-    "sharesOwnedAfter": 28000,
-    "accession": "0001309191-26-000022",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000130919126000022/0001309191-26-000022-index.htm"
-  },
-  {
-    "id": "0001309191-26-000020-1859",
-    "personId": "patten-jarrod-m-9191",
-    "ticker": "MSTR",
-    "type": "sell",
-    "shares": 1250,
-    "price": 165.3,
-    "priceLow": 165.3,
-    "priceHigh": 165.3,
-    "tranches": 1,
-    "date": "2026-05-26",
-    "sharesOwnedAfter": 28000,
-    "accession": "0001309191-26-000020",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000130919126000020/0001309191-26-000020-index.htm"
-  },
-  {
-    "id": "0001651669-26-000003-1860",
-    "personId": "le-phong-1669",
-    "ticker": "MSTR",
-    "type": "buy",
-    "shares": 55,
-    "price": 99.41,
-    "priceLow": 99.37,
-    "priceHigh": 99.41,
-    "tranches": 2,
-    "date": "2026-05-22",
-    "sharesOwnedAfter": 33,
-    "accession": "0001651669-26-000003",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000165166926000003/0001651669-26-000003-index.htm"
-  },
-  {
-    "id": "0001851432-26-000004-1862",
+    "id": "0001851432-26-000004-1847",
     "personId": "jones-jennifer-n-1432",
     "ticker": "COIN",
     "type": "sell",
@@ -7470,7 +7395,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000185143226000004/0001851432-26-000004-index.htm"
   },
   {
-    "id": "0001160077-26-000010-1863",
+    "id": "0001160077-26-000010-1848",
     "personId": "andreessen-marc-l-0077",
     "ticker": "COIN",
     "type": "sell",
@@ -7485,7 +7410,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000116007726000010/0001160077-26-000010-index.htm"
   },
   {
-    "id": "0001160077-26-000010-1864",
+    "id": "0001160077-26-000010-1849",
     "personId": "andreessen-marc-l-0077",
     "ticker": "COIN",
     "type": "sell",
@@ -7500,7 +7425,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000116007726000010/0001160077-26-000010-index.htm"
   },
   {
-    "id": "0001679788-26-000109-1865",
+    "id": "0001679788-26-000109-1850",
     "personId": "haas-alesia-j-8711",
     "ticker": "COIN",
     "type": "sell",
@@ -7515,7 +7440,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000109/0001679788-26-000109-index.htm"
   },
   {
-    "id": "0001679788-26-000108-1869",
+    "id": "0001679788-26-000108-1854",
     "personId": "andreessen-marc-l-0077",
     "ticker": "COIN",
     "type": "sell",
@@ -7530,7 +7455,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000108/0001679788-26-000108-index.htm"
   },
   {
-    "id": "0001679788-26-000107-1870",
+    "id": "0001679788-26-000107-1855",
     "personId": "andreessen-marc-l-0077",
     "ticker": "COIN",
     "type": "sell",
@@ -7545,7 +7470,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000107/0001679788-26-000107-index.htm"
   },
   {
-    "id": "0001679788-26-000106-1871",
+    "id": "0001679788-26-000106-1856",
     "personId": "wilson-frederick-r-7688",
     "ticker": "COIN",
     "type": "sell",
@@ -7560,7 +7485,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000106/0001679788-26-000106-index.htm"
   },
   {
-    "id": "0001679788-26-000099-1878",
+    "id": "0001679788-26-000099-1863",
     "personId": "jones-jennifer-n-1432",
     "ticker": "COIN",
     "type": "sell",
@@ -7575,7 +7500,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000099/0001679788-26-000099-index.htm"
   },
   {
-    "id": "0001679788-26-000090-1879",
+    "id": "0001679788-26-000090-1864",
     "personId": "wilson-frederick-r-7688",
     "ticker": "COIN",
     "type": "sell",
@@ -7590,7 +7515,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000090/0001679788-26-000090-index.htm"
   },
   {
-    "id": "0001227688-26-000008-1894",
+    "id": "0001227688-26-000008-1879",
     "personId": "wilson-frederick-r-7688",
     "ticker": "COIN",
     "type": "sell",
@@ -7605,7 +7530,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000122768826000008/0001227688-26-000008-index.htm"
   },
   {
-    "id": "0001679788-26-000064-1908",
+    "id": "0001679788-26-000064-1893",
     "personId": "jones-jennifer-n-1432",
     "ticker": "COIN",
     "type": "sell",
@@ -7620,7 +7545,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000064/0001679788-26-000064-index.htm"
   },
   {
-    "id": "0001679788-26-000063-1909",
+    "id": "0001679788-26-000063-1894",
     "personId": "wilson-frederick-r-7688",
     "ticker": "COIN",
     "type": "sell",
@@ -7635,7 +7560,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000063/0001679788-26-000063-index.htm"
   },
   {
-    "id": "0001679788-26-000062-1919",
+    "id": "0001679788-26-000062-1904",
     "personId": "grewal-paul-1414",
     "ticker": "COIN",
     "type": "sell",
@@ -7650,7 +7575,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000062/0001679788-26-000062-index.htm"
   },
   {
-    "id": "0001679788-26-000061-1925",
+    "id": "0001679788-26-000061-1910",
     "personId": "brock-lawrence-j-3975",
     "ticker": "COIN",
     "type": "sell",
@@ -7665,7 +7590,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000061/0001679788-26-000061-index.htm"
   },
   {
-    "id": "0001403161-26-000170-1934",
+    "id": "0001403161-26-000170-1919",
     "personId": "fabara-paul-d-6987",
     "ticker": "V",
     "type": "sell",
@@ -7680,7 +7605,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000170/0001403161-26-000170-index.htm"
   },
   {
-    "id": "0001403161-26-000169-1935",
+    "id": "0001403161-26-000169-1920",
     "personId": "taneja-rajat-2601",
     "ticker": "V",
     "type": "sell",
@@ -7695,7 +7620,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000169/0001403161-26-000169-index.htm"
   },
   {
-    "id": "0001403161-26-000163-1938",
+    "id": "0001403161-26-000163-1923",
     "personId": "mcinerney-ryan-8261",
     "ticker": "V",
     "type": "sell",
@@ -7710,7 +7635,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000163/0001403161-26-000163-index.htm"
   },
   {
-    "id": "0001403161-26-000162-1939",
+    "id": "0001403161-26-000162-1924",
     "personId": "fabara-paul-d-6987",
     "ticker": "V",
     "type": "sell",
@@ -7725,7 +7650,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000162/0001403161-26-000162-index.htm"
   },
   {
-    "id": "0001403161-26-000160-1940",
+    "id": "0001403161-26-000160-1925",
     "personId": "taneja-rajat-2601",
     "ticker": "V",
     "type": "sell",
@@ -7740,7 +7665,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000160/0001403161-26-000160-index.htm"
   },
   {
-    "id": "0001403161-26-000156-1941",
+    "id": "0001403161-26-000156-1926",
     "personId": "fabara-paul-d-6987",
     "ticker": "V",
     "type": "sell",
@@ -7755,7 +7680,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000156/0001403161-26-000156-index.htm"
   },
   {
-    "id": "0001403161-26-000152-1942",
+    "id": "0001403161-26-000152-1927",
     "personId": "taneja-rajat-2601",
     "ticker": "V",
     "type": "sell",
@@ -7770,7 +7695,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000152/0001403161-26-000152-index.htm"
   },
   {
-    "id": "0001403161-26-000140-1943",
+    "id": "0001403161-26-000140-1928",
     "personId": "fabara-paul-d-6987",
     "ticker": "V",
     "type": "sell",
@@ -7785,7 +7710,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000140/0001403161-26-000140-index.htm"
   },
   {
-    "id": "0001403161-26-000138-1944",
+    "id": "0001403161-26-000138-1929",
     "personId": "rottenberg-julie-b-7192",
     "ticker": "V",
     "type": "sell",
@@ -7800,7 +7725,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000138/0001403161-26-000138-index.htm"
   },
   {
-    "id": "0001403161-26-000136-1945",
+    "id": "0001403161-26-000136-1930",
     "personId": "taneja-rajat-2601",
     "ticker": "V",
     "type": "sell",
@@ -7815,7 +7740,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000136/0001403161-26-000136-index.htm"
   },
   {
-    "id": "0001403161-26-000130-1948",
+    "id": "0001403161-26-000130-1933",
     "personId": "taneja-rajat-2601",
     "ticker": "V",
     "type": "sell",
@@ -7830,7 +7755,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000130/0001403161-26-000130-index.htm"
   },
   {
-    "id": "0001403161-26-000129-1949",
+    "id": "0001403161-26-000129-1934",
     "personId": "mcinerney-ryan-8261",
     "ticker": "V",
     "type": "sell",
@@ -7845,7 +7770,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000129/0001403161-26-000129-index.htm"
   },
   {
-    "id": "0001403161-26-000128-1950",
+    "id": "0001403161-26-000128-1935",
     "personId": "carney-lloyd-4424",
     "ticker": "V",
     "type": "sell",
@@ -7860,7 +7785,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000128/0001403161-26-000128-index.htm"
   },
   {
-    "id": "0001403161-26-000123-1951",
+    "id": "0001403161-26-000123-1936",
     "personId": "mcinerney-ryan-8261",
     "ticker": "V",
     "type": "sell",
@@ -7875,7 +7800,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000123/0001403161-26-000123-index.htm"
   },
   {
-    "id": "0001403161-26-000118-1952",
+    "id": "0001403161-26-000118-1937",
     "personId": "rottenberg-julie-b-7192",
     "ticker": "V",
     "type": "sell",
@@ -7890,7 +7815,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000118/0001403161-26-000118-index.htm"
   },
   {
-    "id": "0001403161-26-000117-1953",
+    "id": "0001403161-26-000117-1938",
     "personId": "mcinerney-ryan-8261",
     "ticker": "V",
     "type": "sell",
@@ -7905,7 +7830,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000117/0001403161-26-000117-index.htm"
   },
   {
-    "id": "0001403161-26-000115-1954",
+    "id": "0001403161-26-000115-1939",
     "personId": "rottenberg-julie-b-7192",
     "ticker": "V",
     "type": "sell",
@@ -7920,7 +7845,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000115/0001403161-26-000115-index.htm"
   },
   {
-    "id": "0001403161-26-000113-1955",
+    "id": "0001403161-26-000113-1940",
     "personId": "taneja-rajat-2601",
     "ticker": "V",
     "type": "sell",
@@ -7935,7 +7860,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000113/0001403161-26-000113-index.htm"
   },
   {
-    "id": "0001403161-26-000112-1956",
+    "id": "0001403161-26-000112-1941",
     "personId": "mcinerney-ryan-8261",
     "ticker": "V",
     "type": "sell",
@@ -7950,7 +7875,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000112/0001403161-26-000112-index.htm"
   },
   {
-    "id": "0001403161-26-000107-1957",
+    "id": "0001403161-26-000107-1942",
     "personId": "mahon-tullier-kelly-1104",
     "ticker": "V",
     "type": "sell",
@@ -7965,7 +7890,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000107/0001403161-26-000107-index.htm"
   },
   {
-    "id": "0001403161-26-000090-1959",
+    "id": "0001403161-26-000090-1944",
     "personId": "rottenberg-julie-b-7192",
     "ticker": "V",
     "type": "sell",
@@ -7980,7 +7905,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000090/0001403161-26-000090-index.htm"
   },
   {
-    "id": "0001403161-26-000089-1960",
+    "id": "0001403161-26-000089-1945",
     "personId": "mcinerney-ryan-8261",
     "ticker": "V",
     "type": "sell",
@@ -7995,7 +7920,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000089/0001403161-26-000089-index.htm"
   },
   {
-    "id": "0001403161-26-000088-1962",
+    "id": "0001403161-26-000088-1947",
     "personId": "mcinerney-ryan-8261",
     "ticker": "V",
     "type": "sell",
@@ -8010,7 +7935,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000088/0001403161-26-000088-index.htm"
   },
   {
-    "id": "0001403161-26-000083-1963",
+    "id": "0001403161-26-000083-1948",
     "personId": "suh-chris-5015",
     "ticker": "V",
     "type": "sell",
@@ -8025,7 +7950,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000083/0001403161-26-000083-index.htm"
   },
   {
-    "id": "0001403161-26-000081-1964",
+    "id": "0001403161-26-000081-1949",
     "personId": "mcinerney-ryan-8261",
     "ticker": "V",
     "type": "sell",
@@ -8040,7 +7965,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000081/0001403161-26-000081-index.htm"
   },
   {
-    "id": "0001193125-26-488406-1965",
+    "id": "0001193125-26-488406-1950",
     "personId": "kereere-suzan-6086",
     "ticker": "PYPL",
     "type": "sell",
@@ -8055,7 +7980,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000119312526488406/0001193125-26-488406-index.htm"
   },
   {
-    "id": "0001193125-26-488404-1966",
+    "id": "0001193125-26-488404-1951",
     "personId": "natali-chris-5272",
     "ticker": "PYPL",
     "type": "sell",
@@ -8070,7 +7995,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000119312526488404/0001193125-26-488404-index.htm"
   },
   {
-    "id": "0001193125-26-488403-1967",
+    "id": "0001193125-26-488403-1952",
     "personId": "keller-frank-6416",
     "ticker": "PYPL",
     "type": "sell",
@@ -8085,7 +8010,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000119312526488403/0001193125-26-488403-index.htm"
   },
   {
-    "id": "0001193125-26-485513-1968",
+    "id": "0001193125-26-485513-1953",
     "personId": "bedi-ratinder-paul-singh-6875",
     "ticker": "PYPL",
     "type": "sell",
@@ -8100,7 +8025,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000119312526485513/0001193125-26-485513-index.htm"
   },
   {
-    "id": "0001896086-26-000022-1969",
+    "id": "0001896086-26-000022-1954",
     "personId": "kereere-suzan-6086",
     "ticker": "PYPL",
     "type": "sell",
@@ -8115,7 +8040,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000189608626000022/0001896086-26-000022-index.htm"
   },
   {
-    "id": "0002006416-26-000021-1970",
+    "id": "0002006416-26-000021-1955",
     "personId": "keller-frank-6416",
     "ticker": "PYPL",
     "type": "sell",
@@ -8130,7 +8055,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000200641626000021/0002006416-26-000021-index.htm"
   },
   {
-    "id": "0001905272-26-000016-1971",
+    "id": "0001905272-26-000016-1956",
     "personId": "natali-chris-5272",
     "ticker": "PYPL",
     "type": "sell",
@@ -8145,7 +8070,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000190527226000016/0001905272-26-000016-index.htm"
   },
   {
-    "id": "0001896086-26-000016-1972",
+    "id": "0001896086-26-000016-1957",
     "personId": "kereere-suzan-6086",
     "ticker": "PYPL",
     "type": "sell",
@@ -8160,7 +8085,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000189608626000016/0001896086-26-000016-index.htm"
   },
   {
-    "id": "0002006416-26-000017-1975",
+    "id": "0002006416-26-000017-1960",
     "personId": "keller-frank-6416",
     "ticker": "PYPL",
     "type": "sell",
@@ -8175,7 +8100,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000200641626000017/0002006416-26-000017-index.htm"
   },
   {
-    "id": "0001896086-26-000012-1978",
+    "id": "0001896086-26-000012-1963",
     "personId": "kereere-suzan-6086",
     "ticker": "PYPL",
     "type": "sell",
@@ -8190,7 +8115,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000189608626000012/0001896086-26-000012-index.htm"
   },
   {
-    "id": "0001905272-26-000012-1980",
+    "id": "0001905272-26-000012-1965",
     "personId": "natali-chris-5272",
     "ticker": "PYPL",
     "type": "sell",
@@ -8205,7 +8130,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000190527226000012/0001905272-26-000012-index.htm"
   },
   {
-    "id": "0002006416-26-000013-1981",
+    "id": "0002006416-26-000013-1966",
     "personId": "keller-frank-6416",
     "ticker": "PYPL",
     "type": "sell",
@@ -8220,7 +8145,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000200641626000013/0002006416-26-000013-index.htm"
   },
   {
-    "id": "0001193125-26-273170-1982",
+    "id": "0001193125-26-273170-1967",
     "personId": "miller-jamie-s-0697",
     "ticker": "PYPL",
     "type": "buy",
@@ -8235,7 +8160,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000119312526273170/0001193125-26-273170-index.htm"
   },
   {
-    "id": "0001905272-26-000008-1983",
+    "id": "0001905272-26-000008-1968",
     "personId": "natali-chris-5272",
     "ticker": "PYPL",
     "type": "sell",
@@ -8250,7 +8175,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000190527226000008/0001905272-26-000008-index.htm"
   },
   {
-    "id": "0001896086-26-000008-1984",
+    "id": "0001896086-26-000008-1969",
     "personId": "kereere-suzan-6086",
     "ticker": "PYPL",
     "type": "sell",
@@ -8265,7 +8190,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000189608626000008/0001896086-26-000008-index.htm"
   },
   {
-    "id": "0002006416-26-000009-1985",
+    "id": "0002006416-26-000009-1970",
     "personId": "keller-frank-6416",
     "ticker": "PYPL",
     "type": "sell",
@@ -8280,7 +8205,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000200641626000009/0002006416-26-000009-index.htm"
   },
   {
-    "id": "0001253512-26-000017-1986",
+    "id": "0001253512-26-000017-1971",
     "personId": "oleary-denis-3512",
     "ticker": "CRWD",
     "type": "sell",
@@ -8295,7 +8220,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000125351226000017/0001253512-26-000017-index.htm"
   },
   {
-    "id": "0001253512-26-000017-1989",
+    "id": "0001253512-26-000017-1974",
     "personId": "oleary-denis-3512",
     "ticker": "CRWD",
     "type": "sell",
@@ -8310,7 +8235,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000125351226000017/0001253512-26-000017-index.htm"
   },
   {
-    "id": "0001778564-26-000237-1990",
+    "id": "0001778564-26-000237-1975",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8325,7 +8250,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000237/0001778564-26-000237-index.htm"
   },
   {
-    "id": "0001778564-26-000237-1996",
+    "id": "0001778564-26-000237-1981",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8340,7 +8265,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000237/0001778564-26-000237-index.htm"
   },
   {
-    "id": "0001778564-26-000237-2008",
+    "id": "0001778564-26-000237-1993",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8355,7 +8280,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000237/0001778564-26-000237-index.htm"
   },
   {
-    "id": "0001778564-26-000234-2016",
+    "id": "0001778564-26-000234-2001",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8370,7 +8295,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000234/0001778564-26-000234-index.htm"
   },
   {
-    "id": "0001778564-26-000234-2028",
+    "id": "0001778564-26-000234-2013",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8385,7 +8310,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000234/0001778564-26-000234-index.htm"
   },
   {
-    "id": "0001778564-26-000232-2037",
+    "id": "0001778564-26-000232-2022",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8400,7 +8325,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000232/0001778564-26-000232-index.htm"
   },
   {
-    "id": "0001778564-26-000232-2046",
+    "id": "0001778564-26-000232-2031",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8415,7 +8340,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000232/0001778564-26-000232-index.htm"
   },
   {
-    "id": "0001778564-26-000229-2058",
+    "id": "0001778564-26-000229-2043",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8430,7 +8355,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000229/0001778564-26-000229-index.htm"
   },
   {
-    "id": "0001778564-26-000227-2071",
+    "id": "0001778564-26-000227-2056",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8445,7 +8370,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000227/0001778564-26-000227-index.htm"
   },
   {
-    "id": "0001778564-26-000227-2083",
+    "id": "0001778564-26-000227-2068",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8460,7 +8385,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000227/0001778564-26-000227-index.htm"
   },
   {
-    "id": "0001778564-26-000225-2090",
+    "id": "0001778564-26-000225-2075",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8475,7 +8400,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000225/0001778564-26-000225-index.htm"
   },
   {
-    "id": "0001778564-26-000225-2100",
+    "id": "0001778564-26-000225-2085",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8490,7 +8415,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000225/0001778564-26-000225-index.htm"
   },
   {
-    "id": "0001778564-26-000223-2115",
+    "id": "0001778564-26-000223-2100",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8505,7 +8430,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000223/0001778564-26-000223-index.htm"
   },
   {
-    "id": "0001778564-26-000222-2116",
+    "id": "0001778564-26-000222-2101",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8520,7 +8445,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000222/0001778564-26-000222-index.htm"
   },
   {
-    "id": "0001201326-26-000031-2145",
+    "id": "0001201326-26-000031-2130",
     "personId": "gandhi-sameer-k-1326",
     "ticker": "CRWD",
     "type": "sell",
@@ -8535,7 +8460,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000120132626000031/0001201326-26-000031-index.htm"
   },
   {
-    "id": "0001778564-26-000219-2152",
+    "id": "0001778564-26-000219-2137",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8550,7 +8475,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000219/0001778564-26-000219-index.htm"
   },
   {
-    "id": "0001778564-26-000219-2163",
+    "id": "0001778564-26-000219-2148",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8565,7 +8490,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000219/0001778564-26-000219-index.htm"
   },
   {
-    "id": "0001778564-26-000217-2169",
+    "id": "0001778564-26-000217-2154",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8580,7 +8505,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000217/0001778564-26-000217-index.htm"
   },
   {
-    "id": "0001778564-26-000217-2184",
+    "id": "0001778564-26-000217-2169",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8595,7 +8520,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000217/0001778564-26-000217-index.htm"
   },
   {
-    "id": "0001778564-26-000215-2193",
+    "id": "0001778564-26-000215-2178",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8610,7 +8535,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000215/0001778564-26-000215-index.htm"
   },
   {
-    "id": "0001778564-26-000215-2205",
+    "id": "0001778564-26-000215-2190",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8625,7 +8550,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000215/0001778564-26-000215-index.htm"
   },
   {
-    "id": "0001778564-26-000213-2212",
+    "id": "0001778564-26-000213-2197",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -8640,7 +8565,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000213/0001778564-26-000213-index.htm"
   },
   {
-    "id": "0001778564-26-000213-2226",
+    "id": "0001778564-26-000213-2211",
     "personId": "kurtz-george-8564",
     "ticker": "CRWD",
     "type": "sell",
@@ -21567,367 +21492,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044242/0000899243-21-044242-index.htm"
   },
   {
-    "id": "0000899243-21-044241-owner-1064",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 400,
-    "price": 1000,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167404538,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1065",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 796,
-    "price": 1001.263,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167403742,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1066",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 1104,
-    "price": 1002.552,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167402638,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1067",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 1500,
-    "price": 1003.539,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167401138,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1068",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 1112,
-    "price": 1004.67,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167400026,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1069",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 1302,
-    "price": 1005.403,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167398724,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1070",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 300,
-    "price": 1006.177,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167398424,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1071",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 366,
-    "price": 1007.087,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167398058,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1072",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 1056,
-    "price": 1008.572,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167397002,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1073",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 473,
-    "price": 1009.662,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167396529,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1074",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 5909,
-    "price": 1010.103,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167390620,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1075",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 1300,
-    "price": 1011.408,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167389320,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1076",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 703,
-    "price": 1012.283,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167388617,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1077",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 800,
-    "price": 1013.289,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167387817,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1078",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 1000,
-    "price": 1014.52,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167386817,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1079",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 1712,
-    "price": 1015.426,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167385105,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1080",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 1110,
-    "price": 1016.435,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167383995,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1081",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 900,
-    "price": 1017.404,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167383095,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1082",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 1271,
-    "price": 1018.558,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167381824,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1083",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 1458,
-    "price": 1019.57,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167380366,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1084",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 2301,
-    "price": 1020.426,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167378065,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1085",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 1400,
-    "price": 1021.658,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167376665,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1086",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 3011,
-    "price": 1022.546,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167373654,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1087",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 2533,
-    "price": 1023.511,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167371121,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1088",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 6540,
-    "price": 1024.62,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167364581,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1089",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 6860,
-    "price": 1025.426,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167357721,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1090",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 2620,
-    "price": 1026.508,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167355101,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1091",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 2749,
-    "price": 1027.604,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167352352,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1092",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 2449,
-    "price": 1028.577,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167349903,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044241-owner-1093",
-    "personId": "musk-elon-4730",
-    "ticker": "TSLA",
-    "type": "sell",
-    "shares": 3066,
-    "price": 1029.434,
-    "date": "2021-11-10",
-    "sharesOwnedAfter": 167346837,
-    "accession": "0000899243-21-044241",
-    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044241/0000899243-21-044241-index.htm"
-  },
-  {
-    "id": "0000899243-21-044240-owner-1094",
+    "id": "0000899243-21-044240-owner-1064",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -21939,7 +21504,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044240/0000899243-21-044240-index.htm"
   },
   {
-    "id": "0000899243-21-044240-owner-1095",
+    "id": "0000899243-21-044240-owner-1065",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -21951,7 +21516,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044240/0000899243-21-044240-index.htm"
   },
   {
-    "id": "0000899243-21-044240-owner-1096",
+    "id": "0000899243-21-044240-owner-1066",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -21963,7 +21528,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044240/0000899243-21-044240-index.htm"
   },
   {
-    "id": "0000899243-21-044240-owner-1097",
+    "id": "0000899243-21-044240-owner-1067",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -21975,7 +21540,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044240/0000899243-21-044240-index.htm"
   },
   {
-    "id": "0000899243-21-044240-owner-1098",
+    "id": "0000899243-21-044240-owner-1068",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -21987,7 +21552,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044240/0000899243-21-044240-index.htm"
   },
   {
-    "id": "0000899243-21-044240-owner-1099",
+    "id": "0000899243-21-044240-owner-1069",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -21999,7 +21564,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044240/0000899243-21-044240-index.htm"
   },
   {
-    "id": "0000899243-21-044240-owner-1100",
+    "id": "0000899243-21-044240-owner-1070",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22011,7 +21576,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044240/0000899243-21-044240-index.htm"
   },
   {
-    "id": "0000899243-21-044240-owner-1101",
+    "id": "0000899243-21-044240-owner-1071",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22023,7 +21588,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044240/0000899243-21-044240-index.htm"
   },
   {
-    "id": "0000899243-21-044240-owner-1102",
+    "id": "0000899243-21-044240-owner-1072",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22035,7 +21600,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044240/0000899243-21-044240-index.htm"
   },
   {
-    "id": "0000899243-21-044240-owner-1103",
+    "id": "0000899243-21-044240-owner-1073",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22047,7 +21612,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044240/0000899243-21-044240-index.htm"
   },
   {
-    "id": "0000899243-21-044240-owner-1104",
+    "id": "0000899243-21-044240-owner-1074",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22059,7 +21624,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044240/0000899243-21-044240-index.htm"
   },
   {
-    "id": "0000899243-21-044240-owner-1105",
+    "id": "0000899243-21-044240-owner-1075",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22071,7 +21636,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044240/0000899243-21-044240-index.htm"
   },
   {
-    "id": "0000899243-21-044240-owner-1106",
+    "id": "0000899243-21-044240-owner-1076",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22083,7 +21648,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044240/0000899243-21-044240-index.htm"
   },
   {
-    "id": "0000899243-21-044240-owner-1107",
+    "id": "0000899243-21-044240-owner-1077",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22095,7 +21660,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044240/0000899243-21-044240-index.htm"
   },
   {
-    "id": "0000899243-21-044240-owner-1108",
+    "id": "0000899243-21-044240-owner-1078",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22107,7 +21672,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044240/0000899243-21-044240-index.htm"
   },
   {
-    "id": "0000899243-21-044240-owner-1109",
+    "id": "0000899243-21-044240-owner-1079",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22119,7 +21684,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044240/0000899243-21-044240-index.htm"
   },
   {
-    "id": "0000899243-21-044240-owner-1110",
+    "id": "0000899243-21-044240-owner-1080",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22131,7 +21696,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044240/0000899243-21-044240-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1111",
+    "id": "0000899243-21-044235-owner-1081",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22143,7 +21708,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1112",
+    "id": "0000899243-21-044235-owner-1082",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22155,7 +21720,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1113",
+    "id": "0000899243-21-044235-owner-1083",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22167,7 +21732,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1114",
+    "id": "0000899243-21-044235-owner-1084",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22179,7 +21744,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1115",
+    "id": "0000899243-21-044235-owner-1085",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22191,7 +21756,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1116",
+    "id": "0000899243-21-044235-owner-1086",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22203,7 +21768,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1117",
+    "id": "0000899243-21-044235-owner-1087",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22215,7 +21780,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1118",
+    "id": "0000899243-21-044235-owner-1088",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22227,7 +21792,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1119",
+    "id": "0000899243-21-044235-owner-1089",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22239,7 +21804,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1120",
+    "id": "0000899243-21-044235-owner-1090",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22251,7 +21816,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1121",
+    "id": "0000899243-21-044235-owner-1091",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22263,7 +21828,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1122",
+    "id": "0000899243-21-044235-owner-1092",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22275,7 +21840,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1123",
+    "id": "0000899243-21-044235-owner-1093",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22287,7 +21852,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1124",
+    "id": "0000899243-21-044235-owner-1094",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22299,7 +21864,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1125",
+    "id": "0000899243-21-044235-owner-1095",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22311,7 +21876,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1126",
+    "id": "0000899243-21-044235-owner-1096",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22323,7 +21888,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1127",
+    "id": "0000899243-21-044235-owner-1097",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22335,7 +21900,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1128",
+    "id": "0000899243-21-044235-owner-1098",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22347,7 +21912,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1129",
+    "id": "0000899243-21-044235-owner-1099",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22359,7 +21924,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1130",
+    "id": "0000899243-21-044235-owner-1100",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22371,7 +21936,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1131",
+    "id": "0000899243-21-044235-owner-1101",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22383,7 +21948,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1132",
+    "id": "0000899243-21-044235-owner-1102",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22395,7 +21960,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1133",
+    "id": "0000899243-21-044235-owner-1103",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22407,7 +21972,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1134",
+    "id": "0000899243-21-044235-owner-1104",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22419,7 +21984,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1135",
+    "id": "0000899243-21-044235-owner-1105",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22431,7 +21996,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1136",
+    "id": "0000899243-21-044235-owner-1106",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22443,7 +22008,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1137",
+    "id": "0000899243-21-044235-owner-1107",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22455,7 +22020,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1138",
+    "id": "0000899243-21-044235-owner-1108",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22467,7 +22032,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1139",
+    "id": "0000899243-21-044235-owner-1109",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22479,7 +22044,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044235-owner-1140",
+    "id": "0000899243-21-044235-owner-1110",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22491,7 +22056,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044235/0000899243-21-044235-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1141",
+    "id": "0000899243-21-044232-owner-1111",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22503,7 +22068,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1142",
+    "id": "0000899243-21-044232-owner-1112",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22515,7 +22080,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1143",
+    "id": "0000899243-21-044232-owner-1113",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22527,7 +22092,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1144",
+    "id": "0000899243-21-044232-owner-1114",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22539,7 +22104,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1145",
+    "id": "0000899243-21-044232-owner-1115",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22551,7 +22116,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1146",
+    "id": "0000899243-21-044232-owner-1116",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22563,7 +22128,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1147",
+    "id": "0000899243-21-044232-owner-1117",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22575,7 +22140,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1148",
+    "id": "0000899243-21-044232-owner-1118",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22587,7 +22152,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1149",
+    "id": "0000899243-21-044232-owner-1119",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22599,7 +22164,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1150",
+    "id": "0000899243-21-044232-owner-1120",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22611,7 +22176,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1151",
+    "id": "0000899243-21-044232-owner-1121",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22623,7 +22188,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1152",
+    "id": "0000899243-21-044232-owner-1122",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22635,7 +22200,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1153",
+    "id": "0000899243-21-044232-owner-1123",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22647,7 +22212,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1154",
+    "id": "0000899243-21-044232-owner-1124",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22659,7 +22224,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1155",
+    "id": "0000899243-21-044232-owner-1125",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22671,7 +22236,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1156",
+    "id": "0000899243-21-044232-owner-1126",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22683,7 +22248,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1157",
+    "id": "0000899243-21-044232-owner-1127",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22695,7 +22260,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1158",
+    "id": "0000899243-21-044232-owner-1128",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22707,7 +22272,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1159",
+    "id": "0000899243-21-044232-owner-1129",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22719,7 +22284,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1160",
+    "id": "0000899243-21-044232-owner-1130",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22731,7 +22296,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1161",
+    "id": "0000899243-21-044232-owner-1131",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22743,7 +22308,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1162",
+    "id": "0000899243-21-044232-owner-1132",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22755,7 +22320,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1163",
+    "id": "0000899243-21-044232-owner-1133",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22767,7 +22332,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1164",
+    "id": "0000899243-21-044232-owner-1134",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22779,7 +22344,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1165",
+    "id": "0000899243-21-044232-owner-1135",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22791,7 +22356,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1166",
+    "id": "0000899243-21-044232-owner-1136",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22803,7 +22368,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1167",
+    "id": "0000899243-21-044232-owner-1137",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22815,7 +22380,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1168",
+    "id": "0000899243-21-044232-owner-1138",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22827,7 +22392,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1169",
+    "id": "0000899243-21-044232-owner-1139",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22839,7 +22404,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044232-owner-1170",
+    "id": "0000899243-21-044232-owner-1140",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22851,7 +22416,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044232/0000899243-21-044232-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1171",
+    "id": "0000899243-21-044229-owner-1141",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22863,7 +22428,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1172",
+    "id": "0000899243-21-044229-owner-1142",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22875,7 +22440,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1173",
+    "id": "0000899243-21-044229-owner-1143",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22887,7 +22452,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1174",
+    "id": "0000899243-21-044229-owner-1144",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22899,7 +22464,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1175",
+    "id": "0000899243-21-044229-owner-1145",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22911,7 +22476,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1176",
+    "id": "0000899243-21-044229-owner-1146",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22923,7 +22488,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1177",
+    "id": "0000899243-21-044229-owner-1147",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22935,7 +22500,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1178",
+    "id": "0000899243-21-044229-owner-1148",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22947,7 +22512,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1179",
+    "id": "0000899243-21-044229-owner-1149",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22959,7 +22524,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1180",
+    "id": "0000899243-21-044229-owner-1150",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22971,7 +22536,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1181",
+    "id": "0000899243-21-044229-owner-1151",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22983,7 +22548,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1182",
+    "id": "0000899243-21-044229-owner-1152",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -22995,7 +22560,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1183",
+    "id": "0000899243-21-044229-owner-1153",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23007,7 +22572,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1184",
+    "id": "0000899243-21-044229-owner-1154",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23019,7 +22584,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1185",
+    "id": "0000899243-21-044229-owner-1155",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23031,7 +22596,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1186",
+    "id": "0000899243-21-044229-owner-1156",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23043,7 +22608,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1187",
+    "id": "0000899243-21-044229-owner-1157",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23055,7 +22620,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1188",
+    "id": "0000899243-21-044229-owner-1158",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23067,7 +22632,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1189",
+    "id": "0000899243-21-044229-owner-1159",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23079,7 +22644,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1190",
+    "id": "0000899243-21-044229-owner-1160",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23091,7 +22656,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1191",
+    "id": "0000899243-21-044229-owner-1161",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23103,7 +22668,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1192",
+    "id": "0000899243-21-044229-owner-1162",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23115,7 +22680,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1193",
+    "id": "0000899243-21-044229-owner-1163",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23127,7 +22692,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1194",
+    "id": "0000899243-21-044229-owner-1164",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23139,7 +22704,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1195",
+    "id": "0000899243-21-044229-owner-1165",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23151,7 +22716,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1196",
+    "id": "0000899243-21-044229-owner-1166",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23163,7 +22728,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1197",
+    "id": "0000899243-21-044229-owner-1167",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23175,7 +22740,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1198",
+    "id": "0000899243-21-044229-owner-1168",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23187,7 +22752,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1199",
+    "id": "0000899243-21-044229-owner-1169",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23199,7 +22764,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044229-owner-1200",
+    "id": "0000899243-21-044229-owner-1170",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23211,7 +22776,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044229/0000899243-21-044229-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1201",
+    "id": "0000899243-21-044225-owner-1171",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23223,7 +22788,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1202",
+    "id": "0000899243-21-044225-owner-1172",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23235,7 +22800,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1203",
+    "id": "0000899243-21-044225-owner-1173",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23247,7 +22812,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1204",
+    "id": "0000899243-21-044225-owner-1174",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23259,7 +22824,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1205",
+    "id": "0000899243-21-044225-owner-1175",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23271,7 +22836,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1206",
+    "id": "0000899243-21-044225-owner-1176",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23283,7 +22848,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1207",
+    "id": "0000899243-21-044225-owner-1177",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23295,7 +22860,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1208",
+    "id": "0000899243-21-044225-owner-1178",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23307,7 +22872,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1209",
+    "id": "0000899243-21-044225-owner-1179",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23319,7 +22884,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1210",
+    "id": "0000899243-21-044225-owner-1180",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23331,7 +22896,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1211",
+    "id": "0000899243-21-044225-owner-1181",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23343,7 +22908,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1212",
+    "id": "0000899243-21-044225-owner-1182",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23355,7 +22920,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1213",
+    "id": "0000899243-21-044225-owner-1183",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23367,7 +22932,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1214",
+    "id": "0000899243-21-044225-owner-1184",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23379,7 +22944,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1215",
+    "id": "0000899243-21-044225-owner-1185",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23391,7 +22956,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1216",
+    "id": "0000899243-21-044225-owner-1186",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23403,7 +22968,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1217",
+    "id": "0000899243-21-044225-owner-1187",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23415,7 +22980,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1218",
+    "id": "0000899243-21-044225-owner-1188",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23427,7 +22992,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1219",
+    "id": "0000899243-21-044225-owner-1189",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23439,7 +23004,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1220",
+    "id": "0000899243-21-044225-owner-1190",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23451,7 +23016,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1221",
+    "id": "0000899243-21-044225-owner-1191",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23463,7 +23028,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1222",
+    "id": "0000899243-21-044225-owner-1192",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23475,7 +23040,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1223",
+    "id": "0000899243-21-044225-owner-1193",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23487,7 +23052,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1224",
+    "id": "0000899243-21-044225-owner-1194",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23499,7 +23064,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1225",
+    "id": "0000899243-21-044225-owner-1195",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23511,7 +23076,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1226",
+    "id": "0000899243-21-044225-owner-1196",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23523,7 +23088,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1227",
+    "id": "0000899243-21-044225-owner-1197",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23535,7 +23100,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1228",
+    "id": "0000899243-21-044225-owner-1198",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23547,7 +23112,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1229",
+    "id": "0000899243-21-044225-owner-1199",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23559,7 +23124,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044225-owner-1230",
+    "id": "0000899243-21-044225-owner-1200",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23571,7 +23136,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044225/0000899243-21-044225-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1231",
+    "id": "0000899243-21-044077-owner-1201",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23583,7 +23148,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1232",
+    "id": "0000899243-21-044077-owner-1202",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23595,7 +23160,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1233",
+    "id": "0000899243-21-044077-owner-1203",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23607,7 +23172,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1234",
+    "id": "0000899243-21-044077-owner-1204",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23619,7 +23184,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1235",
+    "id": "0000899243-21-044077-owner-1205",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23631,7 +23196,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1236",
+    "id": "0000899243-21-044077-owner-1206",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23643,7 +23208,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1237",
+    "id": "0000899243-21-044077-owner-1207",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23655,7 +23220,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1238",
+    "id": "0000899243-21-044077-owner-1208",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23667,7 +23232,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1239",
+    "id": "0000899243-21-044077-owner-1209",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23679,7 +23244,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1240",
+    "id": "0000899243-21-044077-owner-1210",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23691,7 +23256,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1241",
+    "id": "0000899243-21-044077-owner-1211",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23703,7 +23268,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1242",
+    "id": "0000899243-21-044077-owner-1212",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23715,7 +23280,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1243",
+    "id": "0000899243-21-044077-owner-1213",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23727,7 +23292,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1244",
+    "id": "0000899243-21-044077-owner-1214",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23739,7 +23304,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1245",
+    "id": "0000899243-21-044077-owner-1215",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23751,7 +23316,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1246",
+    "id": "0000899243-21-044077-owner-1216",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23763,7 +23328,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1247",
+    "id": "0000899243-21-044077-owner-1217",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23775,7 +23340,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1248",
+    "id": "0000899243-21-044077-owner-1218",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23787,7 +23352,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1249",
+    "id": "0000899243-21-044077-owner-1219",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23799,7 +23364,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044077-owner-1250",
+    "id": "0000899243-21-044077-owner-1220",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23811,7 +23376,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044077/0000899243-21-044077-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1251",
+    "id": "0000899243-21-044060-owner-1221",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23823,7 +23388,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1252",
+    "id": "0000899243-21-044060-owner-1222",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23835,7 +23400,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1253",
+    "id": "0000899243-21-044060-owner-1223",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23847,7 +23412,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1254",
+    "id": "0000899243-21-044060-owner-1224",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23859,7 +23424,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1255",
+    "id": "0000899243-21-044060-owner-1225",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23871,7 +23436,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1256",
+    "id": "0000899243-21-044060-owner-1226",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23883,7 +23448,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1257",
+    "id": "0000899243-21-044060-owner-1227",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23895,7 +23460,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1258",
+    "id": "0000899243-21-044060-owner-1228",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23907,7 +23472,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1259",
+    "id": "0000899243-21-044060-owner-1229",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23919,7 +23484,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1260",
+    "id": "0000899243-21-044060-owner-1230",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23931,7 +23496,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1261",
+    "id": "0000899243-21-044060-owner-1231",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23943,7 +23508,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1262",
+    "id": "0000899243-21-044060-owner-1232",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23955,7 +23520,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1263",
+    "id": "0000899243-21-044060-owner-1233",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23967,7 +23532,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1264",
+    "id": "0000899243-21-044060-owner-1234",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23979,7 +23544,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1265",
+    "id": "0000899243-21-044060-owner-1235",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -23991,7 +23556,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1266",
+    "id": "0000899243-21-044060-owner-1236",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -24003,7 +23568,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1267",
+    "id": "0000899243-21-044060-owner-1237",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -24015,7 +23580,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1268",
+    "id": "0000899243-21-044060-owner-1238",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -24027,7 +23592,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1269",
+    "id": "0000899243-21-044060-owner-1239",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -24039,7 +23604,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1270",
+    "id": "0000899243-21-044060-owner-1240",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -24051,7 +23616,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1271",
+    "id": "0000899243-21-044060-owner-1241",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -24063,7 +23628,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1272",
+    "id": "0000899243-21-044060-owner-1242",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -24075,7 +23640,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1273",
+    "id": "0000899243-21-044060-owner-1243",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -24087,7 +23652,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1274",
+    "id": "0000899243-21-044060-owner-1244",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -24099,7 +23664,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1275",
+    "id": "0000899243-21-044060-owner-1245",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -24111,7 +23676,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1276",
+    "id": "0000899243-21-044060-owner-1246",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -24123,7 +23688,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1277",
+    "id": "0000899243-21-044060-owner-1247",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -24135,7 +23700,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1278",
+    "id": "0000899243-21-044060-owner-1248",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -24147,7 +23712,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0000899243-21-044060-owner-1279",
+    "id": "0000899243-21-044060-owner-1249",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -24159,7 +23724,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000089924321044060/0000899243-21-044060-index.htm"
   },
   {
-    "id": "0001494730-20-000001-owner-1280",
+    "id": "0001494730-20-000001-owner-1250",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24171,7 +23736,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473020000001/0001494730-20-000001-index.htm"
   },
   {
-    "id": "0001494730-19-000001-owner-1281",
+    "id": "0001494730-19-000001-owner-1251",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24183,7 +23748,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473019000001/0001494730-19-000001-index.htm"
   },
   {
-    "id": "0001494730-18-000006-owner-1282",
+    "id": "0001494730-18-000006-owner-1252",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24195,7 +23760,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473018000006/0001494730-18-000006-index.htm"
   },
   {
-    "id": "0001494730-18-000006-owner-1283",
+    "id": "0001494730-18-000006-owner-1253",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24207,7 +23772,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473018000006/0001494730-18-000006-index.htm"
   },
   {
-    "id": "0001494730-18-000006-owner-1284",
+    "id": "0001494730-18-000006-owner-1254",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24219,7 +23784,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473018000006/0001494730-18-000006-index.htm"
   },
   {
-    "id": "0001494730-18-000005-owner-1285",
+    "id": "0001494730-18-000005-owner-1255",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24231,7 +23796,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473018000005/0001494730-18-000005-index.htm"
   },
   {
-    "id": "0001494730-18-000005-owner-1286",
+    "id": "0001494730-18-000005-owner-1256",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24243,7 +23808,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473018000005/0001494730-18-000005-index.htm"
   },
   {
-    "id": "0001494730-18-000005-owner-1287",
+    "id": "0001494730-18-000005-owner-1257",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24255,7 +23820,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473018000005/0001494730-18-000005-index.htm"
   },
   {
-    "id": "0001494730-18-000005-owner-1288",
+    "id": "0001494730-18-000005-owner-1258",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24267,7 +23832,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473018000005/0001494730-18-000005-index.htm"
   },
   {
-    "id": "0001494730-18-000005-owner-1289",
+    "id": "0001494730-18-000005-owner-1259",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24279,7 +23844,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473018000005/0001494730-18-000005-index.htm"
   },
   {
-    "id": "0001494730-18-000005-owner-1290",
+    "id": "0001494730-18-000005-owner-1260",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24291,7 +23856,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473018000005/0001494730-18-000005-index.htm"
   },
   {
-    "id": "0001494730-18-000005-owner-1291",
+    "id": "0001494730-18-000005-owner-1261",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24303,7 +23868,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473018000005/0001494730-18-000005-index.htm"
   },
   {
-    "id": "0001494730-18-000005-owner-1292",
+    "id": "0001494730-18-000005-owner-1262",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24315,7 +23880,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473018000005/0001494730-18-000005-index.htm"
   },
   {
-    "id": "0001494730-18-000002-owner-1293",
+    "id": "0001494730-18-000002-owner-1263",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24327,7 +23892,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473018000002/0001494730-18-000002-index.htm"
   },
   {
-    "id": "0001494730-18-000002-owner-1294",
+    "id": "0001494730-18-000002-owner-1264",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24339,7 +23904,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473018000002/0001494730-18-000002-index.htm"
   },
   {
-    "id": "0001494730-18-000002-owner-1295",
+    "id": "0001494730-18-000002-owner-1265",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24351,7 +23916,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473018000002/0001494730-18-000002-index.htm"
   },
   {
-    "id": "0001494730-18-000002-owner-1296",
+    "id": "0001494730-18-000002-owner-1266",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24363,7 +23928,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473018000002/0001494730-18-000002-index.htm"
   },
   {
-    "id": "0001494730-18-000002-owner-1297",
+    "id": "0001494730-18-000002-owner-1267",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24375,7 +23940,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473018000002/0001494730-18-000002-index.htm"
   },
   {
-    "id": "0001494730-18-000002-owner-1298",
+    "id": "0001494730-18-000002-owner-1268",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24387,7 +23952,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473018000002/0001494730-18-000002-index.htm"
   },
   {
-    "id": "0001494730-18-000002-owner-1299",
+    "id": "0001494730-18-000002-owner-1269",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24399,7 +23964,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473018000002/0001494730-18-000002-index.htm"
   },
   {
-    "id": "0001494730-18-000002-owner-1300",
+    "id": "0001494730-18-000002-owner-1270",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24411,7 +23976,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473018000002/0001494730-18-000002-index.htm"
   },
   {
-    "id": "0001494730-17-000001-owner-1301",
+    "id": "0001494730-17-000001-owner-1271",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
@@ -24423,7 +23988,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473017000001/0001494730-17-000001-index.htm"
   },
   {
-    "id": "0001494730-16-000008-owner-1302",
+    "id": "0001494730-16-000008-owner-1272",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "sell",
@@ -24435,7 +24000,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000149473016000008/0001494730-16-000008-index.htm"
   },
   {
-    "id": "0001408356-16-000114-owner-1303",
+    "id": "0001408356-16-000114-owner-1273",
     "personId": "musk-elon-4730",
     "ticker": "SCTY",
     "type": "buy",
@@ -24447,7 +24012,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000140835616000114/0001408356-16-000114-index.htm"
   },
   {
-    "id": "0001408356-15-000088-owner-1304",
+    "id": "0001408356-15-000088-owner-1274",
     "personId": "musk-elon-4730",
     "ticker": "SCTY",
     "type": "buy",
@@ -24459,7 +24024,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000140835615000088/0001408356-15-000088-index.htm"
   },
   {
-    "id": "0001408356-15-000085-owner-1305",
+    "id": "0001408356-15-000085-owner-1275",
     "personId": "musk-elon-4730",
     "ticker": "SCTY",
     "type": "buy",
@@ -24471,7 +24036,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000140835615000085/0001408356-15-000085-index.htm"
   },
   {
-    "id": "0001408356-15-000085-owner-1306",
+    "id": "0001408356-15-000085-owner-1276",
     "personId": "musk-elon-4730",
     "ticker": "SCTY",
     "type": "buy",
@@ -24483,7 +24048,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000140835615000085/0001408356-15-000085-index.htm"
   },
   {
-    "id": "0001408356-15-000072-owner-1307",
+    "id": "0001408356-15-000072-owner-1277",
     "personId": "musk-elon-4730",
     "ticker": "SCTY",
     "type": "buy",
@@ -24495,7 +24060,7 @@
     "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000140835615000072/0001408356-15-000072-index.htm"
   },
   {
-    "id": "0001494730-15-000002-owner-1308",
+    "id": "0001494730-15-000002-owner-1278",
     "personId": "musk-elon-4730",
     "ticker": "TSLA",
     "type": "buy",
