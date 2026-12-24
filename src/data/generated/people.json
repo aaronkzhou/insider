@@ -1,16 +1,5 @@
 [
   {
-    "id": "borders-ben-0523",
-    "cik": "2100523",
-    "name": "Borders Ben",
-    "title": "Principal Accounting Officer",
-    "company": "AAPL",
-    "roles": {
-      "AAPL": "Principal Accounting Officer"
-    },
-    "initials": "BB"
-  },
-  {
     "id": "newstead-jennifer-0525",
     "cik": "1780525",
     "name": "Newstead Jennifer",
@@ -20,6 +9,17 @@
       "AAPL": "SVP, GC and Government Affairs"
     },
     "initials": "NJ"
+  },
+  {
+    "id": "borders-ben-0523",
+    "cik": "2100523",
+    "name": "Borders Ben",
+    "title": "Principal Accounting Officer",
+    "company": "AAPL",
+    "roles": {
+      "AAPL": "Principal Accounting Officer"
+    },
+    "initials": "BB"
   },
   {
     "id": "khan-sabih-8476",
@@ -1520,17 +1520,6 @@
     "initials": "ZM"
   },
   {
-    "id": "cox-christopher-k-7459",
-    "cik": "1607459",
-    "name": "Cox Christopher K",
-    "title": "Chief Product Officer",
-    "company": "META",
-    "roles": {
-      "META": "Chief Product Officer"
-    },
-    "initials": "CC"
-  },
-  {
     "id": "peters-gregory-k-3109",
     "cik": "1583109",
     "name": "Peters Gregory K",
@@ -1595,6 +1584,17 @@
       "NFLX": "Director"
     },
     "initials": "BR"
+  },
+  {
+    "id": "rubanenko-yoram-6447",
+    "cik": "1886447",
+    "name": "Rubanenko Yoram",
+    "title": "Executive Vice President",
+    "company": "COST",
+    "roles": {
+      "COST": "Executive Vice President"
+    },
+    "initials": "RY"
   },
   {
     "id": "polit-javier-2700",
@@ -2208,15 +2208,37 @@
     "initials": "PM"
   },
   {
-    "id": "samueli-henry-1633",
-    "cik": "1201633",
-    "name": "SAMUELI HENRY",
-    "title": "Director",
+    "id": "o-toole-amie-thuener-8007",
+    "cik": "1738007",
+    "name": "O'Toole Amie Thuener",
+    "title": "Chief Financial Officer",
     "company": "AVGO",
     "roles": {
-      "AVGO": "Director"
+      "AVGO": "Chief Financial Officer"
     },
-    "initials": "SH"
+    "initials": "OA"
+  },
+  {
+    "id": "tan-hock-e-1588",
+    "cik": "1211588",
+    "name": "TAN HOCK E",
+    "title": "President and CEO",
+    "company": "AVGO",
+    "roles": {
+      "AVGO": "President and CEO"
+    },
+    "initials": "TH"
+  },
+  {
+    "id": "kawwas-charlie-b-8425",
+    "cik": "1608425",
+    "name": "Kawwas Charlie B",
+    "title": "President, SSG",
+    "company": "AVGO",
+    "roles": {
+      "AVGO": "President, SSG"
+    },
+    "initials": "KC"
   },
   {
     "id": "brazeal-mark-david-7720",
@@ -2228,6 +2250,17 @@
       "AVGO": "Chief Legal & Corp Affairs Ofc"
     },
     "initials": "BM"
+  },
+  {
+    "id": "samueli-henry-1633",
+    "cik": "1201633",
+    "name": "SAMUELI HENRY",
+    "title": "Director",
+    "company": "AVGO",
+    "roles": {
+      "AVGO": "Director"
+    },
+    "initials": "SH"
   },
   {
     "id": "delly-gayla-j-8358",
@@ -2274,17 +2307,6 @@
     "initials": "VS"
   },
   {
-    "id": "kawwas-charlie-b-8425",
-    "cik": "1608425",
-    "name": "Kawwas Charlie B",
-    "title": "President, SSG",
-    "company": "AVGO",
-    "roles": {
-      "AVGO": "President, SSG"
-    },
-    "initials": "KC"
-  },
-  {
     "id": "spears-kirsten-m-0725",
     "cik": "1670725",
     "name": "Spears Kirsten M.",
@@ -2327,6 +2349,17 @@
       "INTC": "EVP and Chief Legal Officer"
     },
     "initials": "MB"
+  },
+  {
+    "id": "wright-maryann-4116",
+    "cik": "1354116",
+    "name": "Wright MaryAnn",
+    "title": "Director",
+    "company": "MU",
+    "roles": {
+      "MU": "Director"
+    },
+    "initials": "WM"
   },
   {
     "id": "deboer-scott-j-8238",
@@ -2935,17 +2968,6 @@
     "initials": "LC"
   },
   {
-    "id": "slootman-frank-2348",
-    "cik": "1402348",
-    "name": "Slootman Frank",
-    "title": "Director",
-    "company": "SNOW",
-    "roles": {
-      "SNOW": "Director"
-    },
-    "initials": "SF"
-  },
-  {
     "id": "kleinerman-christian-9088",
     "cik": "1979088",
     "name": "Kleinerman Christian",
@@ -2955,6 +2977,28 @@
       "SNOW": "EVP, Product Management"
     },
     "initials": "KC"
+  },
+  {
+    "id": "raghunathan-vivek-8740",
+    "cik": "2038740",
+    "name": "Raghunathan Vivek",
+    "title": "SVP, Engineering",
+    "company": "SNOW",
+    "roles": {
+      "SNOW": "SVP, Engineering"
+    },
+    "initials": "RV"
+  },
+  {
+    "id": "slootman-frank-2348",
+    "cik": "1402348",
+    "name": "Slootman Frank",
+    "title": "Director",
+    "company": "SNOW",
+    "roles": {
+      "SNOW": "Director"
+    },
+    "initials": "SF"
   },
   {
     "id": "ramaswamy-sridhar-5472",
@@ -3010,17 +3054,6 @@
       "SNOW": "Director"
     },
     "initials": "DB"
-  },
-  {
-    "id": "beaulier-jonathan-mead-7025",
-    "cik": "2127025",
-    "name": "Beaulier Jonathan Mead",
-    "title": "Chief Revenue Officer",
-    "company": "SNOW",
-    "roles": {
-      "SNOW": "Chief Revenue Officer"
-    },
-    "initials": "BJ"
   },
   {
     "id": "murphy-matthew-j-1430",
@@ -3551,15 +3584,26 @@
     "initials": "MJ"
   },
   {
-    "id": "oleary-denis-3512",
-    "cik": "1253512",
-    "name": "OLEARY DENIS",
-    "title": "Director",
+    "id": "saha-anurag-1602",
+    "cik": "1921602",
+    "name": "Saha Anurag",
+    "title": "CHIEF ACCOUNTING OFFICER",
     "company": "CRWD",
     "roles": {
-      "CRWD": "Director"
+      "CRWD": "CHIEF ACCOUNTING OFFICER"
     },
-    "initials": "OD"
+    "initials": "SA"
+  },
+  {
+    "id": "sentonas-michael-8270",
+    "cik": "1968270",
+    "name": "Sentonas Michael",
+    "title": "PRESIDENT",
+    "company": "CRWD",
+    "roles": {
+      "CRWD": "PRESIDENT"
+    },
+    "initials": "SM"
   },
   {
     "id": "kurtz-george-8564",
@@ -3571,6 +3615,28 @@
       "CRWD": "PRESIDENT AND CEO"
     },
     "initials": "KG"
+  },
+  {
+    "id": "podbere-burt-w-8610",
+    "cik": "1778610",
+    "name": "Podbere Burt W.",
+    "title": "CHIEF FINANCIAL OFFICER",
+    "company": "CRWD",
+    "roles": {
+      "CRWD": "CHIEF FINANCIAL OFFICER"
+    },
+    "initials": "PB"
+  },
+  {
+    "id": "oleary-denis-3512",
+    "cik": "1253512",
+    "name": "OLEARY DENIS",
+    "title": "Director",
+    "company": "CRWD",
+    "roles": {
+      "CRWD": "Director"
+    },
+    "initials": "OD"
   },
   {
     "id": "gandhi-sameer-k-1326",
