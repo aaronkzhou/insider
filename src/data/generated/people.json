@@ -2968,15 +2968,15 @@
     "initials": "LC"
   },
   {
-    "id": "kleinerman-christian-9088",
-    "cik": "1979088",
-    "name": "Kleinerman Christian",
-    "title": "EVP, Product Management",
+    "id": "ho-emily-2024",
+    "cik": "2012024",
+    "name": "Ho Emily",
+    "title": "Chief Accounting Officer",
     "company": "SNOW",
     "roles": {
-      "SNOW": "EVP, Product Management"
+      "SNOW": "Chief Accounting Officer"
     },
-    "initials": "KC"
+    "initials": "HE"
   },
   {
     "id": "raghunathan-vivek-8740",
@@ -2988,6 +2988,28 @@
       "SNOW": "SVP, Engineering"
     },
     "initials": "RV"
+  },
+  {
+    "id": "beaulier-jonathan-mead-7025",
+    "cik": "2127025",
+    "name": "Beaulier Jonathan Mead",
+    "title": "Chief Revenue Officer",
+    "company": "SNOW",
+    "roles": {
+      "SNOW": "Chief Revenue Officer"
+    },
+    "initials": "BJ"
+  },
+  {
+    "id": "kleinerman-christian-9088",
+    "cik": "1979088",
+    "name": "Kleinerman Christian",
+    "title": "EVP, Product Management",
+    "company": "SNOW",
+    "roles": {
+      "SNOW": "EVP, Product Management"
+    },
+    "initials": "KC"
   },
   {
     "id": "slootman-frank-2348",
@@ -3584,6 +3606,17 @@
     "initials": "MJ"
   },
   {
+    "id": "kurtz-george-8564",
+    "cik": "1778564",
+    "name": "Kurtz George",
+    "title": "PRESIDENT AND CEO",
+    "company": "CRWD",
+    "roles": {
+      "CRWD": "PRESIDENT AND CEO"
+    },
+    "initials": "KG"
+  },
+  {
     "id": "saha-anurag-1602",
     "cik": "1921602",
     "name": "Saha Anurag",
@@ -3604,17 +3637,6 @@
       "CRWD": "PRESIDENT"
     },
     "initials": "SM"
-  },
-  {
-    "id": "kurtz-george-8564",
-    "cik": "1778564",
-    "name": "Kurtz George",
-    "title": "PRESIDENT AND CEO",
-    "company": "CRWD",
-    "roles": {
-      "CRWD": "PRESIDENT AND CEO"
-    },
-    "initials": "KG"
   },
   {
     "id": "podbere-burt-w-8610",

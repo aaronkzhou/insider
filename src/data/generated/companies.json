@@ -188,8 +188,8 @@
   "SNOW": {
     "name": "Snowflake Inc.",
     "sector": "Technology",
-    "price": 293.37,
-    "priceAsOf": "2026-12-22"
+    "price": 294.08,
+    "priceAsOf": "2026-12-24"
   },
   "MRVL": {
     "name": "Marvell Technology, Inc.",
@@ -230,8 +230,8 @@
   "CRWD": {
     "name": "CrowdStrike Holdings, Inc.",
     "sector": "Technology",
-    "price": 255.8,
-    "priceAsOf": "2026-12-22"
+    "price": 262.64,
+    "priceAsOf": "2026-12-24"
   },
   "TRMP": {
     "name": "TRMP",

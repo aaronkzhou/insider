@@ -1,5 +1,49 @@
 {
-  "scannedAt": "2026-12-28T22:38:48.888Z",
-  "filingsScanned": 86,
-  "alerts": []
+  "scannedAt": "2026-12-29T20:13:49.729Z",
+  "filingsScanned": 28,
+  "alerts": [
+    {
+      "ticker": "NYAX",
+      "companyName": "Nayax Ltd.",
+      "cik": "0001901279",
+      "insiderCount": 5,
+      "insiders": [
+        {
+          "name": "Sever Michal",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2110874/000197640826001087/0001976408-26-001087-index.htm",
+          "type": "sell",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Manor Sagit",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1999977/000197640826001086/0001976408-26-001086-index.htm",
+          "type": "sell",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Tepper Oren",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2081585/000197640826001085/0001976408-26-001085-index.htm",
+          "type": "sell",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Furman Carly Lisanne",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2081572/000197640826001084/0001976408-26-001084-index.htm",
+          "type": "sell",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Greenberg Aaron Samuel",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2081569/000197640826001083/0001976408-26-001083-index.htm",
+          "type": "sell",
+          "date": "2026-12-28"
+        }
+      ],
+      "tracked": false,
+      "buys": 0,
+      "sells": 5,
+      "other": 0,
+      "direction": "sell"
+    }
+  ]
 }
