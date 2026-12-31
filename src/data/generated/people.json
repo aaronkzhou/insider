@@ -224,10 +224,10 @@
     "staticHoldings": [
       {
         "ticker": "SPCX",
-        "shares": 839494440,
-        "asOfDate": "2026-12-18",
+        "shares": 835382312,
+        "asOfDate": "2026-12-29",
         "sourceEvent": "gift; held indirectly (By EM 2024 GRAT-A)",
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926139807/0001104659-26-139807-index.htm"
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926141783/0001104659-26-141783-index.htm"
       },
       {
         "ticker": "TSLA",
@@ -252,6 +252,17 @@
       }
     ],
     "otherEvents": [
+      {
+        "ticker": "SPCX",
+        "code": "G",
+        "eventType": "gift",
+        "shares": 4112128,
+        "price": null,
+        "date": "2026-12-29",
+        "sharesOwnedAfter": 827979542,
+        "accession": "0001104659-26-141783",
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926141783/0001104659-26-141783-index.htm"
+      },
       {
         "ticker": "SPCX",
         "code": "G",
@@ -801,28 +812,6 @@
         "sharesOwnedAfter": 20681396,
         "accession": "0001408356-15-000018",
         "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000140835615000018/0001408356-15-000018-index.htm"
-      },
-      {
-        "ticker": "SCTY",
-        "code": "J",
-        "eventType": "other",
-        "shares": 51,
-        "price": null,
-        "date": "2014-09-12",
-        "sharesOwnedAfter": 21044350,
-        "accession": "0001408356-15-000004",
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000140835615000004/0001408356-15-000004-index.htm"
-      },
-      {
-        "ticker": "SCTY",
-        "code": "J",
-        "eventType": "other",
-        "shares": 51,
-        "price": null,
-        "date": "2014-08-01",
-        "sharesOwnedAfter": 21044299,
-        "accession": "0001408356-15-000004",
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1494730/000140835615000004/0001408356-15-000004-index.htm"
       }
     ],
     "optionPositions": [
@@ -1507,17 +1496,6 @@
       "META": "Director"
     },
     "initials": "AP"
-  },
-  {
-    "id": "zuckerberg-mark-8760",
-    "cik": "1548760",
-    "name": "Zuckerberg Mark",
-    "title": "COB and CEO",
-    "company": "META",
-    "roles": {
-      "META": "COB and CEO"
-    },
-    "initials": "ZM"
   },
   {
     "id": "peters-gregory-k-3109",
