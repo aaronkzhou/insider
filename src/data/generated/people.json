@@ -2582,6 +2582,28 @@
     "initials": "VL"
   },
   {
+    "id": "jiang-fan-fj-5804",
+    "cik": "2115804",
+    "name": "Jiang Fan (FJ)",
+    "title": "CEO of Business Group",
+    "company": "BABA",
+    "roles": {
+      "BABA": "CEO of Business Group"
+    },
+    "initials": "JF"
+  },
+  {
+    "id": "xu-hong-4529",
+    "cik": "2114529",
+    "name": "Xu Hong",
+    "title": "Chief Financial Officer",
+    "company": "BABA",
+    "roles": {
+      "BABA": "Chief Financial Officer"
+    },
+    "initials": "XH"
+  },
+  {
     "id": "jiang-fang-4927",
     "cik": "2114927",
     "name": "Jiang Fang",
@@ -2602,17 +2624,6 @@
       "BABA": "General Counsel"
     },
     "initials": "YS"
-  },
-  {
-    "id": "xu-hong-4529",
-    "cik": "2114529",
-    "name": "Xu Hong",
-    "title": "Chief Financial Officer",
-    "company": "BABA",
-    "roles": {
-      "BABA": "Chief Financial Officer"
-    },
-    "initials": "XH"
   },
   {
     "id": "tsai-joseph-c-3999",
@@ -2646,17 +2657,6 @@
       "BABA": "President"
     },
     "initials": "EJ"
-  },
-  {
-    "id": "jiang-fan-fj-5804",
-    "cik": "2115804",
-    "name": "Jiang Fan (FJ)",
-    "title": "CEO of Business Group",
-    "company": "BABA",
-    "roles": {
-      "BABA": "CEO of Business Group"
-    },
-    "initials": "JF"
   },
   {
     "id": "rusckowski-stephen-h-2624",

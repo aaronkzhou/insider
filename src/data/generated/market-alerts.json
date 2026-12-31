@@ -1,49 +1,68 @@
 {
-  "scannedAt": "2026-12-29T20:13:49.729Z",
-  "filingsScanned": 28,
+  "scannedAt": "2026-12-31T00:06:22.679Z",
+  "filingsScanned": 136,
   "alerts": [
     {
-      "ticker": "NYAX",
-      "companyName": "Nayax Ltd.",
-      "cik": "0001901279",
-      "insiderCount": 5,
+      "ticker": "NCMI",
+      "companyName": "National CineMedia, Inc.",
+      "cik": "0001377630",
+      "insiderCount": 3,
       "insiders": [
         {
-          "name": "Sever Michal",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2110874/000197640826001087/0001976408-26-001087-index.htm",
+          "name": "Woods Maria VG",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1881162/000119312526515368/0001193125-26-515368-index.htm",
           "type": "sell",
           "date": "2026-12-28"
         },
         {
-          "name": "Manor Sagit",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1999977/000197640826001086/0001976408-26-001086-index.htm",
+          "name": "Ng Ronnie Y.",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1882162/000119312526515366/0001193125-26-515366-index.htm",
           "type": "sell",
           "date": "2026-12-28"
         },
         {
-          "name": "Tepper Oren",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2081585/000197640826001085/0001976408-26-001085-index.htm",
-          "type": "sell",
-          "date": "2026-12-28"
-        },
-        {
-          "name": "Furman Carly Lisanne",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2081572/000197640826001084/0001976408-26-001084-index.htm",
-          "type": "sell",
-          "date": "2026-12-28"
-        },
-        {
-          "name": "Greenberg Aaron Samuel",
-          "filingUrl": "https://www.sec.gov/Archives/edgar/data/2081569/000197640826001083/0001976408-26-001083-index.htm",
+          "name": "Lesinski Thomas F.",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1629303/000119312526515364/0001193125-26-515364-index.htm",
           "type": "sell",
           "date": "2026-12-28"
         }
       ],
       "tracked": false,
       "buys": 0,
-      "sells": 5,
+      "sells": 3,
       "other": 0,
       "direction": "sell"
+    },
+    {
+      "ticker": null,
+      "companyName": "Blackstone Private Equity Strategies Fund L.P.",
+      "cik": "0001930054",
+      "insiderCount": 3,
+      "insiders": [
+        {
+          "name": "Solotar Joan",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1930054/000119312526515355/0001193125-26-515355-index.htm",
+          "type": "buy",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Morrison Thomas M",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1938674/000119312526515354/0001193125-26-515354-index.htm",
+          "type": "buy",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "James Christopher J.",
+          "filingUrl": "https://www.sec.gov/Archives/edgar/data/1939107/000119312526515351/0001193125-26-515351-index.htm",
+          "type": "buy",
+          "date": "2026-12-29"
+        }
+      ],
+      "tracked": false,
+      "buys": 3,
+      "sells": 0,
+      "other": 0,
+      "direction": "buy"
     }
   ]
 }
